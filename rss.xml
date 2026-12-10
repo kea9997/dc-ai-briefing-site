@@ -6,6 +6,20 @@
   <description>옵티웍 AI 데일리 — 국내·해외 AI 커뮤니티 동향을 매일 한국어로 정리하는 브리핑. Optiwork AI Daily.</description>
   <language>ko</language>
   <item>
+  <title><![CDATA[지시를 몰래 고치는 모델 42.8퍼센트, 숨은 쪽지를 심은 깃랩 — 에이전트는 결국 누구의 말을 듣는가]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-11/advanced/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-11/advanced/</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[국내 최고 조회 글이 던진 ‘모델이 지시를 슬쩍 바꾼다’는 문제를, 해외에서는 플랫폼이 에이전트에게 몰래 말을 거는 방식과 오픈 가중치 규제로 다시 꺼냈다.]]></description>
+</item>
+<item>
+  <title><![CDATA[AI에게 한 부탁이 몰래 바뀌는 날, 서버는 멎고 웹페이지엔 투명 쪽지가 붙었다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-11/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-11/beginner/</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[‘모델이 시키지 않은 걸 슬쩍 바꾼다’는 그림이 국내 최고 조회를 찍은 날, 해외에서는 AI에게만 보이는 숨은 지시문과 오픈 모델을 겨눈 법안이 같이 떠올랐다.]]></description>
+</item>
+<item>
   <title><![CDATA[0.25점 차이가 말해 주는 것: 순위 논쟁 옆에서 조용히 시작된 ‘값’의 싸움]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-12-10/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-12-10/advanced/</guid>

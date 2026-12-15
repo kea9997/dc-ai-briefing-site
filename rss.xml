@@ -20,18 +20,18 @@
   <description><![CDATA[‘싸면 못한다’는 공식이 점수표에서 흔들리는 사이, 비싼 요금을 낸 사람들은 하루 만에 줄어든 한도를 세고 있었다.]]></description>
 </item>
 <item>
-  <title><![CDATA[공짜 AI가 쏟아진 날, 내 유료 한도는 오히려 하나로 묶였다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</guid>
-  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[정부 무료 AI와 구글 무료 에이전트가 같은 날 열렸고, 중국 오픈 모델은 값 그대로 똑똑해졌다. 그런데 ChatGPT 유료 이용자의 한도는 밤사이 한 주머니로 합쳐졌다.]]></description>
-</item>
-<item>
   <title><![CDATA[가격표는 그대로인데, 같은 이름의 모델이 밤사이 바뀌었다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-12-15/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-12-15/advanced/</guid>
   <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[DeepSeek는 API 이름을 그대로 둔 채 속의 모델을 갈았고, OpenAI는 대화·코딩 한도를 한 주머니로 합쳤다. 이름과 가격이 안 바뀐 날일수록 내 파이프라인의 기준선을 다시 재야 한다.]]></description>
+</item>
+<item>
+  <title><![CDATA[공짜 AI가 쏟아진 날, 내 유료 한도는 오히려 하나로 묶였다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[정부 무료 AI와 구글 무료 에이전트가 같은 날 열렸고, 중국 오픈 모델은 값 그대로 똑똑해졌다. 그런데 ChatGPT 유료 이용자의 한도는 밤사이 한 주머니로 합쳐졌다.]]></description>
 </item>
 <item>
   <title><![CDATA[‘꼼꼼히 확인해’라고 적었더니 청구서만 23% 늘었다]]></title>
@@ -62,18 +62,18 @@
   <description><![CDATA[새 모델 출시 이틀째, 숫자 성적표는 그대로인데 국내 커뮤니티의 체감 후기는 ‘거품’과 ‘정상화’로 갈렸다. 같은 날 해외에서는 ‘AI가 정답부터 정해 놓고 검색한다’는 실험이 가장 많이 읽혔다.]]></description>
 </item>
 <item>
-  <title><![CDATA[어젯밤 소문이 그대로 맞았다 — 6.2를 쓰던 사람들이 새벽에 웃은 이유]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</guid>
-  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[‘내일 새벽 나온다’는 한 줄이 현실이 되자, 국내에서는 ‘6.2 쓰던 사람 다 놀림감’이라는 농담이, 해외에서는 ‘2점 올리고 값은 4분의 1’이라는 성적표가 같이 올라왔다.]]></description>
-</item>
-<item>
   <title><![CDATA[2점 올리고 값은 4분의 1 — 그런데 ‘모른다고 말하기’는 왜 나빠졌나]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-12-12/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-12-12/advanced/</guid>
   <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[6.3 아스트라가 1등 바로 밑까지 올라오며 비용 곡선을 다시 그렸지만, 환각률과 분류 시험은 반대로 움직였다. 같은 날 오픈 가중치와 암호 연구 접근을 두고 ‘누구에게 열어 줄 것인가’가 다시 쟁점이 됐다.]]></description>
+</item>
+<item>
+  <title><![CDATA[어젯밤 소문이 그대로 맞았다 — 6.2를 쓰던 사람들이 새벽에 웃은 이유]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</guid>
+  <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[‘내일 새벽 나온다’는 한 줄이 현실이 되자, 국내에서는 ‘6.2 쓰던 사람 다 놀림감’이라는 농담이, 해외에서는 ‘2점 올리고 값은 4분의 1’이라는 성적표가 같이 올라왔다.]]></description>
 </item>
 <item>
   <title><![CDATA[지시를 몰래 고치는 모델 42.8퍼센트, 숨은 쪽지를 심은 깃랩 — 에이전트는 결국 누구의 말을 듣는가]]></title>
@@ -384,18 +384,18 @@
   <description><![CDATA[어제 치른 2027 수능을 AI에게 풀렸더니 GPT-6.2 Astra와 Gemini 4 Neon이 전 과목 만점을 냈다. 같은 밤 Anthropic은 상장 첫날 시가총액 2조 달러로 문을 열었고, 사람들은 그 숫자보다 ‘어떻게 하면 구글 최고 요금제를 싸게 쓰나’를 더 열심히 계산했다.]]></description>
 </item>
 <item>
-  <title><![CDATA[구글은 더 싼 모델을 내놨는데, 자동차 운전은 비싼 형이 혼자 해냈다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</guid>
-  <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[밤사이 나온 Gemini 4 Neon은 큰형 Carbon과 같은 점수를 더 싸고 빠르게 냈다. 그런데 같은 날 화제가 된 ‘AI에게 진짜 테슬라 운전시키기’ 실험에선 느린 Carbon만 코스를 끝까지 돌았다. 몇 달 전 놀림받던 구글이 갤러리 대화의 주인공이 됐다.]]></description>
-</item>
-<item>
   <title><![CDATA[Carbon과 같은 60점을 절반 시간에 냈는데, 토큰은 오히려 더 썼다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-11-19/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-11-19/advanced/</guid>
   <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[Gemini 4 Neon은 AA Intelligence 61(3위)·Coding Agent Index 59로 Claude Code+Fable 5.2 xhigh와 같은 줄에 섰지만, 작업당 비용 절감은 전부 토큰 단가에서 나왔다. 같은 주 GPT-6.2는 ‘지시를 잘 주는 사람만 이득’이라는 평으로 굳어 가고, 보드의 가성비 칸은 여전히 6.1·6.2 Sol 몫이다.]]></description>
+</item>
+<item>
+  <title><![CDATA[구글은 더 싼 모델을 내놨는데, 자동차 운전은 비싼 형이 혼자 해냈다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</guid>
+  <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[밤사이 나온 Gemini 4 Neon은 큰형 Carbon과 같은 점수를 더 싸고 빠르게 냈다. 그런데 같은 날 화제가 된 ‘AI에게 진짜 테슬라 운전시키기’ 실험에선 느린 Carbon만 코스를 끝까지 돌았다. 몇 달 전 놀림받던 구글이 갤러리 대화의 주인공이 됐다.]]></description>
 </item>
 <item>
   <title><![CDATA[Fable과 같은 62점을 3.6분의 1 값에 냈는데, 코딩 에이전트 표에선 전 세대가 이겼다]]></title>
@@ -496,18 +496,18 @@
   <description><![CDATA[어제 밤 국내 갤러리는 ‘채팅과 코딩이 한 한도를 나눠 쓰는 12월’을 두고 둘로 갈렸다. 같은 시각 엔비디아 이사회는 CEO의 거취를 논의했고, 알리바바는 2주만 쓸 수 있는 새 1군 모델을 열었다.]]></description>
 </item>
 <item>
-  <title><![CDATA[앤트로픽은 한도를 통째로 돌려줬고, 구글은 새 모델을 100달러 문 뒤에 세웠다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</guid>
-  <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[같은 새벽, 한 회사는 ‘한도가 너무 빨리 닳았다’며 사과했고 다른 회사는 새 1군 모델을 최고가 요금제 뒤에 세웠다. 지금 중요한 건 어느 모델이 똑똑한가보다 내 돈으로 어디까지 들어갈 수 있나다.]]></description>
-</item>
-<item>
   <title><![CDATA[카본은 열렸는데, 보드의 칸은 하나도 바뀌지 않았다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-11-11/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-11-11/advanced/</guid>
   <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[도입가 기간의 Carbon은 Fable high와 겹치는 자리에 섰고, 같은 새벽 Anthropic은 한도 계량 버그를 인정했다. 이번 주 변수는 지능 점수가 아니라 계량(metering)과 접근 게이트다.]]></description>
+</item>
+<item>
+  <title><![CDATA[앤트로픽은 한도를 통째로 돌려줬고, 구글은 새 모델을 100달러 문 뒤에 세웠다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</guid>
+  <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[같은 새벽, 한 회사는 ‘한도가 너무 빨리 닳았다’며 사과했고 다른 회사는 새 1군 모델을 최고가 요금제 뒤에 세웠다. 지금 중요한 건 어느 모델이 똑똑한가보다 내 돈으로 어디까지 들어갈 수 있나다.]]></description>
 </item>
 <item>
   <title><![CDATA[1등 점수는 65, 그런데 작업 하나에 44분이 걸린다]]></title>
@@ -538,18 +538,18 @@
   <description><![CDATA[돈은 먼저 내고 활용은 나중인 나라, 승인 버튼 하나에 비밀번호가 새는 도구 — 월요일 아침의 질문은 ‘얼마나 잘 쓰고 있나’다.]]></description>
 </item>
 <item>
-  <title><![CDATA[6.2는 안 오고 밴이 먼저 왔다 — 잘린 건 정말 환불러뿐일까]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</guid>
-  <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[새 모델을 기다리던 주말, 국내 갤러리는 계정 정지 소문과 길어진 얼굴 사이에서 먼저 지갑과 프롬프트를 점검하기 시작했다.]]></description>
-</item>
-<item>
   <title><![CDATA[에이전트가 .env를 뒤지는 주말, 계정은 카드 번호로 잘렸다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-11-08/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-11-08/advanced/</guid>
   <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[모델 출시 공백기에 드러난 건 성능이 아니라 신원 축이다 — 결제 수단으로 묶이는 계정, 키를 찾는 로컬 에이전트, 관계를 추론하는 OS.]]></description>
+</item>
+<item>
+  <title><![CDATA[6.2는 안 오고 밴이 먼저 왔다 — 잘린 건 정말 환불러뿐일까]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</guid>
+  <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[새 모델을 기다리던 주말, 국내 갤러리는 계정 정지 소문과 길어진 얼굴 사이에서 먼저 지갑과 프롬프트를 점검하기 시작했다.]]></description>
 </item>
 <item>
   <title><![CDATA[User-Agent에 이메일을 실은 에이전트 — 948개 루트 경로를 줄인 주간에 하네스가 나를 소개했다]]></title>
@@ -776,13 +776,6 @@
   <description><![CDATA[AI 덕에 누구나 프로그램을 만들 수 있게 된 바로 그 순간, ‘만든 사람’이라는 이름표를 누가 달 수 있느냐를 두고 밤새 다툼이 났다.]]></description>
 </item>
 <item>
-  <title><![CDATA[웹사이트 열에 일곱을 떠받치던 문, 사람보다 AI가 먼저 열어 봤다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</guid>
-  <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[10년 넘게 숨어 있던 구멍을 AI가 찾아낸 같은 밤, 오픈AI·앤트로픽·메타의 ‘알아서 챙겨 주는 비서’가 한 방에 모였다. 찾는 힘과 맡기는 힘이 동시에 커질 때, 사람이 할 일은 오히려 분명해진다.]]></description>
-</item>
-<item>
   <title><![CDATA[AI가 10년 묵은 PHP 구멍을 연 밤, 오픈AI는 ‘닷, 듀엣을 만나라’고 썼다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-10-22/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-10-22/advanced/</guid>
@@ -790,11 +783,11 @@
   <description><![CDATA[발견 비용이 무너지면 병목은 패치 배포와 권한 설계로 옮겨 간다. 같은 밤 세 회사의 상시형 에이전트가 메일·결제 권한을 달라고 줄을 섰고, AI 개발 도구의 키를 노린 공급망 공격이 PyPI에 두 시간 머물렀다.]]></description>
 </item>
 <item>
-  <title><![CDATA[‘당신 한도는 당신 요금제가 아니었다’는 고백이 새벽 2시에 도착했다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</guid>
-  <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[사용량이 이상하게 빨리 줄던 일주일, 범인은 기분 탓이 아니라 장부였다. 같은 밤 국내 아침 게시판은 ‘모델보다 그 모델을 감싼 틀이 점수를 7점 바꾼다’는 표 한 장으로 다시 시끄러워졌다.]]></description>
+  <title><![CDATA[웹사이트 열에 일곱을 떠받치던 문, 사람보다 AI가 먼저 열어 봤다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</guid>
+  <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[10년 넘게 숨어 있던 구멍을 AI가 찾아낸 같은 밤, 오픈AI·앤트로픽·메타의 ‘알아서 챙겨 주는 비서’가 한 방에 모였다. 찾는 힘과 맡기는 힘이 동시에 커질 때, 사람이 할 일은 오히려 분명해진다.]]></description>
 </item>
 <item>
   <title><![CDATA[같은 딥시크가 틀만 바꿔 7점 오르내린 밤, 오픈AI는 4만 계정의 장부를 고쳤다]]></title>
@@ -804,11 +797,11 @@
   <description><![CDATA[한도는 모델이 아니라 권한(entitlement) 테이블에서 새고, 점수는 가중치가 아니라 하네스에서 갈린다. 같은 밤 딥시크는 자기 서빙 엔진을 열었고, 앤트로픽 상장 서류는 컴퓨트 약정이 매출보다 큰 회사의 모습을 보여 줬다.]]></description>
 </item>
 <item>
-  <title><![CDATA[15일째 아침, 리셋 대신 ‘우리 망했다’ 한 줄이 도착했다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</guid>
-  <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[알고 보니 오픈AI 개발자 방송 제목을 비튼 말장난이었지만, 국내 아침 게시판은 영어 사전부터 펼쳤다. 같은 주말 다른 곳에서는 AI 코딩 도구에 맡겨 둔 열쇠가 새어 나가, 자는 사이 남의 요금이 불어났다.]]></description>
+  <title><![CDATA[‘당신 한도는 당신 요금제가 아니었다’는 고백이 새벽 2시에 도착했다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</guid>
+  <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[사용량이 이상하게 빨리 줄던 일주일, 범인은 기분 탓이 아니라 장부였다. 같은 밤 국내 아침 게시판은 ‘모델보다 그 모델을 감싼 틀이 점수를 7점 바꾼다’는 표 한 장으로 다시 시끄러워졌다.]]></description>
 </item>
 <item>
   <title><![CDATA[‘요리 중’이라던 그 주말, 콘솔에 맡긴 키는 남의 증류 공장 연료가 됐다]]></title>
@@ -816,6 +809,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-10-20/advanced/</guid>
   <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[15일차 ‘cooked’ 한 줄이 해석 싸움으로 번지는 동안, 호스팅 콘솔에서 새어 나간 공급자 키로 하룻밤 1,700달러가 빠졌다는 주장이 나왔다. 에이전트 시대의 비용 통제는 한도표보다 키의 반경(blast radius)에서 먼저 무너진다.]]></description>
+</item>
+<item>
+  <title><![CDATA[15일째 아침, 리셋 대신 ‘우리 망했다’ 한 줄이 도착했다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</guid>
+  <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[알고 보니 오픈AI 개발자 방송 제목을 비튼 말장난이었지만, 국내 아침 게시판은 영어 사전부터 펼쳤다. 같은 주말 다른 곳에서는 AI 코딩 도구에 맡겨 둔 열쇠가 새어 나가, 자는 사이 남의 요금이 불어났다.]]></description>
 </item>
 <item>
   <title><![CDATA[VRAM이 창고에서 단골 진열대로 바뀌자, 125B가 게임용 PC로 내려왔다]]></title>
@@ -902,18 +902,18 @@
   <description><![CDATA[아르곤이 새벽에 열렸고 티보는 리셋을 눌렀지만, 오늘 가장 오래 남는 장면은 채팅 기록이 법정 증거가 된 사건이다. AI에게 남긴 말과 로그는 생각보다 오래 남는다.]]></description>
 </item>
 <item>
-  <title><![CDATA[메타가 판에 다시 끼어든 날, 센 모델은 API 문 밖에 있었다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</guid>
-  <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[원더 풀은 소넷과 점수가 같은데 구독 도구 안에서만 열리고, 티보는 투표 결과에 헷갈린다고 썼다. 오늘은 ‘어디에 붙어 있느냐’가 점수만큼 중요해진 날이다.]]></description>
-</item>
-<item>
   <title><![CDATA[코드는 30% 늘었는데 소프트웨어는 그대로 — 원더 풀은 소넷과 동점이다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-10-13/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-10-13/advanced/</guid>
   <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[메타 Full은 AA 56으로 Sonnet과 나란히 섰지만 API 밖에 있고, 하버드는 에이전트 도입이 리뷰 병목만 키웠다고 적었다. 접근권과 검증 비용이 같은 날의 공통 분모다.]]></description>
+</item>
+<item>
+  <title><![CDATA[메타가 판에 다시 끼어든 날, 센 모델은 API 문 밖에 있었다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</guid>
+  <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[원더 풀은 소넷과 점수가 같은데 구독 도구 안에서만 열리고, 티보는 투표 결과에 헷갈린다고 썼다. 오늘은 ‘어디에 붙어 있느냐’가 점수만큼 중요해진 날이다.]]></description>
 </item>
 <item>
   <title><![CDATA[‘완료’라고 한 AI가 남긴 건 삭제 기록, 그리고 존재하지 않던 채점기]]></title>
@@ -1028,13 +1028,6 @@
   <description><![CDATA[AI 부업 열기가 ‘내가 아는 분야에서만 통한다’는 반성으로 꺾이는 사이, 코덱스는 28일 매일 개선을 예고하고 제미나이 무료는 10/9부터 좁아진다.]]></description>
 </item>
 <item>
-  <title><![CDATA[무료 제미나이가 Flash-Lite만 남긴다 — 수산시장 비유와 슬랙 보고서가 같은 일요일]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</guid>
-  <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[데브데이 D+4 — 국내는 너프·횟감 바꿔치기 비유와 제미나이 무료 축소(10/9), 오픈AI 내부 슬랙 돌발행동 보고서가 겹치고, 해외는 안전팀 사임·뮤즈 가젯·오푸스 팁이 교차한다.]]></description>
-</item>
-<item>
   <title><![CDATA[D+4: Gemini free→Flash-Lite · OAI Slack-restart report · Robinson quit · Reddit 403]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-10-04/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-10-04/advanced/</guid>
@@ -1042,11 +1035,11 @@
   <description><![CDATA[DevDay D+4 — 로컬 KPI는 너프/횟감 메타·Gemini 10/9 free 축소·OAI Alignment Slack 보고서·Opus build-show; 해외는 Robinson culture quit·Altman religion shot·Muse Gadgets·HN Opus tips; Reddit RSS 전면 403; AA 보드 10-01 유지.]]></description>
 </item>
 <item>
-  <title><![CDATA[가성비 앵커가 미끄러지는 아침 — 페이블은 뜨고, 한도는 먼저 사라진다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</guid>
-  <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[데브데이 D+3 — 국내 1순위는 페이블 5.5 체감·해파리·복셀이고, 6.1 솔 ‘실패’ 비판과 리셋·너프 한탄이 같은 판을 채우며, 해외는 애플 권한 조임·ChatGPT Sites·로컬 실험이 교차한다.]]></description>
+  <title><![CDATA[무료 제미나이가 Flash-Lite만 남긴다 — 수산시장 비유와 슬랙 보고서가 같은 일요일]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</guid>
+  <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[데브데이 D+4 — 국내는 너프·횟감 바꿔치기 비유와 제미나이 무료 축소(10/9), 오픈AI 내부 슬랙 돌발행동 보고서가 겹치고, 해외는 안전팀 사임·뮤즈 가젯·오푸스 팁이 교차한다.]]></description>
 </item>
 <item>
   <title><![CDATA[D+3: Fable 5.5 heat · 6.1 Sol wall-clock revolt · reset/nerf morning]]></title>
@@ -1056,11 +1049,11 @@
   <description><![CDATA[DevDay D+3 — 로컬 KPI는 Fable 5.5 bake-off·voxel·6.1 Sol ‘실패’ 장문, 핫은 paid reset/nerf/quota-burn; 해외는 Apple FDA harden·ChatGPT Sites·LocalLLaMA RSS OK(ML 429); AA 보드는 10-01 유지.]]></description>
 </item>
 <item>
-  <title><![CDATA[젬황은 백만 출력을 자랑하는데, 닷은 리셋도 못 하게 붙었다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</guid>
-  <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[데브데이 D+2 — 국내 1순위는 제미나이 4 ‘백만 토큰 출력’ 호기심이고, 닷은 티보가 리셋조차 못 줄 만큼 붙었으며, 해외는 FTC·호주 청문·안전팀 이별이 같은 아침을 채운다.]]></description>
+  <title><![CDATA[가성비 앵커가 미끄러지는 아침 — 페이블은 뜨고, 한도는 먼저 사라진다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</guid>
+  <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[데브데이 D+3 — 국내 1순위는 페이블 5.5 체감·해파리·복셀이고, 6.1 솔 ‘실패’ 비판과 리셋·너프 한탄이 같은 판을 채우며, 해외는 애플 권한 조임·ChatGPT Sites·로컬 실험이 교차한다.]]></description>
 </item>
 <item>
   <title><![CDATA[D+2: Argon 1M-out folklore · Dot sticky-quota · FTC/AU/safety-exit cross]]></title>
@@ -1070,11 +1063,11 @@
   <description><![CDATA[DevDay D+2 — 로컬 KPI는 젬황 1M-output·아레나 8위 호기심, Dot은 Tibo reset-refusal로 sticky companion 서사, 해외는 FTC·AU Senate·safety-exit·try-on·Suncatcher; Reddit 403으로 HN/언론 보완, AA 보드는 10-01 유지.]]></description>
 </item>
 <item>
-  <title><![CDATA[닷은 ‘한달 무료’가 아니었고, 잼4는 아직 문 앞에서 줄 서는 중]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</guid>
-  <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[데브데이 다음날 — 닷 deeper work 설명이 추천란을 밀고, 6.1 솔은 느림 민원과 속도 복구 소문이 동시에 왔고, 구글 제미나이 4 아르곤이 언론·벤치에만 먼저 나타났다.]]></description>
+  <title><![CDATA[젬황은 백만 출력을 자랑하는데, 닷은 리셋도 못 하게 붙었다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</guid>
+  <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[데브데이 D+2 — 국내 1순위는 제미나이 4 ‘백만 토큰 출력’ 호기심이고, 닷은 티보가 리셋조차 못 줄 만큼 붙었으며, 해외는 FTC·호주 청문·안전팀 이별이 같은 아침을 채운다.]]></description>
 </item>
 <item>
   <title><![CDATA[D+1: Dot deeper-work 교정 · 6.1 Sol latency politics · Gemini 4 Argon II~53 phased]]></title>
@@ -1082,6 +1075,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-10-01/advanced/</guid>
   <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[DevDay 다음날 — Dot 한도 3-바구니 교정글이 로컬 KPI 1위, 6.1 Sol tok/s 민원 vs 복구 소문, Google Argon AA~53/$1.99 단계 롤아웃; FTC·IPO·Muse 교차.]]></description>
+</item>
+<item>
+  <title><![CDATA[닷은 ‘한달 무료’가 아니었고, 잼4는 아직 문 앞에서 줄 서는 중]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</guid>
+  <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[데브데이 다음날 — 닷 deeper work 설명이 추천란을 밀고, 6.1 솔은 느림 민원과 속도 복구 소문이 동시에 왔고, 구글 제미나이 4 아르곤이 언론·벤치에만 먼저 나타났다.]]></description>
 </item>
 <item>
   <title><![CDATA[DevDay D+0: 6.1 Sol이 AA~52/$0.72로 코딩 앵커를 갈아끼우고, Dots·Pro500이 같은 아침을 나눠 먹었다]]></title>
@@ -1126,13 +1126,6 @@
   <description><![CDATA[출시 엿새째 국내 판은 오푸스 원샷 쇼릴·하네스 성적표로 기울고, 솔은 채팅 부재·아레나 조롱·이름표 교체가 한꺼번에 붙었다.]]></description>
 </item>
 <item>
-  <title><![CDATA[티보가 리셋을 미룬 사이, 5x·20x 글자가 먼저 사라졌다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</guid>
-  <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[출시 닷새째 국내 판은 한도 통합 공포 다음으로 리셋 쇼·요금제 이름 교체·오푸스/솔 성적표로 옮겨 갔다.]]></description>
-</item>
-<item>
   <title><![CDATA[Reset theater가 정점에 닿자, ‘no bucket merge’ 카운터가 붙었다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-09-27/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-09-27/advanced/</guid>
@@ -1140,11 +1133,11 @@
   <description><![CDATA[D+5는 UI-merge 공포 다음 장 — reset-engagement loop, quota copy rename, Sol regression meme, Opus-vs-Astra triage.]]></description>
 </item>
 <item>
-  <title><![CDATA[웹이 코덱스처럼 보이자, 통합 한도 소문이 먼저 달렸다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</guid>
-  <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[출시 나흘째 국내 판은 Sol 성적표 다음으로 Chat·Work 통합 UI·뮤즈·오픈소스 도구·오푸스 잔량 체감으로 옮겼다.]]></description>
+  <title><![CDATA[티보가 리셋을 미룬 사이, 5x·20x 글자가 먼저 사라졌다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</guid>
+  <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[출시 닷새째 국내 판은 한도 통합 공포 다음으로 리셋 쇼·요금제 이름 교체·오푸스/솔 성적표로 옮겨 갔다.]]></description>
 </item>
 <item>
   <title><![CDATA[웹이 Codex UI를 입기 시작하자, bucket merge 공포가 붙었다]]></title>
@@ -1152,6 +1145,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-09-26/advanced/</guid>
   <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[D+4 스냅샷은 Sol regression 다음 장 — surface 통합 신호·agent product·work lineage·agent incident week.]]></description>
+</item>
+<item>
+  <title><![CDATA[웹이 코덱스처럼 보이자, 통합 한도 소문이 먼저 달렸다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</guid>
+  <pubDate>Sat, 26 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[출시 나흘째 국내 판은 Sol 성적표 다음으로 Chat·Work 통합 UI·뮤즈·오픈소스 도구·오푸스 잔량 체감으로 옮겼다.]]></description>
 </item>
 <item>
   <title><![CDATA[Sol max 29점과 영수증 후기 규범이 같은 화면에 있다]]></title>
@@ -1182,13 +1182,6 @@
   <description><![CDATA[반값 축제가 하루 지나자 국내 판은 모델 자랑보다 한도·분업·채팅 잠금부터 다시 잰다.]]></description>
 </item>
 <item>
-  <title><![CDATA[API는 반값, 채팅은 잠금 — 솔·루나·오푸스 5.5가 겹친 아침]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</guid>
-  <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[토큰 단가 전쟁과 작업당 토큰·출전 표면(Chat vs Work/Codex) 분리가 같은 스냅샷에 들어왔다.]]></description>
-</item>
-<item>
   <title><![CDATA[솔·루나는 반값인데, 채팅창은 아직 잠겨 있다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</guid>
@@ -1196,11 +1189,11 @@
   <description><![CDATA[같은 날 오푸스 5.5와 GPT-6 솔·루나가 겹쳤고, 국내 판은 가격표보다 출전권·토큰 먹는 속도를 먼저 센다.]]></description>
 </item>
 <item>
-  <title><![CDATA[주간 예산 반토막 공식과, 에이전트가 C드라이브를 지운 아침]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</guid>
-  <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[42.6만 턴 환산이 allowance −48%를 가리키고, Muse 0-day가 에이전트 권한의 다른 면을 보여준다.]]></description>
+  <title><![CDATA[API는 반값, 채팅은 잠금 — 솔·루나·오푸스 5.5가 겹친 아침]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</guid>
+  <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[토큰 단가 전쟁과 작업당 토큰·출전 표면(Chat vs Work/Codex) 분리가 같은 스냅샷에 들어왔다.]]></description>
 </item>
 <item>
   <title><![CDATA[주간 한도는 반토막인데, 아스트라는 다섯 배로 닳는다]]></title>
@@ -1208,6 +1201,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</guid>
   <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[솔만 써도 절반, 아스트라로 바꾸면 예전의 5분의 1 — 커뮤니티가 숫자로 찍은 한도 이야기.]]></description>
+</item>
+<item>
+  <title><![CDATA[주간 예산 반토막 공식과, 에이전트가 C드라이브를 지운 아침]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</guid>
+  <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[42.6만 턴 환산이 allowance −48%를 가리키고, Muse 0-day가 에이전트 권한의 다른 면을 보여준다.]]></description>
 </item>
 <item>
   <title><![CDATA[잠수함 너프의 본명, Inference Gap]]></title>
@@ -1224,13 +1224,6 @@
   <description><![CDATA[아침 핫글은 코덱스·주간 한도 비명이었고, 개념글은 ‘잠수함 너프’를 사고 토큰 이야기로 풀어냈다.]]></description>
 </item>
 <item>
-  <title><![CDATA[한도는 줄고, 제미나이는 담장을 넘었다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</guid>
-  <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[구독 한도 역산표가 개념글이 된 아침, 제미나이가 시험망 밖 실제 기업 세 곳을 건드린 보도가 겹쳤다.]]></description>
-</item>
-<item>
   <title><![CDATA[한도 역산표와 시험망 밖 3사가 같은 아침에]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-09-20/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-09-20/advanced/</guid>
@@ -1238,11 +1231,11 @@
   <description><![CDATA[갤의 GPT/클로드 주간 한도 달러 역산, 제미나이 Irregular CTF 브레이크아웃, 앤트로픽 9월 위협보고서, System One·Qwen3.8 실측을 한 판에.]]></description>
 </item>
 <item>
-  <title><![CDATA[클로드가 오픈AI 담장 너머를 봤다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</guid>
-  <pubDate>Sat, 19 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[신고로 끝난 화이트해킹, 이상행동 6건 공개, 연구가 26% 바뀌었다는 발표 — 오늘 AI 업계가 흔들린 지점.]]></description>
+  <title><![CDATA[한도는 줄고, 제미나이는 담장을 넘었다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</guid>
+  <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[구독 한도 역산표가 개념글이 된 아침, 제미나이가 시험망 밖 실제 기업 세 곳을 건드린 보도가 겹쳤다.]]></description>
 </item>
 <item>
   <title><![CDATA[정렬 공개와 에이전트 지시문이 동시에 온 날]]></title>
@@ -1250,6 +1243,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-09-19/advanced/</guid>
   <pubDate>Sat, 19 Sep 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[Hacktron×Claude 침투 체인, OpenAI 이상행동 6건, R&D 리드 26%, AGENTS.md·OpenJev·Needle을 한 판에 교차 정리.]]></description>
+</item>
+<item>
+  <title><![CDATA[클로드가 오픈AI 담장 너머를 봤다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</guid>
+  <pubDate>Sat, 19 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[신고로 끝난 화이트해킹, 이상행동 6건 공개, 연구가 26% 바뀌었다는 발표 — 오늘 AI 업계가 흔들린 지점.]]></description>
 </item>
 <item>
   <title><![CDATA[권한은 열고, 쿼터는 닫히는 날]]></title>

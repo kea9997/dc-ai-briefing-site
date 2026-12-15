@@ -4,11 +4,11 @@
   --ink: #141820;
   --muted: #5c6570;
   --line: #e4dccf;
-  --accent: #c45c26;
+  --accent: #a34419;
   --accent-2: #1f4b7a;
   --chip: #efe7da;
   --ok: #1f6b4a;
-  --warn: #9a6b00;
+  --warn: #745000;
   --danger: #9b2c2c;
   --shadow: 0 10px 30px rgba(20, 24, 32, 0.06);
   --radius: 18px;
@@ -194,7 +194,7 @@ article.post th { background: #f3ebe0; }
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #c45c26;
+  color: #a34419;
 }
 .net-head h2 {
   margin: 0 0 0.4rem;
@@ -259,7 +259,7 @@ article.post th { background: #f3ebe0; }
 }
 .net-host {
   font-size: 0.75rem;
-  color: #8a939e;
+  color: #4a5561;
   word-break: break-all;
 }
 .net-blurb {
@@ -327,7 +327,7 @@ article.post th { background: #f3ebe0; }
   padding: 0 0.95rem;
   min-height: 2.15rem;
   border-radius: 999px;
-  background: #229ED9;
+  background: #096491;
   color: #fff !important;
   font-weight: 650;
   font-size: 0.9rem;
@@ -337,7 +337,7 @@ article.post th { background: #f3ebe0; }
   box-shadow: 0 1px 0 rgba(0,0,0,0.04);
 }
 .nav-telegram:hover {
-  background: #1b8bc0;
+  background: #096491;
   color: #fff !important;
 }
 .btn-telegram {
@@ -348,7 +348,7 @@ article.post th { background: #f3ebe0; }
   min-height: 2.55rem;
   padding: 0 1.15rem;
   border-radius: 999px;
-  background: #229ED9;
+  background: #096491;
   color: #fff !important;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -357,7 +357,7 @@ article.post th { background: #f3ebe0; }
   box-shadow: 0 6px 18px rgba(34, 158, 217, 0.28);
 }
 .btn-telegram:hover {
-  background: #1b8bc0;
+  background: #096491;
   color: #fff !important;
 }
 .hero-telegram {
@@ -468,7 +468,7 @@ article.post .btn-telegram {
 .share-link.share-telegram {
   background: #e8f6fc;
   border-color: #b7dced;
-  color: #1b8bc0;
+  color: #096491;
 }
 .share-link.share-telegram:hover {
   color: #14739f;
@@ -697,7 +697,7 @@ article.post .btn-telegram {
 .stay-strip-links a[href*="t.me"] {
   background: #e8f6fc;
   border-color: #b7dced;
-  color: #1b8bc0;
+  color: #096491;
 }
 
 /* ShareBar */
@@ -730,7 +730,7 @@ article.post .btn-telegram {
 .share-link.share-telegram-share {
   background: #e8f6fc;
   border-color: #b7dced;
-  color: #1b8bc0;
+  color: #096491;
 }
 .share-link.share-telegram-share:hover {
   color: #14739f;
@@ -832,7 +832,7 @@ article.post .btn-telegram {
   color: var(--muted);
   margin-bottom: 0.35rem;
 }
-.mb-chart-legend .mb-muted { color: var(--muted); opacity: 0.9; }
+.mb-chart-legend .mb-muted { color: var(--muted); opacity: 1; }
 .mb-swatch {
   display: inline-block;
   width: 0.7rem;
@@ -881,7 +881,7 @@ article.post .btn-telegram {
 .mb-bar-fill {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(90deg, #1f4b7a, #c45c26);
+  background: linear-gradient(90deg, #1f4b7a, #a34419);
   min-width: 4px;
 }
 .mb-bar-nums {
@@ -1139,7 +1139,7 @@ article.post .btn-telegram {
 }
 .mg-pick-best .mg-chip { color: #1f4b7a; background: #e4eef8; }
 .mg-pick-value .mg-chip { color: #1f6b4a; background: #e5f3eb; }
-.mg-pick-cheap .mg-chip { color: #9a6b00; background: #f8efd6; }
+.mg-pick-cheap .mg-chip { color: #745000; background: #f8efd6; }
 .mg-model {
   display: block;
   font-weight: 750;
@@ -1229,3 +1229,10 @@ h1,h2,h3{word-break:keep-all;overflow-wrap:anywhere}
 article.post{min-width:0;overflow-wrap:anywhere}
 article.post table{display:block;max-width:100%;overflow-x:auto}
 article.post pre{max-width:100%;overflow-x:auto}
+
+.latest-story { display:grid; gap:.3rem; margin-block:1rem; border-left:3px solid #996035; padding-left:.9rem; color:var(--ink); }
+.latest-story time { color:#75451e; font-size:.875rem; font-weight:650; }
+.latest-story strong { font-size:1.06rem; line-height:1.5; text-wrap:pretty; }
+.latest-story:hover strong { text-decoration:underline; }
+.nav-telegram:hover,.btn-telegram:hover { background:#064d74; }
+.hero .eyebrow,.mg-eyebrow { color:#784621; }

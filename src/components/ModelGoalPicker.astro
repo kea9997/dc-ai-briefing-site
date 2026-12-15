@@ -30,7 +30,7 @@ const lanePayload = {
   <div class="mg-head">
     <div class="mg-head-text">
       <p class="mg-eyebrow">한국어로 한눈에</p>
-      <h2 class="mg-title">목적별 모델 고르기</h2>
+      {isFull ? <h1 class="mg-title">목적별 모델 고르기</h1> : <h2 class="mg-title">목적별 모델 고르기</h2>}
       <p class="mg-lead">
         영문 리더보드를 그대로 붙이지 않습니다. <strong>무엇을 할지</strong> 고르면
         <strong>가성비 · 가장 좋음 · 가장 쌈</strong> 후보가 바로 보입니다.

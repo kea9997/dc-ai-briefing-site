@@ -23,6 +23,8 @@
 - [로컬 LLM](https://ai.optiwork.co.kr/topics/local-llm/)
 - [모델 출시·가격](https://ai.optiwork.co.kr/topics/model-launch/)
 - [목적별 모델 고르기](https://ai.optiwork.co.kr/models/)
+- [로컬 LLM 실측 비교](https://ai.optiwork.co.kr/benchmarks/)
+- [기사 검색](https://ai.optiwork.co.kr/search/)
 
 ## 운영과 구독
 

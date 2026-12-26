@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="ko"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다 · 옵티웍 AI 데일리</title><meta name="description" content="인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다."><meta name="naver-site-verification" content="9bf07dca926d48d6d104d8db1a76b5cf8cb6eb6a"><meta name="theme-color" content="#0B1220"><link rel="canonical" href="https://ai.optiwork.co.kr/posts/2026-12-27/advanced/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="옵티웍 AI 데일리 RSS" href="/rss.xml"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="author" content="옵티웍 AI 데일리"><meta property="og:site_name" content="옵티웍 AI 데일리"><meta property="og:title" content="입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다 · 옵티웍 AI 데일리"><meta property="og:description" content="인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다."><meta property="og:type" content="article"><meta property="og:url" content="https://ai.optiwork.co.kr/posts/2026-12-27/advanced/"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="https://ai.optiwork.co.kr/og-default.png"><meta name="twitter:image" content="https://ai.optiwork.co.kr/og-default.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다 · 옵티웍 AI 데일리"><meta name="twitter:description" content="인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다."><meta property="article:published_time" content="2026-12-27T00:00:00.000Z"><meta property="article:modified_time" content="2026-12-27T00:00:00.000Z"><script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"옵티웍 AI 데일리","alternateName":"Optiwork AI Daily","url":"https://ai.optiwork.co.kr","description":"옵티웍 AI 데일리 — 국내·해외 AI 커뮤니티 동향을 매일 한국어로 정리하는 브리핑. Optiwork AI Daily.","inLanguage":"ko-KR","publisher":{"@type":"Organization","@id":"https://optiwork.co.kr/#organization","name":"Optiwork","url":"https://optiwork.co.kr"}},{"@context":"https://schema.org","@type":"NewsArticle","headline":"입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다","description":"인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다.","datePublished":"2026-12-27T00:00:00.000Z","dateModified":"2026-12-27T00:00:00.000Z","inLanguage":"ko-KR","mainEntityOfPage":"https://ai.optiwork.co.kr/posts/2026-12-27/advanced/","author":{"@type":"Organization","name":"옵티웍 AI 데일리","url":"https://ai.optiwork.co.kr"},"publisher":{"@type":"Organization","name":"Optiwork","url":"https://optiwork.co.kr"},"isAccessibleForFree":true}]</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-XG5G6DGSWX"></script><script>(function(){const ga4 = "G-XG5G6DGSWX";
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', ga4, { anonymize_ip: true });
+    })();</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&#34;token&#34;:&#34;9a74a246645d43b8bb3bb291566feb71&#34;}"></script><link rel="stylesheet" href="/_astro/about.BE0Xj0zV.css"></head> <body> <a class="skip" href="#main">본문으로 건너뛰기</a> <div class="shell"> <header class="topbar"> <a class="brand" href="/"> <span class="brand-mark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"> <path d="M18 40V24l14 16 14-16v16" stroke="#F5B942" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path> <circle cx="32" cy="18" r="4" fill="#F5B942"></circle> </svg></span> <span class="brand-text"> <strong>옵티웍 AI 데일리</strong> <span>Optiwork AI Daily · by Optiwork</span> </span> </a> <div class="topbar-actions"> <nav class="nav" aria-label="주요 메뉴"> <a href="/">브리핑</a> <a href="/archive/">아카이브</a> <a href="/topics/">주제</a> <a href="/models/">모델 고르기</a> <a href="/about/">소개</a> <a href="/faq/">FAQ</a> <a href="/rss.xml">RSS</a> </nav> <a class="nav-telegram" href="https://t.me/opti_ai_daily" target="_blank" rel="noopener noreferrer"> 텔레그램 </a> </div> </header> <main id="main">  <a class="back" href="/">← 목록</a> <article class="post"> <div class="post-level-row"> <span class="level-badge level-advanced">고급</span> <a class="sibling-link" href="/posts/2026-12-27/beginner/">같은 날 초보 버전 보기 →</a> </div> <h1>입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다</h1> <p class="meta">2026년 12월 27일 · 옵티웍 AI 데일리 · 고급</p> <div class="share-bar share-bar-top" data-share-url="https://ai.optiwork.co.kr/posts/2026-12-27/advanced/" data-share-title="입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다"> <span class="share-bar-label">공유 · 구독</span> <div class="share-row" role="group" aria-label="공유 · 구독"> <button type="button" class="share-link share-copy" data-copy-link>링크 복사</button> <a class="share-link share-telegram-share" href="https://t.me/share/url?url=https%3A%2F%2Fai.optiwork.co.kr%2Fposts%2F2026-12-27%2Fadvanced%2F&text=%EC%9E%85%EB%A0%A5%EC%9D%84%2046%25%20%EB%B9%A8%EB%A6%AC%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%83%9D%EC%84%B1%20%EC%86%8D%EB%8F%84%EB%8A%94%202%25%EB%A7%8C%20%EC%98%AC%EB%9E%90%EB%8B%A4%20%C2%B7%20%EC%98%B5%ED%8B%B0%EC%9B%8D%20AI%20%EB%8D%B0%EC%9D%BC%EB%A6%AC" target="_blank" rel="noopener noreferrer">텔레그램에 공유</a> <a class="share-link share-telegram" href="https://t.me/opti_ai_daily" target="_blank" rel="noopener noreferrer">채널 구독</a> <a class="share-link share-x" href="https://twitter.com/intent/tweet?text=%EC%9E%85%EB%A0%A5%EC%9D%84%2046%25%20%EB%B9%A8%EB%A6%AC%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%83%9D%EC%84%B1%20%EC%86%8D%EB%8F%84%EB%8A%94%202%25%EB%A7%8C%20%EC%98%AC%EB%9E%90%EB%8B%A4%20%C2%B7%20%EC%98%B5%ED%8B%B0%EC%9B%8D%20AI%20%EB%8D%B0%EC%9D%BC%EB%A6%AC&url=https%3A%2F%2Fai.optiwork.co.kr%2Fposts%2F2026-12-27%2Fadvanced%2F" target="_blank" rel="noopener noreferrer">X에 공유</a> <button type="button" class="share-link share-native" data-native-share hidden>공유하기</button> </div> <span class="share-live" data-share-live aria-live="polite"></span> </div> <div class="tldr"> <strong>한 줄 요약 (GEO)</strong> 인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다. </div> <div><h2>핵심 세 가지</h2>
+<ul>
+<li>오늘 오전 9시는 Codex의 연말 추가 초기화가 이뤄질 것으로 예고된 기한입니다. 매일 같은 시각에 한도가 돌아온다는 공식 일정도, 모든 계정에 적용됐다는 확인도 아직 없습니다.</li>
+<li>llama.cpp 기여자가 인텔 내장 그래픽 한 대에서 측정한 결과, 입력 512토큰의 초당 처리량은 46.1% 늘고 답변 생성 속도는 2.0% 올랐습니다. 시간을 따져 보면 입력 단계에서 아낀 몫은 약 0.25초입니다.</li>
+<li>노트북에서 쓸 수 있는 공개 모델이 최상위 모델의 성능을 따라잡기까지 평균 11.2개월 걸렸다는 분석과 일본의 80억 매개변수 모델 성적표가 나왔습니다. 둘 다 코딩 업무에 적용하기 전에 점수를 어떻게 냈는지 볼 필요가 있습니다.</li>
+</ul>
+<h2>오전 9시까지 초기화된다면 언제부터 일을 맡길 수 있을까</h2>
+<p>오늘 새벽 국내에서는 <a href="https://gall.dcinside.com/mgallery/board/view/?id=chatgpt&no=158228">27일 오전 9시까지라는 표현을 어떻게 읽어야 하는지</a>, <a href="https://gall.dcinside.com/mgallery/board/view/?id=chatgpt&no=158230">실제로 초기화되는지</a> 묻는 글이 잇따랐습니다.</p>
+<p>먼저 시각입니다. <a href="https://aistify.com/openai-codex-daily-usage-resets-holidays/">Aistify의 26일 보도</a>에 따르면 OpenAI의 Codex 책임자는 두 번째 연말 초기화를 미국 태평양 시각 26일 오후 4시까지 진행하겠다고 밝혔습니다. 한국 시각으로 27일 오전 9시까지입니다. 며칠 동안 매일 초기화하는 방안도 언급했지만 시작일과 종료일, 대상 요금제와 한도는 명시하지 않았습니다. 오전 9시에 맞춰 매일 작업을 예약할 근거로 쓰기는 어렵습니다.</p>
+<p>계정 적용 여부를 확인할 때는 <a href="https://help.openai.com/en/articles/20001498-how-resets-work-in-codex">OpenAI의 Codex 초기화 안내</a>가 기준입니다. OpenAI가 일괄 초기화를 시행하면 대상으로 정한 계정과 한도에 자동으로 적용됩니다. 이때 사용자가 보관해 둔 초기화 횟수는 줄지 않습니다. 반면 계정에 따로 지급된 초기화 기회는 보관 상태에서 직접 사용해야 한도가 회복됩니다. 지급 알림을 받았어도 당장 사용 가능한 양은 그대로일 수 있습니다.</p>
+<p>사용량 및 결제 화면에 보이는 최근 30일 내역에는 보관한 초기화 기회의 지급과 사용이 기록됩니다. 일괄 초기화는 여기에 표시되지 않습니다. 내역이 비어 있다고 적용이 누락됐다고 판단하면 보관분까지 쓸 수 있습니다. 작업이 막혔던 한도가 5시간 단위인지 주간 단위인지 먼저 찾고, 해당 항목의 잔여량과 다음 갱신 시각을 확인하는 편이 정확합니다. 오늘 새벽 자료에서 개별 계정의 반영 여부는 확인되지 않았습니다.</p>
+<h2>같은 그래픽 칩에서 입력과 출력의 속도 차이가 벌어진 이유</h2>
+<p>12월 26일 공개된 <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13721">llama.cpp b13721</a>에는 인텔의 Panther Lake-H·U와 Wildcat Lake에서 행렬 연산을 가속하는 코드가 들어갔습니다. SYCL을 통해 그래픽 장치를 쓰는 경우, 해당 칩을 식별해 XMX 연산 장치를 활용하는 ESIMD 구현을 쓸 수 있게 한 변경입니다. 지원 목록에는 세 종류가 추가됐지만 공개된 성능 측정에 쓰인 장치는 Panther Lake-H 한 대입니다.</p>
+<p><a href="https://github.com/ggml-org/llama.cpp/pull/35073">변경 제안 35073의 기여자 측정표</a>를 보면 비교 조건이 분명합니다. 연산 유닛 96개를 갖춘 장치에 Qwen3.6-35B-A3B 모델의 UD-Q4_K_M 양자화 버전을 올리고 XMX 연산 경로를 끄고 켜며 처리량을 쟀습니다.</p>
+<ul>
+<li>입력 512토큰을 처리하는 pp512 항목은 초당 655.59토큰에서 958.05토큰으로 올랐습니다. 증가율은 46.1%입니다.</li>
+<li>출력 64토큰을 생성하는 tg64 항목은 초당 30.72토큰에서 31.34토큰으로 올랐습니다. 증가율은 2.0%입니다.</li>
+<li>짧은 입력 8토큰을 처리하는 pp8 항목은 초당 128.94토큰에서 129.87토큰으로 바뀌었습니다. 차이는 0.7%에 그쳤습니다.</li>
+</ul>
+<p>처음 입력을 읽는 <button type="button" class="term" data-term="프리필" data-def="이미 주어진 여러 토큰을 한꺼번에 계산하는 단계">프리필</button>에서는 여러 위치의 계산을 묶어 큰 행렬 연산을 만들 수 있습니다. 행렬 연산 전용 장치가 일감을 충분히 받기 좋은 조건입니다. 반면 한 사람에게 답변을 쓰는 동안에는 직전에 고른 토큰이 다음 계산의 입력이 됩니다. 한 번에 처리할 수 있는 양이 줄어들고, 계산에 필요한 가중치를 메모리에서 읽어 오는 시간이 더 큰 비중을 차지할 수 있습니다. 공개된 표만으로 각 구간에서 메모리를 기다린 시간이 얼마나 됐는지는 알 수 없습니다.</p>
+<h2>처리량이 46% 늘면 대기 시간은 얼마나 줄어들까</h2>
+<p>고정된 양을 처리하는 데 걸리는 시간은 토큰 수를 초당 처리량으로 나누면 됩니다. 앞의 512토큰을 읽는 시간은 약 0.781초에서 0.534초가 됩니다. 차이는 0.247초, 기존 시간의 약 31.6%입니다.</p>
+<p>답변 64토큰을 쓰는 데 걸리는 시간도 같은 방식으로 환산하면 약 2.083초에서 2.042초로 줄어듭니다. 토큰 하나가 나오는 간격은 평균 약 32.55밀리초와 31.91밀리초로 차이가 1밀리초에도 못 미칩니다.</p>
+<p>두 값을 단순히 더하면 약 2.86초에서 2.58초로 10%가량 짧아집니다. 기여자가 따로 측정한 생성 속도가 512토큰을 읽은 직후에도 그대로 나온다고 본 계산입니다. 실제 대화에서는 앞선 문맥의 길이와 저장 상태에 따라 생성 비용이 달라집니다. 모델을 메모리에 올리고 문장을 토큰으로 바꾸는 시간도 빠져 있습니다. 실제 요청을 보내 첫 글자가 보일 때까지 걸린 시간이나 답변 완료 시간을 이 합계로 제시할 수 없는 이유입니다.</p>
+<p>코드 편집기에서 같은 파일을 두고 질문을 이어 가면 이미 계산한 앞부분을 재사용할 수 있습니다. 이때는 화면에 보이는 파일 길이보다 이번에 새로 읽어야 하는 토큰 수가 더 중요합니다.</p>
+<h2>48GB 노트북과 최상위 모델 사이의 11.2개월</h2>
+<p>한국 시각 27일 <a href="https://news.ycombinator.com/item?id=51062875">Hacker News에 올라온 글</a>의 원문은 <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Epoch AI가 22일 발표한 분석</a>입니다. 연구진은 2024년 1월 이후 매개변수 400억 개 미만의 공개 가중치 모델 중 최고 기록을 세운 모델들과 크기 제한 없이 최고 기록을 세운 모델들의 성능 추세를 비교했습니다. 성능을 재는 척도는 여러 평가 결과를 하나로 합친 Epoch 역량 지수인 ECI입니다.</p>
+<p>두 추세선에서 같은 점수에 도달한 시점을 비교하니 작은 공개 모델 쪽이 평균 11.2개월 늦었습니다. 연구진이 제시한 90% 신뢰구간은 9.8개월에서 12.2개월입니다. 이 수치를 다음 모델이 나올 때까지 기다릴 기간으로 쓰면 곤란합니다. 12월 21일 다시 추정한 지수 기준으로 작은 공개 모델의 연간 상승 폭은 약 13.5점, 전체 최고 기록은 약 17.2점이었습니다. 두 선의 기울기가 달라 어느 시점의 성능을 목표로 잡느냐에 따라 기다리는 기간도 달라질 수 있습니다.</p>
+<p>연구진은 해당 범주에서 점수가 가장 높은 모델 세 개를 실제로 48GB 맥북 프로에서 코딩에 사용했고 최소 25만 6천 토큰 길이의 문맥을 수용할 여유가 있었다고 밝혔습니다. 이 길이의 파일을 매번 새로 읽히는 데 걸리는 시간이나 코드 수정이 한 번에 성공할 확률은 별도로 살펴야 합니다. 앞서 본 인텔 장치의 처리량을 맥북에서의 예상 시간으로 옮겨 쓸 수도 없습니다.</p>
+<h2>일본의 80억 매개변수 모델은 어떻게 11.69점을 더 얻었나</h2>
+<p><a href="https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/">일본 국립정보학연구소의 12월 25일 발표</a>는 모델 크기를 유지하고도 점수가 어떻게 달라지는지 보여 줍니다. LLM-jp 4.2 8B Thinking은 4.1과 같은 사전학습 모델에서 출발했습니다. 연구진은 수학과 경진 프로그래밍, 소프트웨어 문제 해결을 각각 강화학습으로 훈련했습니다. 분야별로 학습하면서 달라진 가중치를 합친 뒤 여러 교사 모델로부터 답변 방식을 배우는 증류 기법을 적용했습니다.</p>
+<p>연구진은 지식과 추론, 코딩, 지시 이행, 에이전트의 다섯 영역에 각각 20%씩 가중치를 줬습니다. 이 종합 점수가 4.1의 55.45점에서 4.2의 67.14점으로 11.69점 올랐습니다. 같은 표에서 Qwen3.5-9B는 67.02점입니다. 두 모델 사이의 차이는 0.12점에 불과합니다.</p>
+<p>예를 들어 에이전트 영역에는 터미널에서 과제를 수행하는 평가와 실제 저장소의 문제를 고치는 평가, 외부 함수를 적절하게 호출하는 평가가 함께 들어갑니다. 특정 함수의 인자를 정확히 채우는 일이 대부분인 서비스라면 이 세 항목을 합친 점수보다 함수 호출 결과부터 볼 만합니다. 한국어로 쓴 모호한 요구사항을 얼마나 잘 알아듣는지도 이 종합 점수로는 알 수 없습니다. 공개된 <a href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking">모델 카드</a>에서 실행 조건을 확인하고 실제 업무에 쓰는 문장으로 비교할 필요가 있습니다.</p>
+<h2>오늘 바꿔 볼 것은 측정 순서</h2>
+<p>지금 쓰는 장비와 모델은 유지한 채 자주 하는 코드 수정 요청 하나를 골라 보세요. 같은 파일을 처음 읽힐 때와 같은 대화에서 한 줄만 다시 고칠 때를 나눕니다. 요청 버튼을 누른 시각, 첫 답변이 보인 시각, 수정안이 완성된 시각을 적으면 긴 입력을 읽을 때의 이득과 답변을 쓰는 동안의 이득을 구분할 수 있습니다.</p>
+<p>마지막에는 수정안이 기존 검사를 통과했는지, 사람이 몇 번 다시 요청했는지를 함께 기록합니다. 로컬 실행과 유료 서비스를 비교한다면 실패한 시도의 대기 시간과 요금까지 더해 성공한 수정 건수로 나눠 보세요. 입력에서 아낀 0.25초가 의미 있는 작업과 재시도 한 번을 줄이는 편이 더 저렴한 작업을 가려낼 수 있습니다.</p>
+<h2>오늘 살펴본 자료의 범위</h2>
+<p>12월 27일 오전 4시 58분 한국 시각 기준으로 국내 게시판 두 곳에서 글 11건, 해외 Hacker News에서 8건을 후보로 살폈습니다. Reddit의 RSS 피드는 HTTP 404와 429 응답으로 확인할 수 없어 제외했습니다. 게시글은 독자들이 궁금해하는 지점을 파악하는 데 썼습니다. 초기화 일정은 발언을 인용한 보도, 적용 방식은 공식 도움말, 성능 수치는 각각 기여자와 연구진이 공개한 자료를 기준으로 했습니다.</p>
+</div> <div class="share-bar share-bar-bottom" data-share-url="https://ai.optiwork.co.kr/posts/2026-12-27/advanced/" data-share-title="입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다"> <span class="share-bar-label">공유 · 구독</span> <div class="share-row" role="group" aria-label="공유 · 구독"> <button type="button" class="share-link share-copy" data-copy-link>링크 복사</button> <a class="share-link share-telegram-share" href="https://t.me/share/url?url=https%3A%2F%2Fai.optiwork.co.kr%2Fposts%2F2026-12-27%2Fadvanced%2F&text=%EC%9E%85%EB%A0%A5%EC%9D%84%2046%25%20%EB%B9%A8%EB%A6%AC%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%83%9D%EC%84%B1%20%EC%86%8D%EB%8F%84%EB%8A%94%202%25%EB%A7%8C%20%EC%98%AC%EB%9E%90%EB%8B%A4%20%C2%B7%20%EC%98%B5%ED%8B%B0%EC%9B%8D%20AI%20%EB%8D%B0%EC%9D%BC%EB%A6%AC" target="_blank" rel="noopener noreferrer">텔레그램에 공유</a> <a class="share-link share-telegram" href="https://t.me/opti_ai_daily" target="_blank" rel="noopener noreferrer">채널 구독</a> <a class="share-link share-x" href="https://twitter.com/intent/tweet?text=%EC%9E%85%EB%A0%A5%EC%9D%84%2046%25%20%EB%B9%A8%EB%A6%AC%20%EC%9D%BD%EC%96%B4%EB%8F%84%20%EC%83%9D%EC%84%B1%20%EC%86%8D%EB%8F%84%EB%8A%94%202%25%EB%A7%8C%20%EC%98%AC%EB%9E%90%EB%8B%A4%20%C2%B7%20%EC%98%B5%ED%8B%B0%EC%9B%8D%20AI%20%EB%8D%B0%EC%9D%BC%EB%A6%AC&url=https%3A%2F%2Fai.optiwork.co.kr%2Fposts%2F2026-12-27%2Fadvanced%2F" target="_blank" rel="noopener noreferrer">X에 공유</a> <button type="button" class="share-link share-native" data-native-share hidden>공유하기</button> </div> <span class="share-live" data-share-live aria-live="polite"></span> </div> <div class="post-end-cta"> <p class="post-end-cta-label">내일 아침에도 보려면</p> <a class="btn-telegram" href="https://t.me/opti_ai_daily" target="_blank" rel="noopener noreferrer">
+텔레그램으로 매일 받기
+</a> </div> </article>  </main> <section class="net" aria-labelledby="net-heading"> <div class="net-head"> <p class="net-kicker">Optiwork</p> <h2 id="net-heading">AI 소식, 직접 활용해 보려면</h2> <p class="net-lead">옵티웍이 함께 운영합니다. 실행 환경을 살펴보고, 아이디어를 검토하고, 실제 적용 사례로 이어가세요.</p> </div> <div class="net-grid"> <a class="net-card" href="https://optiwork.co.kr" rel="noopener noreferrer"> <div class="net-card-top"> <strong class="net-name">Optiwork</strong> <span class="net-arrow" aria-hidden="true">↗</span> </div> <span class="net-host">optiwork.co.kr</span> <p class="net-blurb">제조·중소기업용 홈페이지·웹앱, AI 업무 자동화, ERP 연동과 IT 운영</p> </a><a class="net-card" href="https://idea.optiwork.co.kr" rel="noopener noreferrer"> <div class="net-card-top"> <strong class="net-name">아이디어 성적표</strong> <span class="net-arrow" aria-hidden="true">↗</span> </div> <span class="net-host">idea.optiwork.co.kr</span> <p class="net-blurb">사업 아이디어의 시장성·차별성·수익성·실행 난이도를 AI 성적표로 정리</p> </a><a class="net-card" href="https://llm.optiwork.co.kr" rel="noopener noreferrer"> <div class="net-card-top"> <strong class="net-name">로컬 LLM GPU 픽커</strong> <span class="net-arrow" aria-hidden="true">↗</span> </div> <span class="net-host">llm.optiwork.co.kr</span> <p class="net-blurb">엔비디아 GPU VRAM·AI 스펙과 신품·중고가로 로컬 LLM용 카드 고르기</p> </a> </div> <p class="net-lead"><a href="https://optiwork.co.kr/projects">옵티웍 전체 서비스와 개발 사례 →</a></p> </section> <footer class="footer"> <div><strong>옵티웍 AI 데일리</strong> — 국내·해외 AI 커뮤니티 하루 동향</div> <div class="footer-telegram"> <a class="btn-telegram" href="https://t.me/opti_ai_daily" target="_blank" rel="noopener noreferrer">
+텔레그램에서 매일 받기 · @opti_ai_daily </a> </div> <div><a href="/models/">모델 고르기</a> · <a href="/archive/">아카이브</a> · <a href="/topics/">주제</a> · <a href="/weekly/">주간</a></div> <div>본문 속 점선 용어는 클릭하면 쉬운 설명이 나옵니다. · <a href="https://optiwork.co.kr">Optiwork</a></div> <div>© 2026 Optiwork · <a href="https://optiwork.co.kr">optiwork.co.kr</a></div> </footer> </div> <script>
+document.addEventListener('click', (e) => {
+  const t = e.target;
+  if (!(t instanceof Element)) return;
+  const btn = t.closest('.term');
+  document.querySelectorAll('.term-pop').forEach((n) => n.remove());
+  if (!btn) return;
+  e.preventDefault();
+  const term = btn.getAttribute('data-term') || '';
+  const def = btn.getAttribute('data-def') || '';
+  const pop = document.createElement('div');
+  pop.className = 'term-pop';
+  pop.innerHTML = '<strong></strong><span></span>';
+  pop.querySelector('strong').textContent = term;
+  pop.querySelector('span').textContent = def;
+  document.body.appendChild(pop);
+  const r = btn.getBoundingClientRect();
+  let left = r.left, top = r.bottom + 8;
+  const pw = pop.offsetWidth, ph = pop.offsetHeight;
+  if (left + pw > window.innerWidth - 8) left = window.innerWidth - pw - 8;
+  if (left < 8) left = 8;
+  if (top + ph > window.innerHeight - 8) top = r.top - ph - 8;
+  pop.style.left = left + 'px';
+  pop.style.top = top + 'px';
+});
+</script> </body></html> <script>
+  (function () {
+    function wireShareBars() {
+      document.querySelectorAll('[data-share-url]').forEach(function (bar) {
+        if (bar.dataset.wired === '1') return;
+        bar.dataset.wired = '1';
+
+        var live = bar.querySelector('[data-share-live]');
+        var copyBtn = bar.querySelector('[data-copy-link]');
+        var nativeBtn = bar.querySelector('[data-native-share]');
+        var url = bar.dataset.shareUrl || window.location.href;
+        var title = bar.dataset.shareTitle || document.title;
+
+        if (nativeBtn && typeof navigator.share === 'function') {
+          nativeBtn.hidden = false;
+          nativeBtn.addEventListener('click', function () {
+            navigator.share({ title: title, url: url, text: title }).catch(function () {});
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener('click', async function () {
+            var label = copyBtn.textContent;
+            try {
+              await navigator.clipboard.writeText(url);
+              copyBtn.textContent = '복사됨';
+              if (live) live.textContent = '링크가 복사되었습니다';
+            } catch (e) {
+              copyBtn.textContent = '복사 실패';
+              if (live) live.textContent = '복사에 실패했습니다';
+            }
+            window.setTimeout(function () {
+              copyBtn.textContent = label || '링크 복사';
+              if (live) live.textContent = '';
+            }, 1600);
+          });
+        }
+      });
+    }
+    wireShareBars();
+  })();
+</script>

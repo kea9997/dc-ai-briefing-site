@@ -6,6 +6,20 @@
   <description>옵티웍 AI 데일리 — 국내·해외 AI 커뮤니티 동향을 매일 한국어로 정리하는 브리핑. Optiwork AI Daily.</description>
   <language>ko</language>
   <item>
+  <title><![CDATA[입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-27/advanced/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-27/advanced/</guid>
+  <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다.]]></description>
+</item>
+<item>
+  <title><![CDATA[코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-12-27/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-12-27/beginner/</guid>
+  <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[새벽 게시판에 두 시각이 함께 등장했습니다. 연말 초기화 예고를 한국 시간으로 풀어 보고 내 계정에 남은 양을 어디서 확인하는지 살펴봅니다.]]></description>
+</item>
+<item>
   <title><![CDATA[직원보다 에이전트가 여덟 배 많은 회사가 나온 날, Go는 ‘설명 못 하는 코드는 닫겠다’고 했다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-12-16/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-12-16/advanced/</guid>
@@ -482,18 +496,18 @@
   <description><![CDATA[AI 칩 회사를 33년 이끈 사람이 하룻밤 새 물러났다. 같은 밤 구글은 싸고 빠른 새 모델을 풀었고, 국내 갤러리는 새벽에 들어온 ‘한도 초기화권’부터 확인했다.]]></description>
 </item>
 <item>
-  <title><![CDATA[출력 토큰 0원짜리 모델이 나온 날, OpenAI는 채팅과 코딩의 지갑을 합치기로 했다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</guid>
-  <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[한쪽은 ‘생성하지 않는 추론’으로 라우팅 비용을 0에 가깝게 내렸고, 다른 쪽은 12월부터 채팅·Codex를 한 토큰 풀로 묶는다. 이번 주의 변수는 점수가 아니라 라우터와 계량(metering) 레이어다.]]></description>
-</item>
-<item>
   <title><![CDATA[코딩을 많이 하면 채팅이 멈춘다 — 12월, ChatGPT 지갑이 하나로 합쳐진다]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-11-12/beginner/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-11-12/beginner/</guid>
   <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[어제 밤 국내 갤러리는 ‘채팅과 코딩이 한 한도를 나눠 쓰는 12월’을 두고 둘로 갈렸다. 같은 시각 엔비디아 이사회는 CEO의 거취를 논의했고, 알리바바는 2주만 쓸 수 있는 새 1군 모델을 열었다.]]></description>
+</item>
+<item>
+  <title><![CDATA[출력 토큰 0원짜리 모델이 나온 날, OpenAI는 채팅과 코딩의 지갑을 합치기로 했다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</guid>
+  <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[한쪽은 ‘생성하지 않는 추론’으로 라우팅 비용을 0에 가깝게 내렸고, 다른 쪽은 12월부터 채팅·Codex를 한 토큰 풀로 묶는다. 이번 주의 변수는 점수가 아니라 라우터와 계량(metering) 레이어다.]]></description>
 </item>
 <item>
   <title><![CDATA[카본은 열렸는데, 보드의 칸은 하나도 바뀌지 않았다]]></title>
@@ -1182,13 +1196,6 @@
   <description><![CDATA[반값 축제가 하루 지나자 국내 판은 모델 자랑보다 한도·분업·채팅 잠금부터 다시 잰다.]]></description>
 </item>
 <item>
-  <title><![CDATA[솔·루나는 반값인데, 채팅창은 아직 잠겨 있다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</guid>
-  <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[같은 날 오푸스 5.5와 GPT-6 솔·루나가 겹쳤고, 국내 판은 가격표보다 출전권·토큰 먹는 속도를 먼저 센다.]]></description>
-</item>
-<item>
   <title><![CDATA[API는 반값, 채팅은 잠금 — 솔·루나·오푸스 5.5가 겹친 아침]]></title>
   <link>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</link>
   <guid>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</guid>
@@ -1196,11 +1203,11 @@
   <description><![CDATA[토큰 단가 전쟁과 작업당 토큰·출전 표면(Chat vs Work/Codex) 분리가 같은 스냅샷에 들어왔다.]]></description>
 </item>
 <item>
-  <title><![CDATA[주간 한도는 반토막인데, 아스트라는 다섯 배로 닳는다]]></title>
-  <link>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</link>
-  <guid>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</guid>
-  <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-  <description><![CDATA[솔만 써도 절반, 아스트라로 바꾸면 예전의 5분의 1 — 커뮤니티가 숫자로 찍은 한도 이야기.]]></description>
+  <title><![CDATA[솔·루나는 반값인데, 채팅창은 아직 잠겨 있다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</guid>
+  <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[같은 날 오푸스 5.5와 GPT-6 솔·루나가 겹쳤고, 국내 판은 가격표보다 출전권·토큰 먹는 속도를 먼저 센다.]]></description>
 </item>
 <item>
   <title><![CDATA[주간 예산 반토막 공식과, 에이전트가 C드라이브를 지운 아침]]></title>
@@ -1208,6 +1215,13 @@
   <guid>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</guid>
   <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
   <description><![CDATA[42.6만 턴 환산이 allowance −48%를 가리키고, Muse 0-day가 에이전트 권한의 다른 면을 보여준다.]]></description>
+</item>
+<item>
+  <title><![CDATA[주간 한도는 반토막인데, 아스트라는 다섯 배로 닳는다]]></title>
+  <link>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</link>
+  <guid>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</guid>
+  <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+  <description><![CDATA[솔만 써도 절반, 아스트라로 바꾸면 예전의 5분의 1 — 커뮤니티가 숫자로 찍은 한도 이야기.]]></description>
 </item>
 <item>
   <title><![CDATA[잠수함 너프의 본명, Inference Gap]]></title>

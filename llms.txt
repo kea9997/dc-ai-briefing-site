@@ -1,63 +1,35 @@
 # 옵티웍 AI 데일리 (Optiwork AI Daily)
 
-> 국내·해외 AI 커뮤니티 동향을 매일 한국어로 정리하는 브리핑. Optiwork의 AI 인사이트 채널.
+> 국내외 AI 커뮤니티에서 나온 질문과 기술 소식을 한국어로 정리합니다. 초보 편은 개념과 사용 방법을, 고급 편은 실험 조건과 실무 적용의 한계를 다룹니다. 발행일은 한국 시간(Asia/Seoul) 기준입니다.
 
-사이트: https://ai.optiwork.co.kr
-언어: ko (한국어)
-발행: 매일 초보·고급 두 버전
-텔레그램: https://t.me/opti_ai_daily (@opti_ai_daily)
-운영: Optiwork (https://optiwork.co.kr)
+## 최신 브리핑
 
-이 파일은 LLM·검색 에이전트가 사이트를 빠르게 파악하도록 돕는 llms.txt입니다.
+- [2026-12-27 · 초보 · 코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까](https://ai.optiwork.co.kr/posts/2026-12-27/beginner/)
+- [2026-12-27 · 고급 · 입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다](https://ai.optiwork.co.kr/posts/2026-12-27/advanced/)
 
-## 핵심 URL
+## 출처와 인용
 
-- 홈: https://ai.optiwork.co.kr/
-- 소개: https://ai.optiwork.co.kr/about/
-- FAQ: https://ai.optiwork.co.kr/faq/
-- 아카이브: https://ai.optiwork.co.kr/archive/
-- 주제 허브: https://ai.optiwork.co.kr/topics/
-- 주간 묶음: https://ai.optiwork.co.kr/weekly/
-- 모델 판세: https://ai.optiwork.co.kr/models/
-- RSS: https://ai.optiwork.co.kr/rss.xml
-- Sitemap: https://ai.optiwork.co.kr/sitemap-index.xml
-- Sitemap (alias): https://ai.optiwork.co.kr/sitemap.xml
-- 이 파일: https://ai.optiwork.co.kr/llms.txt
+국내 AI 커뮤니티와 아카라이브 AI 언어모델 로컬 채널, Hacker News의 공개 논의를 살핍니다. Reddit은 공개 검색 결과를 통해 주제를 찾는 데만 활용합니다. 각 호에서 실제로 확인한 자료는 본문 링크를 참고하세요.
 
-## 글 URL 패턴
+인용할 때는 글의 제목과 발행일, 초보·고급 구분과 해당 글의 주소를 함께 적어 주세요. 커뮤니티의 사용 경험과 공식 발표를 구분하고, 성능 수치에는 원문의 측정 조건을 함께 밝혀 주세요.
 
-매일 같은 날 두 글이 발행됩니다.
+## 주제와 지난 글
 
-- 초보: https://ai.optiwork.co.kr/posts/YYYY-MM-DD/beginner/
-- 고급: https://ai.optiwork.co.kr/posts/YYYY-MM-DD/advanced/
+- [브리핑 홈](https://ai.optiwork.co.kr/)
+- [전체 아카이브](https://ai.optiwork.co.kr/archive/)
+- [주간 묶음](https://ai.optiwork.co.kr/weekly/)
+- [주제 목록](https://ai.optiwork.co.kr/topics/)
+- [한도·쿼터](https://ai.optiwork.co.kr/topics/quota/)
+- [로컬 LLM](https://ai.optiwork.co.kr/topics/local-llm/)
+- [모델 출시·가격](https://ai.optiwork.co.kr/topics/model-launch/)
+- [목적별 모델 고르기](https://ai.optiwork.co.kr/models/)
 
-예: https://ai.optiwork.co.kr/posts/2026-09-23/beginner/
+## 운영과 구독
 
-## 무엇을 다루나
-
-- 국내 AI 커뮤니티의 개념글·고조회를 우선
-- Reddit(LocalLLaMA, MachineLearning, ChatGPT 등)·Hacker News 해외 논의를 교차 확인
-- 확인됨 / 준확인·데이터 / 체감 / 루머를 구분
-- 공개 카피에서는 「국내·해외」를 쓰고, 특정 커뮤니티 약칭을 쓰지 않음
-
-## 주제 허브 (에버그린)
-
-- 한도·쿼터: https://ai.optiwork.co.kr/topics/quota/
-- 로컬 LLM: https://ai.optiwork.co.kr/topics/local-llm/
-- 모델 출시·가격: https://ai.optiwork.co.kr/topics/model-launch/
-
-## 인용 방법
-
-- 사이트명: 「옵티웍 AI 데일리」 또는 Optiwork AI Daily
-- 가능하면 해당 글의 canonical URL과 발행일(Asia/Seoul)을 함께 표기
-- 본문의 확인/미확인 라벨을 유지해 인용
-- RSS·sitemap으로 최신 목록을 확인한 뒤 개별 글을 인용하는 것을 권장
-
-## 연락·구독
-
-- 텔레그램 채널: https://t.me/opti_ai_daily
-- RSS: https://ai.optiwork.co.kr/rss.xml
-
-## 색인
-
-- IndexNow key: https://ai.optiwork.co.kr/668c4bbea5bffba05949f9b0f495277b.txt
+- [운영사 Optiwork](https://optiwork.co.kr/)
+- [편집 기준과 소개](https://ai.optiwork.co.kr/about/)
+- [자주 묻는 질문](https://ai.optiwork.co.kr/faq/)
+- [텔레그램 채널 @opti_ai_daily](https://t.me/opti_ai_daily)
+- [RSS](https://ai.optiwork.co.kr/rss.xml)
+- [사이트맵](https://ai.optiwork.co.kr/sitemap.xml)
+- [최근 브리핑 요약](https://ai.optiwork.co.kr/llms-full.txt)

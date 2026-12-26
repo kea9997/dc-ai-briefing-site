@@ -1,0 +1,70 @@
+[
+  {
+    "date": "2026-12-27",
+    "model": "Muse Glimmer 1.5",
+    "device": "NVIDIA DGX Spark · GB10",
+    "engine": "Basalt v0.11.0 · 로컬 최적화 빌드",
+    "change": "한국어 산문용 DFlash2 드래프터 적용",
+    "source": "https://arca.live/b/alpaca/193477305",
+    "reference": "https://huggingface.co/bjh1004/Muse-Glimmer-1.5-KO-DFlash2-Basalt-Patch",
+    "note": "같은 실행 환경에서 다음 토큰을 예측하는 드래프터만 바꾼 실험입니다. 순정 Basalt나 다른 그래픽카드로 재현한 결과는 없습니다. 도구 호출 검증은 두 설정 모두 16건 중 10건을 통과했습니다.",
+    "rows": [
+      {
+        "format": "STQ 3.00bpw",
+        "task": "한국어 산문",
+        "method": "블라인드 10종, 2회",
+        "before": 28.5,
+        "after": 35.4
+      },
+      {
+        "format": "STQ 3.00bpw",
+        "task": "새 한국어 산문",
+        "method": "12종, ABBA",
+        "before": 26.4,
+        "after": 31.9
+      },
+      {
+        "format": "STQ 3.00bpw",
+        "task": "장문 수필",
+        "method": "500·1,500토큰",
+        "before": 25.2,
+        "after": 31.3
+      },
+      {
+        "format": "STQ 3.00bpw",
+        "task": "도구 호출",
+        "method": "8종, 2회, ABBA",
+        "before": 129.2,
+        "after": 127.3
+      },
+      {
+        "format": "STQ 3.00bpw",
+        "task": "영어 추론",
+        "method": "12종, ABBA",
+        "before": 58.9,
+        "after": 58.5
+      },
+      {
+        "format": "STQ 3.00bpw",
+        "task": "영어 코드",
+        "method": "8종, ABBA",
+        "before": 52,
+        "after": 49.7
+      },
+      {
+        "format": "NVFP4 Heretic",
+        "task": "한국어 산문",
+        "method": "ABBA",
+        "before": 26.8,
+        "after": 31.2
+      },
+      {
+        "format": "NVFP4 Heretic",
+        "task": "영어 코드",
+        "method": "ABBA",
+        "before": 45.7,
+        "after": 48
+      }
+    ]
+  }
+]

@@ -61,6 +61,8 @@ ${recent.join('\n') || '공개된 브리핑이 없습니다.'}
 - [주제 목록](${SITE.domain}/topics/)
 ${links.join('\n')}
 - [목적별 모델 고르기](${SITE.domain}/models/)
+- [로컬 LLM 실측 비교](${SITE.domain}/benchmarks/)
+- [기사 검색](${SITE.domain}/search/)
 
 ## 운영과 구독
 

@@ -19,11 +19,12 @@ const jsonLd = {
     <h2>점수와 비용을 읽는 법</h2>
     <p>표는 {board.updatedLabel}에 <a href={board.sourceUrl}>Artificial Analysis 모델 비교표</a>에서 확인한 {board.rows.length}개 설정입니다. 점수는 {board.metric} 기준입니다. 평가 문항이 바뀌었으므로 이전 버전의 점수와 직접 비교하면 안 됩니다.</p>
     <ul>
-      <li>작업당 비용은 평가 과제 한 건에 든 평균 달러 금액입니다. 실제 구독료와 API 요금은 제공 업체에서 확인하세요. 빈칸은 수치를 확인하지 못한 항목입니다.</li>
+      <li>작업당 비용은 평가 과제 한 건에 든 평균 달러 금액입니다. 실제 구독료와 API 요금은 제공 업체에서 확인하세요. ‘—’는 확인하지 못한 수치입니다.</li>
       <li>추론 강도와 대체 모델 설정에 따라 결과가 달라집니다. 순위는 이 표의 반올림한 종합 점수가 같으면 공동으로 표시합니다.</li>
       <li>추천은 대표 후보를 추린 편집 의견입니다. 반복 작업은 표본을 직접 돌려 비용과 오류율을 비교하고, 로컬 실행은 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">모델 카드</a>에서 가중치와 실행 조건을 확인하세요.</li>
     </ul>
     <h2>{board.metric} 비교표</h2>
+    <p>직접 실행할 모델을 찾는다면 <a href="/benchmarks/">작업별 로컬 LLM 실측</a>도 비교해 보세요.</p>
     <ModelBoardChart />
     <h2>코딩 에이전트는 어떻게 다른가요?</h2>
     <p>{board.codingNote}</p>

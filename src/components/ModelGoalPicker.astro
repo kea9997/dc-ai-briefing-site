@@ -125,7 +125,8 @@ const lanePayload = {
   </div>
 
   <p class="mg-footnote">
-    {board.takeaway}
+    <span data-general-advice>{board.takeaway}</span>
+    <span data-filter-advice hidden>선택한 제조사의 후보만 표시합니다. 아래 점수표는 모든 제조사를 기준으로 합니다.</span>
     {!isFull && (
       <>
         {' '}
@@ -202,6 +203,7 @@ const lanePayload = {
       } else {
         url.searchParams.set('lane', lane);
       }
+      if (/^#(?:lane=)?(?:all|claude|openai|gpt)$/.test(url.hash)) url.hash='';
       history.replaceState(null, '', url.pathname + url.search + url.hash);
     } catch {
       /* ignore */
@@ -210,6 +212,8 @@ const lanePayload = {
 
   function applyLane(root: HTMLElement, payload: Payload, lane: LaneId) {
     root.dataset.mgLane = lane;
+    root.querySelector<HTMLElement>('[data-general-advice]')!.hidden=lane!=='all';
+    root.querySelector<HTMLElement>('[data-filter-advice]')!.hidden=lane==='all';
     root.querySelectorAll<HTMLButtonElement>('.mg-lane-tab').forEach((btn) => {
       const active = btn.dataset.lane === lane;
       btn.classList.toggle('is-active', active);

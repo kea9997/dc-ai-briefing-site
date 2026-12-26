@@ -1,5 +1,38 @@
-import { marked, Renderer, type Tokens } from 'marked';
-import { renderTerms } from '../components/renderTerms';
+import { Marked, Renderer, type Tokens } from 'marked';
+import { renderTerm } from '../components/renderTerms';
+
+const parser = new Marked({
+  // Single tildes are ranges or approximations in Korean and may precede a later /~user/ link.
+  // Keep GFM tables and code intact, and only accept double-tilde strikethrough.
+  tokenizer: {
+    del(src) { return src.startsWith('~~') ? false : undefined; },
+  },
+  extensions: [
+    {
+      name: 'glossary',
+      level: 'inline',
+      start(src) { return src.indexOf('[['); },
+      tokenizer(src) {
+        const m = /^\[\[([^\]|\n]+)(?:\|([^\]\n]+))?\]\]/.exec(src);
+        if (m) {
+          // Consume [[term|definition]] before Marked can treat a following (acronym) as a URL.
+          return { type: 'glossary', raw: m[0], term: m[1], definition: this.lexer.state.inLink ? undefined : m[2] };
+        }
+      },
+      renderer(token) { return renderTerm(token.term, token.definition); },
+    },
+    {
+      name: 'koreanStrong',
+      level: 'inline',
+      start(src) { return src.indexOf('**'); },
+      tokenizer(src) {
+        // CommonMark can leave **“quoted text”** visible when followed by a Korean particle.
+        const m = /^\*\*([^*\n]+)\*\*(?!\*)/.exec(src);
+        if (m) return { type: 'strong', raw: m[0], text: m[1], tokens: this.lexer.inlineTokens(m[1]) };
+      },
+    },
+  ],
+});
 
 /** Front matter records the edition day. Only use a clock time when it was recorded. */
 export function publishedIso(date: Date): string {
@@ -38,10 +71,8 @@ class ArticleRenderer extends Renderer {
 }
 
 export function renderArticle(markdown: string) {
-  // Preserve the parenthetical abbreviation after a glossary term instead of creating a relative link.
-  const source = markdown.replace(/(\[\[[^\]\n|]+\|[^\]\n]+\]\])\(/g, '$1 (');
   const renderer = new ArticleRenderer();
-  const html = renderTerms(marked.parse(source, { renderer, async: false }));
+  const html = parser.parse(markdown, { renderer, async: false });
   const references = Array.from(renderer.references, ([url, label]) => ({ url, label }));
   return { html, references };
 }

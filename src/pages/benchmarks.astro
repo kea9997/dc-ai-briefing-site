@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../components/BaseLayout.astro';
+import results from '../data/local-benchmarks.json';
+import { SITE } from '../lib/site';
+const title = '로컬 LLM 실측 비교';
+const description = '아카라이브의 로컬 모델 구동 실험을 장비, 양자화, 작업별로 비교합니다. 설정 변경 전후의 생성 속도와 측정 조건을 확인하세요.';
+const url = SITE.domain + '/benchmarks/';
+const delta = (a:number,b:number) => (b/a - 1) * 100;
+const pct = (a:number,b:number) => (b>a ? '+' : '') + delta(a,b).toFixed(1) + '%';
+const ld = {
+  '@context': 'https://schema.org', '@type':'CollectionPage', name:title, description, url,
+  mainEntity:{'@type':'ItemList',itemListElement: results.map((r,i)=>({
+    '@type':'ListItem',position:i+1,item:{'@type':'Article',name:r.model+' · '+r.change,url:r.source,datePublished:r.date}
+  }))},
+};
+---
+<BaseLayout title={title} description={description} jsonLd={ld}>
+  <section class="hero hero-compact">
+    <div class="eyebrow">LOCAL LLM BENCHMARKS</div>
+    <h1>로컬 LLM 실측 비교</h1>
+    <p>같은 장비에서 설정을 바꿨을 때 초당 생성하는 토큰 수(t/s)가 어떻게 달라졌는지 살펴보세요. 아카라이브 이용자가 공개한 개인 실측입니다.</p>
+  </section>
+  {results.map((r,index) => {
+    const formats = [...new Set(r.rows.map(x=>x.format))];
+    const best = [...r.rows].sort((a,b)=>delta(b.before,b.after)-delta(a.before,a.after))[0];
+    const low = [...r.rows].sort((a,b)=>delta(a.before,a.after)-delta(b.before,b.after))[0];
+    return <article class="post trial" data-trial id={'run-'+r.source.split('/').pop()}>
+      <div class="meta"><time datetime={r.date}>{r.date}</time> · 사용자 실측 · {r.rows.length}개 조건</div>
+      <h2>{r.model}</h2>
+      <p class="change">{r.change}</p>
+      <p class="hardware">{r.device}<br/>{r.engine}</p>
+      <div class="bounds">
+        {[best,low].map((x,i)=><div><span>{i ? '가장 작은 변화' : '가장 큰 변화'}</span>
+          <strong class={x.after>=x.before?'up':'down'}>{pct(x.before,x.after)}</strong>
+          <b>{x.task}</b><small>{x.format}</small>
+        </div>)}
+      </div>
+      <div class="controls" data-controls hidden>
+        <label>양자화 <select data-format><option value="">전체</option>{formats.map(f=><option value={f}>{f}</option>)}</select></label>
+        <label>비교 기준 <select data-unit><option value="rate">생성 속도 (t/s)</option><option value="time">1,000토큰 예상 시간 (초)</option></select></label>
+      </div>
+      <div class="matrix" tabindex="0" role="region" aria-label={r.model+' 작업별 생성 속도 비교'}>
+        <table>
+          <caption data-caption>초당 생성 토큰 수 · 높을수록 빠름</caption>
+          <thead><tr><th scope="col">작업과 측정 방식</th><th scope="col">적용 전</th><th scope="col">적용 후</th><th scope="col">속도 변화</th></tr></thead>
+          <tbody>{r.rows.map(x=><tr data-quant={x.format}>
+            <th scope="row">{x.task}<small>{x.format} · {x.method}</small></th>
+            <td data-rate={x.before}>{x.before.toFixed(1)}</td>
+            <td data-rate={x.after}>{x.after.toFixed(1)}</td>
+            <td class={x.after>=x.before?'up':'down'}>{pct(x.before,x.after)}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      <p class="note">속도 변화율은 표에 표시된 값으로 다시 계산해 원문과 반올림 차이가 있을 수 있습니다. 예상 시간은 생성 속도가 일정하다고 가정하며 입력 처리와 첫 토큰 대기 시간은 제외합니다.</p>
+      <p>{r.note}</p>
+      <p><a href={r.source}>아카라이브 실측 원문</a>{r.reference && <> · <a href={r.reference}>모델과 패치 자료</a></>}</p>
+    </article>;
+  })}
+  <section class="post method">
+    <h2>수치를 비교할 때</h2>
+    <p>ABBA는 두 설정을 A, B, B, A 순으로 실행해 순서의 영향을 줄이는 방식입니다. 모델 버전과 장비, 양자화 방식이 다르면 각각의 실험 안에서만 비교하세요. 속도 차이만으로 정답률이나 생성 품질을 판단하기 어렵습니다.</p>
+    <p>장비와 설정, 변경 전후의 수치가 확인된 기록을 선별해 추가합니다. <a href="/topics/local-llm/">로컬 LLM 글 모음</a> · <a href="/models/">모델별 종합 점수와 비용</a></p>
+  </section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-trial]').forEach(box=>{
+    const unit=box.querySelector<HTMLSelectElement>('[data-unit]')!;
+    const format=box.querySelector<HTMLSelectElement>('[data-format]')!;
+    const change=()=>{
+      const time=unit.value==='time';
+      box.querySelectorAll<HTMLElement>('[data-quant]').forEach(row=>{
+        row.hidden=!!format.value && format.value!==row.dataset.quant;
+      });
+      box.querySelectorAll<HTMLElement>('[data-rate]').forEach(cell=>{
+        const n=Number(cell.dataset.rate);cell.textContent=(time?1000/n:n).toFixed(1);
+      });
+      box.querySelector('[data-caption]')!.textContent=time?'1,000토큰 예상 생성 시간(초) · 짧을수록 빠름':'초당 생성 토큰 수 · 높을수록 빠름';
+    };
+    unit.onchange=format.onchange=change;
+    box.querySelector<HTMLElement>('[data-controls]')!.hidden=false;
+    change();
+  });
+</script>
+</BaseLayout>
+<style>
+  .trial,.method{margin-top:1.25rem}
+  .trial h2,.method h2{margin: .35rem 0 .5rem}
+  .trial .change{margin:0;font-size:1.1rem;font-weight:700}
+  .hardware,.note,.trial small{color:var(--muted);font-size:.89rem;line-height:1.55}
+  .trial small{display:block;font-weight:400;font-size:.8rem}
+  .bounds{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;margin:1.2rem 0;overflow:hidden}
+  .bounds div{padding:clamp(.65rem,3vw,1.2rem);background:#faf7f1}
+  .bounds div+div{border-left:1px solid var(--line)}
+  .bounds span,.controls label{font-weight:600;color:var(--muted);font-size:.82rem}
+  .bounds strong{display:block;font-size:clamp(1.55rem,5vw,2.25rem);font-variant-numeric:tabular-nums}
+  .up{color:#126345}.down{color:#9b3618}
+  .controls:not([hidden]){display:flex;flex-wrap:wrap;gap: .8rem 1.2rem;align-items:center}
+  .controls select{display:block;max-width:100%;margin-top:.3rem;min-height:42px;font:inherit;font-size:.9rem;color:var(--ink);background:white;border:1px solid #978e80;border-radius:8px;padding:.4rem .6rem}
+  .matrix{width:100%;overflow-x:auto;margin:1rem 0}
+  .trial .matrix table{display:table;width:100%;margin:0;border-collapse:collapse;white-space:normal;font-size:.92rem;line-height:1.4}
+  caption{text-align:left;padding:.7rem 0;color:var(--muted);font-size:.85rem}
+  .matrix th,.matrix td{padding:.6rem .4rem;border:0;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .matrix th:first-child{text-align:left;white-space:normal}
+  .matrix thead{background:#f6efe4}
+  .matrix td:last-child{font-weight:700}
+  @media(max-width:520px){.trial .matrix table{font-size:.8rem}.matrix th,.matrix td{padding:.55rem .19rem}.trial small{font-size:.71rem}.matrix th:first-child{width:40%}.bounds b{font-size:.83rem}}
+</style>

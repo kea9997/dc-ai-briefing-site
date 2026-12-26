@@ -1,33 +1,48 @@
 ---
 import BaseLayout from '../../components/BaseLayout.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import SourceNotes from '../../components/SourceNotes.astro';
 import { publishedIso, renderArticle } from '../../lib/article';
 import { getPublishedPosts, formatDateKo, type Post } from '../../lib/posts';
+import { relatedIndex, type RelatedLink } from '../../lib/related';
+import { readingFor } from '../../lib/reading';
 import { SITE, shareImage } from '../../lib/site';
 
 interface Props {
   post: Post;
   siblingHref?: string;
+  related: RelatedLink[];
 }
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
   const published = new Set(posts.map((post) => post.id));
+  const related = relatedIndex(posts);
   return posts.map((post) => {
     const other = post.data.level === 'beginner' ? 'advanced' : 'beginner';
     const siblingId = post.data.date.toISOString().slice(0, 10) + '/' + other;
     return {
       params: { slug: post.id },
-      props: { post, siblingHref: published.has(siblingId) ? `/posts/${siblingId}/` : undefined },
+      props: {
+        post,
+        siblingHref: published.has(siblingId) ? `/posts/${siblingId}/` : undefined,
+        related: related.get(post.id) ?? [],
+      },
     };
   });
 }
 
-const { post, siblingHref } = Astro.props;
+const { post, siblingHref, related } = Astro.props;
 const { title, description, date, level } = post.data;
 const dateLabel = formatDateKo(date);
 const iso = publishedIso(date);
 const { html, references } = renderArticle(post.body ?? '');
+const citations = new Map<string, { '@type': 'WebPage'; url: string; name?: string }>();
+for (const { url } of references) citations.set(url, { '@type': 'WebPage', url });
+for (const reading of readingFor(post.id)) {
+  const url = new URL(reading.url).href;
+  if (!citations.has(url)) citations.set(url, { '@type': 'WebPage', url, name: '추가 자료 · ' + reading.label });
+}
 const levelKo = level === 'beginner' ? '초보' : '고급';
 const siblingKo = level === 'beginner' ? '고급' : '초보';
 const pageUrl = `${SITE.domain}/posts/${post.id}/`;
@@ -64,7 +79,7 @@ const articleLd = {
     name: SITE.parent.name,
     url: SITE.parent.url,
   },
-  citation: references.length ? references.map(({ url }) => ({ '@type': 'WebPage', url })) : undefined,
+  citation: citations.size ? Array.from(citations.values()) : undefined,
   isAccessibleForFree: true,
 };
 ---
@@ -101,6 +116,7 @@ const articleLd = {
       {description}
     </div>
     <div class="post-body" set:html={html} />
+    <SourceNotes id={post.id} />
     {references.length > 0 && (
       <details class="post-references" id="references">
         <summary>본문의 참고 링크 {references.length}개</summary>
@@ -112,6 +128,21 @@ const articleLd = {
       </details>
     )}
     <ShareBar title={title} pageUrl={pageUrl} placement="bottom" />
+    {related.length > 0 && (
+      <nav class="related-posts" aria-labelledby="related">
+        <h2 id="related">함께 읽을 지난 {levelKo} 글</h2>
+        <ul>
+          {related.map((link) => (
+            <li>
+              <a href={`/posts/${link.id}/`}>
+                <time datetime={link.date}>{link.date}</time>
+                <span>{link.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
     <div class="post-end-cta">
       <p class="post-end-cta-label">내일 아침에도 보려면</p>
       <a class="btn-telegram" href={SITE.telegram.url} target="_blank" rel="noopener noreferrer">
@@ -140,4 +171,11 @@ const articleLd = {
   .post-references ol { padding-left: 1.5rem; margin: 0 0 1.2rem; }
   .post-references li { margin-top: .45rem; }
   .post-references small { color: var(--muted); }
+  .related-posts ul { padding: 0; margin: 0 0 1.3rem; list-style: none; }
+  .related-posts li + li { border-top: 1px solid var(--line); }
+  .related-posts a { display: grid; grid-template-columns: auto 1fr; gap: .15rem .9rem; padding: .7rem 0; text-decoration: none; }
+  .related-posts time { color: var(--muted); font-size: .85rem; font-variant-numeric: tabular-nums; padding-top: .15rem; }
+  .related-posts span { font-weight: 600; line-height: 1.55; word-break: keep-all; }
+  .related-posts a:hover span { text-decoration: underline; }
+  @media (max-width: 38rem) { .related-posts a { grid-template-columns: 1fr; } }
 </style>

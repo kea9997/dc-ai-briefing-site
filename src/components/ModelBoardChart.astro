@@ -14,7 +14,7 @@ const maxIntel = Math.max(...board.rows.map((r) => r.intelligence), 1);
 const dollars = (v: number | null) => v == null ? '—' : '$' + v.toFixed(v < 0.1 ? 4 : 2);
 ---
 {compact ? (
-  <div class="mb-chart mb-chart-compact" role="img" aria-label="Artificial Analysis Intelligence Index 상위 모델">
+  <div class="mb-chart mb-chart-compact" role="group" aria-label="상위 모델 순위, 이름, 종합 점수, 작업당 비용(미국 달러)">
     {rows.map((row) => (
       <div class="mb-bar-row">
         <div class="mb-bar-label">

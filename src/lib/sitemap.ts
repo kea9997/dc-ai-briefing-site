@@ -14,7 +14,7 @@ export function buildSitemapIndexXml(): string {
 export async function buildSitemapXml(): Promise<string> {
   const posts = await publishedIssues();
   const staticPaths = [
-    '/', '/about/', '/faq/', '/archive/', '/topics/', '/weekly/', '/models/',
+    '/', '/about/', '/faq/', '/archive/', '/topics/', '/weekly/', '/models/', '/benchmarks/', '/search/',
     ...TOPICS.map((t) => `/topics/${t.slug}/`),
   ];
   // A new build does not imply that every landing page has changed.

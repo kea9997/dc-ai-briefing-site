@@ -81,10 +81,18 @@ export const TOPICS: TopicDef[] = [
   {
     slug: 'quota',
     title: '한도·쿼터',
-    short: '구독·API 한도, 주간 예산, Inference Gap',
+    short: '구독과 API의 사용량, 주간 한도와 초기화 시점',
     keywords: [
       '한도',
       '쿼터',
+      '사용량',
+      '사용 제한',
+      '리셋',
+      '초기화',
+      'usage-limit',
+      'shared-usage',
+      'rate-limit',
+      'banked-reset',
       'quota',
       '예산',
       '반토막',
@@ -98,7 +106,7 @@ export const TOPICS: TopicDef[] = [
   {
     slug: 'local-llm',
     title: '로컬 LLM',
-    short: '로컬 실행, LocalLLaMA, 온디바이스 라우팅',
+    short: '내 컴퓨터에서 모델을 돌릴 때 필요한 GPU, 메모리와 양자화 설정',
     keywords: [
       '로컬',
       'LocalLLaMA',
@@ -107,13 +115,20 @@ export const TOPICS: TopicDef[] = [
       '라우팅',
       'Qwen',
       'VRAM',
-      '로컬 LLM',
+      'GPU',
+      'llama.cpp',
+      'GGUF',
+      'SYCL',
+      '양자화',
+      'quantization',
+      '오프로딩',
+      'open-weights',
     ],
   },
   {
     slug: 'model-launch',
     title: '모델 출시·가격',
-    short: '새 모델 공개, 토큰 단가, DevDay·릴리스',
+    short: '신규 모델과 버전 변경, 토큰 단가와 작업당 비용',
     keywords: [
       '가격',
       '반값',
@@ -126,6 +141,10 @@ export const TOPICS: TopicDef[] = [
       'GPT-6',
       '릴리스',
       '모델',
+      '요금',
+      '작업당 비용',
+      'pricing',
+      'cost-per-task',
     ],
   },
 ];
@@ -136,14 +155,5 @@ export function postMatchesTopic(post: Post, topic: TopicDef): boolean {
 }
 
 export function filterPostsByTopic(posts: Post[], topic: TopicDef): Post[] {
-  // Prefer one card per day: keep beginner if both match, else whichever matches
-  const days = groupPostsByDay(posts);
-  const matched: Post[] = [];
-  for (const day of days) {
-    const b = day.beginner && postMatchesTopic(day.beginner, topic) ? day.beginner : undefined;
-    const a = day.advanced && postMatchesTopic(day.advanced, topic) ? day.advanced : undefined;
-    if (b) matched.push(b);
-    else if (a) matched.push(a);
-  }
-  return matched;
+  return posts.filter((post) => !post.data.draft && postMatchesTopic(post, topic));
 }

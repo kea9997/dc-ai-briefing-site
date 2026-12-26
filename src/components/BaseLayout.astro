@@ -13,6 +13,7 @@ interface Props {
   datePublished?: string;
   dateModified?: string;
   level?: 'beginner' | 'advanced';
+  noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 const {
@@ -22,6 +23,7 @@ const {
   datePublished,
   dateModified,
   level,
+  noindex = false,
   jsonLd,
 } = Astro.props;
 
@@ -67,7 +69,7 @@ const payload = [orgLd, ...graph].map(node => ({
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE.name} RSS`} href="/rss.xml" />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'} />
     <meta name="author" content={SITE.name} />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
@@ -104,11 +106,11 @@ const payload = [orgLd, ...graph].map(node => ({
         <div class="topbar-actions">
           <nav class="nav" aria-label="주요 메뉴">
             <a href="/">브리핑</a>
+            <a href="/search/">검색</a>
             <a href="/archive/">아카이브</a>
             <a href="/topics/">주제</a>
-            <a href="/models/">모델 고르기</a>
-            <a href="/about/">소개</a>
-            <a href="/faq/">FAQ</a>
+            <a href="/models/">모델 비교</a>
+            <a href="/benchmarks/">실측</a>
             <a href="/rss.xml">RSS</a>
           </nav>
           <a class="nav-telegram" href={SITE.telegram.url} target="_blank" rel="noopener noreferrer">
@@ -129,7 +131,8 @@ const payload = [orgLd, ...graph].map(node => ({
         </div>
         <div><a href="/models/">모델 고르기</a> · <a href="/archive/">아카이브</a> · <a href="/topics/">주제</a> · <a href="/weekly/">주간</a></div>
         <div>본문 속 점선 용어는 클릭하면 쉬운 설명이 나옵니다. · <a href={SITE.parent.url}>Optiwork</a></div>
-        <div>© {new Date().getFullYear()} Optiwork · <a href="https://optiwork.co.kr">optiwork.co.kr</a></div>
+        <div><a href="/search/">기사 검색</a> · <a href="/benchmarks/">로컬 LLM 실측</a> · <a href="/about/">소개</a> · <a href="/faq/">FAQ</a></div>
+        <div>© 2026 Optiwork · <a href="https://optiwork.co.kr">optiwork.co.kr</a></div>
       </footer>
     </div>
     <TermTooltipScript />

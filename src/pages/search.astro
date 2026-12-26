@@ -1,0 +1,339 @@
+---
+import BaseLayout from '../components/BaseLayout.astro';
+import { issueDate, levelName, publishedIssues } from '../lib/discovery';
+
+const posts = await publishedIssues();
+const description = '옵티웍 AI 데일리에서 모델 이름이나 관심 주제를 검색하고, 발행일과 난이도로 글을 좁혀 보세요.';
+---
+<BaseLayout title="브리핑 검색" description={description}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'WebPage', name: '브리핑 검색', description }}>
+  <div class="finder">
+    <section class="hero hero-compact" aria-labelledby="search-title">
+      <div class="eyebrow">브리핑 {posts.length}편</div>
+      <h1 id="search-title">브리핑 검색</h1>
+      <p id="scope">제목, 태그, 요약과 본문에서 찾습니다. 여러 단어를 입력하면 모두 포함한 글을 보여 드립니다.</p>
+      <form id="search-form" role="search" action="/search/" method="get" hidden
+        data-count={posts.length} data-index={'/search-index.json?v=' + (posts[0] ? issueDate(posts[0]) : '0')}>
+        <div class="query">
+          <input type="search" id="q" name="q" autocomplete="off" maxlength="96"
+            placeholder="모델 이름이나 주제를 입력하세요" aria-label="검색어" aria-describedby="scope" />
+          <button type="submit" class="primary">검색</button>
+        </div>
+        <div class="filters">
+          <label>난이도
+            <select name="level">
+              <option value="">전체</option>
+              <option value="beginner">초보</option>
+              <option value="advanced">고급</option>
+            </select>
+          </label>
+          <label>시작일<input type="date" name="from" /></label>
+          <label>종료일<input type="date" name="to" /></label>
+          <button type="button" id="clear">초기화</button>
+        </div>
+        <div class="examples">
+          <span>추천 검색어</span>
+          {['코덱스', '로컬 LLM', 'Qwen', '사용량'].map(word =>
+            <button type="button" data-word={word}>{word}</button>)}
+        </div>
+      </form>
+      <noscript><p>검색하려면 자바스크립트를 켜 주세요. <a href="/archive/">아카이브</a>에서는 날짜별로 볼 수 있습니다.</p></noscript>
+    </section>
+
+    <div class="summary">
+      <h2 id="count" role="status" aria-live="polite" aria-atomic="true" tabindex="-1">최근 브리핑</h2>
+      <a href="/archive/">전체 아카이브</a>
+    </div>
+    <p id="coverage" role="status" hidden></p>
+    <p id="notice" hidden></p>
+    <button id="retry" type="button" hidden>다시 불러오기</button>
+    <div id="results" class="card-list">
+      {posts.slice(0, 6).map(post => (
+        <a href={'/posts/' + post.id + '/'} class="card">
+          <div class="meta"><time datetime={issueDate(post)}>{issueDate(post)}</time> · {levelName(post)}</div>
+          <h3>{post.data.title}</h3>
+          <p>{post.data.description}</p>
+        </a>
+      ))}
+    </div>
+    <button id="more" class="more" type="button" aria-controls="results" hidden>더 보기</button>
+  </div>
+<script>
+  interface Entry {
+    date: string; level: 'beginner' | 'advanced'; title: string; description: string;
+    tags: string[]; headings: string; intro: string; text: string;
+  }
+  type Shard = { month: string; rows: Pick<Entry, 'date' | 'level' | 'intro' | 'headings'>[]; bodyGzip: string };
+  const form = document.querySelector<HTMLFormElement>('#search-form')!;
+  const field = (key: string) => form.elements.namedItem(key) as HTMLInputElement | HTMLSelectElement;
+  const query = field('q');
+  const count = document.getElementById('count')!;
+  const list = document.getElementById('results')!;
+  const more = document.getElementById('more')!;
+  const notice = document.getElementById('notice')!;
+  const coverage = document.getElementById('coverage')!;
+  const retry = document.getElementById('retry')!;
+  const keys = ['q', 'level', 'from', 'to'];
+  const normalize = (s: string) => s.normalize('NFKC').toLowerCase();
+  const pageSize = 10;
+  const byMonth = new Map<string, Entry[]>();
+  const loaded = new Map<string, Promise<void>>();
+  let rows: Entry[] = [];
+  let matches: Entry[] = [];
+  let terms: string[] = [];
+  let shown = 0;
+  let timer = 0;
+  let generation = 0;
+
+  async function getJson(url: string) {
+    const signal = new AbortController();
+    const timeout = window.setTimeout(() => signal.abort(), 15000);
+    try {
+      const response = await fetch(url, { cache: 'no-cache', signal: signal.signal });
+      if (!response.ok) throw Error();
+      return await response.json();
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  async function loadMonth(month: string) {
+    const entries = byMonth.get(month)!;
+    const data: Shard = await getJson('/search-index/' + month + '.json?v=' + entries.length);
+    if (data.month !== month || data.rows.length !== entries.length ||
+        !data.rows.every((row, i) => row.date === entries[i].date && row.level === entries[i].level
+          && typeof row.headings === 'string' && typeof row.intro === 'string')) throw Error();
+    let words: string[] = [];
+    if (typeof DecompressionStream === 'function') {
+      const bytes = Uint8Array.from(atob(data.bodyGzip), c => c.charCodeAt(0));
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      words = (await new Response(stream).text()).split('\n');
+      if (words.length !== entries.length) throw Error();
+    }
+    entries.forEach((entry, i) => {
+      const { headings, intro } = data.rows[i];
+      entry.headings = headings;
+      entry.intro = intro;
+      entry.text += ' ' + normalize([headings, intro, words[i] || ''].join(' '));
+    });
+  }
+
+  function restore() {
+    const params = new URL(location.href).searchParams;
+    for (const key of keys) field(key).value = (params.get(key) ?? '').slice(0, 96);
+  }
+
+  function remember() {
+    const url = new URL(location.pathname, location.origin);
+    for (const key of keys) {
+      const value = field(key).value.trim();
+      if (value) url.searchParams.set(key, value);
+    }
+    if (url.href !== location.href) history.replaceState(null, '', url);
+  }
+
+  // Use text nodes for both search input and article excerpts.
+  function highlight(target: HTMLElement, value: string) {
+    const text = value.normalize('NFKC');
+    const lower = text.toLowerCase();
+    let start = 0;
+    while (start < text.length) {
+      let position = text.length, size = 0;
+      for (const term of terms) {
+        const i = lower.indexOf(term, start);
+        if (i >= 0 && i < position) { position = i; size = term.length; }
+      }
+      target.append(text.slice(start, position));
+      if (!size) break;
+      const mark = document.createElement('mark');
+      mark.textContent = text.slice(position, position + size);
+      target.append(mark);
+      start = position + size;
+    }
+  }
+
+  function card(post: Entry) {
+    const link = document.createElement('a');
+    link.className = 'card';
+    link.href = '/posts/' + post.date + '/' + post.level + '/';
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    const date = document.createElement('time');
+    date.dateTime = date.textContent = post.date;
+    const badge = document.createElement('span');
+    badge.className = 'level-badge level-' + post.level;
+    badge.textContent = post.level === 'beginner' ? '초보' : '고급';
+    meta.append(badge, date);
+    const title = document.createElement('h3');
+    highlight(title, post.title);
+    const summary = document.createElement('p');
+    const contains = (s: string) => terms.some(term => normalize(s).includes(term));
+    const tags = post.tags.filter(tag => contains(tag));
+    const context = [post.description, post.intro, post.headings].find(contains);
+    if (!context && !tags.length && !contains(post.title) && terms.length) {
+      meta.append('본문 일치');
+    }
+    if (tags.length) meta.append(tags.slice(0, 3).map(tag => '#' + tag).join(' '));
+    const raw = context || post.description;
+    const first = Math.min(...terms.map(term => normalize(raw).indexOf(term)).filter(i => i >= 0));
+    const start = Number.isFinite(first) ? Math.max(0, first - 46) : 0;
+    highlight(summary, (start ? '…' : '') + raw.slice(start, start + 170).trim()
+      + (start + 170 < raw.length ? '…' : ''));
+    link.append(meta, title, summary);
+    return link;
+  }
+
+  function appendPage(moveFocus = false) {
+    const items = matches.slice(shown, shown + pageSize).map(card);
+    list.append(...items);
+    shown += items.length;
+    more.hidden = shown >= matches.length;
+    more.textContent = '더 보기 (' + shown + ' / ' + matches.length + ')';
+    if (moveFocus) items[0]?.focus();
+  }
+
+  async function search(moveFocus = false) {
+    clearTimeout(timer);
+    const current = ++generation;
+    remember();
+    const level = field('level').value;
+    const from = field('from').value, to = field('to').value;
+    const invalidRange = Boolean(from && to && from > to);
+    const raw = query.value.trim();
+    terms = [...new Set(normalize(raw).match(/[\p{L}\p{N}][\p{L}\p{N}+#._-]*/gu) ?? [])]
+      .sort((a, b) => b.length - a.length);
+    const invalid = invalidRange || Boolean(raw && !terms.length);
+    const candidates = invalid ? [] : rows.filter(post =>
+      (!level || level === post.level) && (!from || from <= post.date) && (!to || to >= post.date));
+    coverage.hidden = retry.hidden = notice.hidden = true;
+    if (terms.length && candidates.length) {
+      const months = [...new Set(candidates.map(post => post.date.slice(0, 7)))];
+      const failed: string[] = [];
+      if (months.some(month => !loaded.has(month))) {
+        count.textContent = '본문을 검색하는 중입니다';
+        more.hidden = true;
+      }
+      await Promise.all(months.map(async month => {
+        if (!loaded.has(month)) loaded.set(month, loadMonth(month));
+        try { await loaded.get(month); }
+        catch { failed.push(month); }
+      }));
+      if (generation !== current) return;
+      if (failed.length) {
+        failed.forEach(month => loaded.delete(month));
+        coverage.hidden = retry.hidden = false;
+        coverage.textContent = failed.sort().join(', ') + ' 본문을 불러오지 못해 해당 월은 제목, 태그, 요약만 검색했습니다.';
+      }
+    }
+    matches = candidates.filter(post => terms.every(term => post.text.includes(term)));
+    list.replaceChildren();
+    shown = 0;
+    count.textContent = invalid ? '검색 조건을 확인해 주세요' : '검색 결과 ' + matches.length + '편 · 최신순';
+    notice.hidden = matches.length > 0;
+    notice.textContent = invalidRange ? '종료일은 시작일과 같거나 그 이후여야 합니다.'
+      : invalid ? '검색어에 문자나 숫자를 넣어 주세요.'
+      : '일치하는 글이 없습니다. 단어 수를 줄이거나 날짜 범위를 넓혀 보세요.';
+    appendPage();
+    if (moveFocus) count.focus();
+  }
+
+  async function load() {
+    retry.hidden = notice.hidden = true;
+    count.textContent = '검색 자료를 불러오는 중입니다';
+    try {
+      const data = await getJson(form.dataset.index!);
+      if (data.version !== 2 || !Array.isArray(data.rows) || data.rows.length !== Number(form.dataset.count)) throw Error();
+      byMonth.clear();
+      rows = data.rows.map((entry: Entry) => {
+        if (!/^\d{4}-\d\d-\d\d$/.test(entry.date) || !['beginner','advanced'].includes(entry.level)
+            || !Array.isArray(entry.tags)) throw Error();
+        const month = entry.date.slice(0, 7);
+        if (!byMonth.has(month)) byMonth.set(month, []);
+        entry.headings = entry.intro = '';
+        entry.text = normalize([entry.title, entry.description, ...entry.tags, entry.date].join(' '));
+        byMonth.get(month)!.push(entry);
+        return entry;
+      });
+      if (typeof DecompressionStream !== 'function') {
+        document.getElementById('scope')!.textContent =
+          '이 브라우저에서는 제목, 태그, 요약, 소제목과 본문 첫 부분만 검색할 수 있습니다.';
+      }
+      restore();
+      form.hidden = false;
+      await search();
+    } catch {
+      retry.hidden = notice.hidden = false;
+      notice.textContent = '검색 자료를 불러오지 못했습니다. 다시 시도하거나 아카이브에서 날짜별로 찾아보세요.';
+      count.textContent = '최근 브리핑';
+      form.hidden = true;
+    }
+  }
+
+  form.addEventListener('submit', event => { event.preventDefault(); search(true); });
+  form.addEventListener('input', event => {
+    if ((event as InputEvent).isComposing) return;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => search(), 200);
+  });
+  query.addEventListener('compositionend', () => search());
+  form.querySelectorAll<HTMLButtonElement>('[data-word]').forEach(button => {
+    button.addEventListener('click', () => { query.value = button.dataset.word!; search(); });
+  });
+  document.getElementById('clear')!.addEventListener('click', () => {
+    form.reset(); search(); query.focus();
+  });
+  window.addEventListener('popstate', () => { if (!form.hidden) { restore(); search(); } });
+  more.addEventListener('click', () => appendPage(true));
+  retry.addEventListener('click', () => form.hidden ? load() : search(true));
+  load();
+</script>
+</BaseLayout>
+
+<style>
+  .finder [hidden] { display: none !important; }
+  .finder .hero p { overflow-wrap: anywhere; word-break: keep-all; }
+  form { margin-top: 1.2rem; }
+  .query, .filters { display: grid; gap: .7rem; align-items: end; }
+  .query { grid-template-columns: minmax(0, 1fr) auto; }
+  .filters { grid-template-columns: 1fr 1.4fr 1.4fr auto; margin-top: .7rem; }
+  label { display: grid; gap: .2rem; font-size: .85rem; color: var(--muted); font-weight: 600; min-width: 0; }
+  input, select, button {
+    min-height: 44px; border: 1px solid #a6a29a; border-radius: .65rem;
+    padding: .5rem .75rem; font: inherit; line-height: 1.4; color: var(--ink); background: white;
+  }
+  input, select { font-size: 1rem; width: 100%; min-width: 0; font-weight: 400; }
+  button { cursor: pointer; font-size: .93rem; font-weight: 650; }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button.primary { color: white; background: var(--accent-2); border-color: var(--accent-2); padding-inline: 1.4rem; }
+  button.primary:hover { background: #143b65; }
+  .examples, .summary, .finder :global(.card .meta) { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+  .examples { margin-top: .9rem; font-size: .84rem; color: var(--muted); gap: .3rem; }
+  .examples span { margin-right: .35rem; }
+  .examples button { font-size: .85rem; padding: .35rem .65rem; border-radius: 2rem; border-color: transparent; background: var(--chip); min-height: 36px; }
+  .summary { justify-content: space-between; margin: 1.35rem 0 .9rem; }
+  .summary h2 { margin: 0; font-size: 1.1rem; letter-spacing: -.02em; }
+  .summary a { font-size: .9rem; }
+  .finder :global(.card) { word-break: keep-all; overflow-wrap: anywhere; }
+  .finder :global(.card h3) { margin: .3rem 0; font-size: 1.09rem; line-height: 1.5; }
+  .finder :global(.card p) { font-size: .95rem; }
+  .finder :global(mark) { color: var(--ink); background: #ffe1a1; }
+  .finder :global(:focus-visible) { outline: 3px solid var(--accent-2); outline-offset: 3px; }
+  .more { display: block; margin: 1rem auto; padding-inline: 1.7rem; }
+  #notice { color: var(--muted); }
+  #coverage { color: var(--warn); }
+  #retry { margin-bottom: 1rem; }
+  @media (max-width: 40rem) {
+    .finder .hero { padding-inline: 1rem; }
+    .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters label:first-child { grid-column: 1 / -1; }
+    .filters button { grid-column: 1 / -1; }
+    .query, .filters { gap: .5rem; }
+    .examples span { width: 100%; }
+    .examples button { min-height: 44px; }
+    input, select { padding-inline: .45rem; }
+    button.primary { padding-inline: 1rem; }
+  }
+  @media (max-width: 24rem) {
+    .filters { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

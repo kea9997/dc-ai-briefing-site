@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../../components/BaseLayout.astro';
+import { getPublishedPosts } from '../../../lib/posts';
+const posts = (await getPublishedPosts()).filter(p => p.id.startsWith('2026-09-18/')).sort((a,b)=>b.data.level.localeCompare(a.data.level));
+---
+<BaseLayout title="2026년 9월 18일 브리핑 모음" description="2026년 9월 18일에 발행한 초보와 고급 브리핑을 선택해 읽을 수 있습니다." noindex={true}>
+  <section class="hero hero-compact">
+    <div class="eyebrow">2026. 09. 18</div>
+    <h1>9월 18일 브리핑</h1>
+    <p>두 글 중 읽고 싶은 내용을 선택하세요.</p>
+  </section>
+  <div class="card-list">
+    {posts.map(p=><a class="card" href={'/posts/'+p.id+'/'}>
+      <span class={'level-badge level-'+p.data.level}>{p.data.level==='beginner'?'초보':'고급'}</span>
+      <h2>{p.data.title}</h2><p>{p.data.description}</p>
+    </a>)}
+    <a href="/archive/">전체 아카이브로 이동 →</a>
+  </div>
+</BaseLayout>

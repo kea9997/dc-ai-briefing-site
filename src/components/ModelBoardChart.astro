@@ -11,6 +11,7 @@ interface Props {
 const { limit, compact = false } = Astro.props;
 const rows = typeof limit === 'number' ? board.rows.slice(0, limit) : board.rows;
 const maxIntel = Math.max(...board.rows.map((r) => r.intelligence), 1);
+const dollars = (v: number | null) => v == null ? '—' : '$' + v.toFixed(v < 0.1 ? 4 : 2);
 ---
 {compact ? (
   <div class="mb-chart mb-chart-compact" role="img" aria-label="Artificial Analysis Intelligence Index 상위 모델">
@@ -28,7 +29,7 @@ const maxIntel = Math.max(...board.rows.map((r) => r.intelligence), 1);
         </div>
         <div class="mb-bar-nums">
           <span class="mb-intel">{row.intelligence}</span>
-          <span class="mb-cost">{row.costPerTask == null ? '—' : `$` + row.costPerTask.toFixed(2)}</span>
+          <span class="mb-cost">{dollars(row.costPerTask)}</span>
         </div>
       </div>
     ))}
@@ -72,7 +73,7 @@ const maxIntel = Math.max(...board.rows.map((r) => r.intelligence), 1);
             <th scope="col">제작</th>
             <th scope="col">Intelligence</th>
             <th scope="col">작업당 $</th>
-            <th scope="col">메모</th>
+            <th scope="col">설정·작업 시간</th>
           </tr>
         </thead>
         <tbody>
@@ -82,7 +83,7 @@ const maxIntel = Math.max(...board.rows.map((r) => r.intelligence), 1);
               <td>{row.name}</td>
               <td>{row.creator}</td>
               <td>{row.intelligence}</td>
-              <td>{row.costPerTask == null ? '—' : `$` + row.costPerTask.toFixed(2)}</td>
+              <td>{dollars(row.costPerTask)}</td>
               <td>{row.note || '—'}</td>
             </tr>
           ))}

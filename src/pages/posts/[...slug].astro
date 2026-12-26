@@ -1,76 +1,117 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '../../components/BaseLayout.astro';
 import ShareBar from '../../components/ShareBar.astro';
-import { renderTerms } from '../../components/renderTerms';
-import { marked } from 'marked';
-import { SITE } from '../../lib/site';
+import { publishedIso, renderArticle } from '../../lib/article';
+import { getPublishedPosts, formatDateKo, type Post } from '../../lib/posts';
+import { SITE, shareImage } from '../../lib/site';
 
-export async function getStaticPaths() {
-  const posts = await getCollection('posts');
-  return posts.map((post) => ({
-    params: { slug: post.id },
-    props: { post },
-  }));
+interface Props {
+  post: Post;
+  siblingHref?: string;
 }
 
-const { post } = Astro.props;
-const dateLabel = post.data.date.toLocaleDateString('ko-KR', {
-  year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Seoul',
-});
-const iso = post.data.date.toISOString();
-const md = post.body ?? '';
-const html = renderTerms(await marked.parse(md));
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  const published = new Set(posts.map((post) => post.id));
+  return posts.map((post) => {
+    const other = post.data.level === 'beginner' ? 'advanced' : 'beginner';
+    const siblingId = post.data.date.toISOString().slice(0, 10) + '/' + other;
+    return {
+      params: { slug: post.id },
+      props: { post, siblingHref: published.has(siblingId) ? `/posts/${siblingId}/` : undefined },
+    };
+  });
+}
 
-const level = post.data.level;
+const { post, siblingHref } = Astro.props;
+const { title, description, date, level } = post.data;
+const dateLabel = formatDateKo(date);
+const iso = publishedIso(date);
+const { html, references } = renderArticle(post.body ?? '');
 const levelKo = level === 'beginner' ? '초보' : '고급';
-const siblingLevel = level === 'beginner' ? 'advanced' : 'beginner';
 const siblingKo = level === 'beginner' ? '고급' : '초보';
-const dateId = post.data.date.toISOString().slice(0, 10);
-const siblingHref = `/posts/${dateId}/${siblingLevel}/`;
 const pageUrl = `${SITE.domain}/posts/${post.id}/`;
-
+const crumbs = [
+  { name: '홈', url: SITE.domain + '/' },
+  { name: '아카이브', url: SITE.domain + '/archive/' },
+  { name: `${dateLabel} ${levelKo} 브리핑`, url: pageUrl },
+];
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  '@id': pageUrl + '#breadcrumb',
+  itemListElement: crumbs.map(({ name, url }, i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: url,
+  })),
+};
 const articleLd = {
   '@context': 'https://schema.org',
   '@type': 'NewsArticle',
-  headline: post.data.title,
-  description: post.data.description,
+  '@id': pageUrl + '#article',
+  url: pageUrl,
+  headline: title,
+  description,
+  articleSection: levelKo + ' 브리핑',
   datePublished: iso,
-  dateModified: iso,
-  inLanguage: 'ko-KR',
+  inLanguage: SITE.locale,
   mainEntityOfPage: pageUrl,
-  author: { '@type': 'Organization', name: SITE.name, url: SITE.domain },
+  isPartOf: { '@id': SITE.domain + '/#website' },
+  image: shareImage(level),
+  author: { '@type': 'Organization', name: SITE.name, url: SITE.domain + '/about/' },
   publisher: {
     '@type': 'Organization',
+    '@id': 'https://optiwork.co.kr/#organization',
     name: SITE.parent.name,
     url: SITE.parent.url,
   },
+  citation: references.length ? references.map(({ url }) => ({ '@type': 'WebPage', url })) : undefined,
   isAccessibleForFree: true,
 };
 ---
 <BaseLayout
-  title={post.data.title}
-  description={post.data.description}
+  title={title}
+  description={description}
   type="article"
+  level={level}
   datePublished={iso}
-  dateModified={iso}
-  jsonLd={articleLd}
+  jsonLd={[articleLd, breadcrumbLd]}
 >
-  <a class="back" href="/">← 목록</a>
+  <nav class="post-crumbs" aria-label="현재 위치">
+    <ol>
+      {crumbs.map(({ name, url }, i) => (
+        <li>
+          {i > 0 && <span aria-hidden="true">›</span>}
+          {i === crumbs.length - 1
+            ? <span aria-current="page">{name}</span>
+            : <a href={url}>{name}</a>}
+        </li>
+      ))}
+    </ol>
+  </nav>
   <article class="post">
     <div class="post-level-row">
       <span class={`level-badge level-${level}`}>{levelKo}</span>
-      <a class="sibling-link" href={siblingHref}>같은 날 {siblingKo} 버전 보기 →</a>
+      {siblingHref && <a class="sibling-link" href={siblingHref}>같은 날 {siblingKo} 글 읽기 →</a>}
     </div>
-    <h1>{post.data.title}</h1>
-    <p class="meta">{dateLabel} · {SITE.name} · {levelKo}</p>
-    <ShareBar title={post.data.title} pageUrl={pageUrl} placement="top" />
+    <h1>{title}</h1>
+    <p class="meta"><time datetime={iso}>{dateLabel}</time> · <a href="/about/" rel="author">{SITE.name}</a> · {levelKo}</p>
+    <ShareBar title={title} pageUrl={pageUrl} placement="top" />
     <div class="tldr">
-      <strong>한 줄 요약 (GEO)</strong>
-      {post.data.description}
+      <strong>한 줄 요약</strong>
+      {description}
     </div>
-    <div set:html={html} />
-    <ShareBar title={post.data.title} pageUrl={pageUrl} placement="bottom" />
+    <div class="post-body" set:html={html} />
+    {references.length > 0 && (
+      <details class="post-references" id="references">
+        <summary>본문의 참고 링크 {references.length}개</summary>
+        <ol>
+          {references.map(({ url, label }) => (
+            <li><a href={url}>{label}</a> <small>{new URL(url).hostname}</small></li>
+          ))}
+        </ol>
+      </details>
+    )}
+    <ShareBar title={title} pageUrl={pageUrl} placement="bottom" />
     <div class="post-end-cta">
       <p class="post-end-cta-label">내일 아침에도 보려면</p>
       <a class="btn-telegram" href={SITE.telegram.url} target="_blank" rel="noopener noreferrer">
@@ -80,45 +121,23 @@ const articleLd = {
   </article>
 </BaseLayout>
 
-<script is:inline>
-  (function () {
-    function wireShareBars() {
-      document.querySelectorAll('[data-share-url]').forEach(function (bar) {
-        if (bar.dataset.wired === '1') return;
-        bar.dataset.wired = '1';
-
-        var live = bar.querySelector('[data-share-live]');
-        var copyBtn = bar.querySelector('[data-copy-link]');
-        var nativeBtn = bar.querySelector('[data-native-share]');
-        var url = bar.dataset.shareUrl || window.location.href;
-        var title = bar.dataset.shareTitle || document.title;
-
-        if (nativeBtn && typeof navigator.share === 'function') {
-          nativeBtn.hidden = false;
-          nativeBtn.addEventListener('click', function () {
-            navigator.share({ title: title, url: url, text: title }).catch(function () {});
-          });
-        }
-
-        if (copyBtn) {
-          copyBtn.addEventListener('click', async function () {
-            var label = copyBtn.textContent;
-            try {
-              await navigator.clipboard.writeText(url);
-              copyBtn.textContent = '복사됨';
-              if (live) live.textContent = '링크가 복사되었습니다';
-            } catch (e) {
-              copyBtn.textContent = '복사 실패';
-              if (live) live.textContent = '복사에 실패했습니다';
-            }
-            window.setTimeout(function () {
-              copyBtn.textContent = label || '링크 복사';
-              if (live) live.textContent = '';
-            }, 1600);
-          });
-        }
-      });
-    }
-    wireShareBars();
-  })();
-</script>
+<style>
+  .post-crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem .5rem;
+    list-style: none;
+    margin: 0 0 .9rem;
+    padding: 0;
+    font-size: .875rem;
+    color: var(--muted);
+  }
+  .post-crumbs [aria-hidden] { margin-right: .5rem; }
+  .post-body :global(h2[id]) { scroll-margin-top: 1.5rem; }
+  .post-body :global(h2:target) { border-color: var(--accent); }
+  .post-references { margin: 1.4rem 0; border-block: 1px solid var(--line); font-size: .94rem; }
+  .post-references summary { cursor: pointer; color: var(--accent-2); font-weight: 650; padding: .8rem 0; }
+  .post-references ol { padding-left: 1.5rem; margin: 0 0 1.2rem; }
+  .post-references li { margin-top: .45rem; }
+  .post-references small { color: var(--muted); }
+</style>

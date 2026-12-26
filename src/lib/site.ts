@@ -3,7 +3,7 @@ export const SITE = {
   nameEn: 'Optiwork AI Daily',
   domain: 'https://ai.optiwork.co.kr',
   description:
-    '옵티웍 AI 데일리 — 국내·해외 AI 커뮤니티 동향을 매일 한국어로 정리하는 브리핑. Optiwork AI Daily.',
+    '매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.',
   parent: {
     name: 'Optiwork',
     url: 'https://optiwork.co.kr',
@@ -15,7 +15,7 @@ export const SITE = {
     handle: '@opti_ai_daily',
     label: '텔레그램',
   },
-  ogImage: '/og-default.png',
+  ogImage: '/og-daily.png',
   analytics: {
     /** Cloudflare Web Analytics beacon token */
     cloudflareBeacon: '9a74a246645d43b8bb3bb291566feb71',
@@ -23,6 +23,10 @@ export const SITE = {
     ga4MeasurementId: 'G-XG5G6DGSWX',
   },
 } as const;
+
+export function shareImage(level?: 'beginner' | 'advanced') {
+  return new URL(level ? '/og-' + level + '.png' : SITE.ogImage, SITE.domain).href;
+}
 
 export type NetworkItem = {
   name: string;

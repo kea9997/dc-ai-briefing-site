@@ -11,16 +11,27 @@ const days = groupPostsByDay(posts);
 const latest = days[0];
 const pastDays = days.slice(1, 8);
 const versionCount = posts.length;
+const collection = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage',
+  name: SITE.name, description: SITE.description,
+  mainEntity: {
+    '@type': 'ItemList', name: '최근 브리핑',
+    itemListElement: days.slice(0,8).flatMap(d => [d.beginner, d.advanced])
+      .filter(Boolean).map((post, i) => ({
+        '@type': 'ListItem', position: i+1, name: post!.data.title,
+        url: SITE.domain + '/posts/' + post!.id + '/',
+      })),
+  },
+};
 ---
 
-<BaseLayout title={SITE.name} description={SITE.description} type="website">
+<BaseLayout title={SITE.name + ' · AI 뉴스와 로컬 LLM 분석'} description={SITE.description} type="website" jsonLd={collection}>
   <section class="hero">
     <div class="eyebrow">Daily AI Community Briefing</div>
-    <h1>국내와 해외 AI 커뮤니티,<br />하루에 한 번 신호만 모읍니다.</h1>
+    <h1>오늘의 AI 소식과 실전 분석</h1>
     <p>
-      {SITE.name}는 국내 AI 커뮤니티의 개념글·고조회와 Reddit·Hacker News 등 해외 논의를
-      교차 확인해, 안 읽어도 오늘 판이 보이게 한국어로 정리합니다. 매일 <strong>초보</strong>와
-      <strong>고급</strong> 두 버전을 함께 발행합니다.
+      {SITE.name}는 국내외 커뮤니티에서 화제가 된 AI 소식을 공식 발표와 대조합니다.
+      <strong>초보</strong> 글은 용어와 사례를 풀어 쓰고, <strong>고급</strong> 글은 성능과 비용, 실제 구동 조건을 살핍니다.
     </p>
     {latest && <a class="latest-story" href="#today"><time datetime={latest.dateKey}>{formatDateKo(latest.date)} · 최신 브리핑</time><strong>{latest.beginner?.data.title || latest.advanced?.data.title}</strong></a>}
     <div class="hero-meta">
@@ -44,7 +55,7 @@ const versionCount = posts.length;
   {latest && (
     <section class="today-panel" id="today" aria-label="오늘의 브리핑">
       <div class="today-panel-meta">
-        <span class="today-chip">오늘</span>
+        <span class="today-chip">최신 브리핑</span>
         <span class="meta">{formatDateKo(latest.date)}</span>
       </div>
       <h2 class="today-panel-title">
@@ -54,6 +65,13 @@ const versionCount = posts.length;
         <p class="today-panel-desc">
           {latest.beginner?.data.description || latest.advanced?.data.description}
         </p>
+      )}
+      {latest.advanced && latest.beginner && (
+        <div class="advanced-lead">
+          <span class="level-badge level-advanced">고급</span>
+          <a href={'/posts/' + latest.advanced.id + '/'}>{latest.advanced.data.title}</a>
+          <p class="today-panel-desc">{latest.advanced.data.description}</p>
+        </div>
       )}
       <div class="today-panel-actions">
         {latest.beginner && (
@@ -78,7 +96,7 @@ const versionCount = posts.length;
       <h2 class="mb-evidence-title">점수 근거 (Intelligence Index)</h2>
       <span class="mb-evidence-meta">{board.metric} · {board.updatedLabel}</span>
     </div>
-    <p class="mb-evidence-note">영문 리더보드 숫자 요약입니다. 고를 때는 위 목적표를 먼저 보세요.</p>
+    <p class="mb-evidence-note">비교한 모델 중 상위 다섯 가지입니다. 금액은 평가 작업 한 건당 평균 비용입니다.</p>
     <ModelBoardChart compact={true} limit={5} />
     <a class="mb-home-cta" href="/models/">목적별 근거 · 전체 점수표 →</a>
   </section>
@@ -88,7 +106,7 @@ const versionCount = posts.length;
 
 
   {latest && (
-    <p class="prose-note">최신: {formatDateKo(latest.date)} · {days.length}일 · {versionCount}버전</p>
+    <p class="prose-note">{formatDateKo(latest.date)} 기준 · 발행 {days.length}일 · 글 {versionCount}편</p>
   )}
 
   <section class="card-list" aria-label="지난 브리핑">
@@ -153,3 +171,10 @@ const versionCount = posts.length;
     </div>
   </section>
 </BaseLayout>
+<style>
+  .hero h1 { text-wrap: balance; word-break: keep-all; }
+  .hero p, .today-panel-desc { word-break: keep-all; overflow-wrap: anywhere; }
+  .advanced-lead { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 1rem; }
+  .advanced-lead a { color: var(--accent-2); font-weight: 700; margin-left: .45rem; line-height: 1.6; }
+  .advanced-lead p { margin-top: .4rem; }
+</style>

@@ -8,17 +8,124 @@ interface Props {
 }
 
 const { title, pageUrl, placement = 'top' } = Astro.props;
-const telegramShare = `https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(title + ' · ' + SITE.name)}`;
-const twitterShare = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title + ' · ' + SITE.name)}&url=${encodeURIComponent(pageUrl)}`;
+const shareText = encodeURIComponent(`${title} · ${SITE.name}`);
+const encodedUrl = encodeURIComponent(pageUrl);
+const telegramShare = `https://t.me/share/url?url=${encodedUrl}&text=${shareText}`;
+const twitterShare = `https://twitter.com/intent/tweet?text=${shareText}&url=${encodedUrl}`;
+const statusId = `share-status-${placement}`;
 ---
 <div class={`share-bar share-bar-${placement}`} data-share-url={pageUrl} data-share-title={title}>
   <span class="share-bar-label">공유 · 구독</span>
-  <div class="share-row" role="group" aria-label="공유 · 구독">
-    <button type="button" class="share-link share-copy" data-copy-link>링크 복사</button>
-    <a class="share-link share-telegram-share" href={telegramShare} target="_blank" rel="noopener noreferrer">텔레그램에 공유</a>
-    <a class="share-link share-telegram" href={SITE.telegram.url} target="_blank" rel="noopener noreferrer">채널 구독</a>
-    <a class="share-link share-x" href={twitterShare} target="_blank" rel="noopener noreferrer">X에 공유</a>
-    <button type="button" class="share-link share-native" data-native-share hidden>공유하기</button>
+  <div class="share-row" role="group" aria-label="이 글 공유와 채널 구독">
+    <button type="button" class="share-link share-copy" data-copy-link hidden>링크 복사</button>
+    <a class="share-link share-telegram-share" href={telegramShare} target="_blank" rel="noopener noreferrer" aria-label="텔레그램에 공유 (새 창)">텔레그램에 공유</a>
+    <a class="share-link share-x" href={twitterShare} target="_blank" rel="noopener noreferrer" aria-label="X에 공유 (새 창)">X에 공유</a>
+    <a class="share-link share-telegram" href={SITE.telegram.url} target="_blank" rel="noopener noreferrer" aria-label="텔레그램 채널 구독 (새 창)">텔레그램 채널 구독</a>
+    <button type="button" class="share-link share-native" data-native-share hidden>다른 앱으로 공유</button>
   </div>
-  <span class="share-live" data-share-live aria-live="polite"></span>
+  <span class="share-live" id={statusId} data-share-live role="status" aria-live="polite" aria-atomic="true"></span>
+  <input class="share-manual" data-share-manual type="text" aria-label="직접 복사할 글 주소"
+    aria-describedby={statusId} value={pageUrl} readonly hidden />
 </div>
+
+<script>
+  // Astro loads this module once, even when both share bars are present.
+  document.querySelectorAll<HTMLElement>('[data-share-url]').forEach((bar) => {
+    const url = bar.dataset.shareUrl;
+    const copy = bar.querySelector<HTMLButtonElement>('[data-copy-link]');
+    const native = bar.querySelector<HTMLButtonElement>('[data-native-share]');
+    const live = bar.querySelector<HTMLElement>('[data-share-live]');
+    const manual = bar.querySelector<HTMLInputElement>('[data-share-manual]');
+    if (!url || !copy || !native || !live || !manual) return;
+
+    const label = copy.textContent;
+    let timer = 0;
+    let action = 0;
+    const reset = () => {
+      window.clearTimeout(timer);
+      copy.textContent = label;
+      live.textContent = '';
+      manual.hidden = true;
+    };
+    const showLink = (message: string) => {
+      live.textContent = message;
+      manual.hidden = false;
+      manual.focus();
+      manual.select();
+    };
+
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      const current = ++action;
+      reset();
+      try {
+        await navigator.clipboard.writeText(url);
+        if (action !== current) return;
+        copy.textContent = '복사됨';
+        live.textContent = '글 주소를 복사했습니다.';
+        timer = window.setTimeout(reset, 2400);
+      } catch {
+        if (action === current) showLink('자동 복사가 되지 않아 주소를 선택했습니다. 직접 복사해 주세요.');
+      }
+    });
+
+    const data = { title: bar.dataset.shareTitle || document.title, url };
+    if (typeof navigator.share !== 'function') return;
+    try {
+      if (typeof navigator.canShare === 'function' && !navigator.canShare(data)) return;
+    } catch {
+      return;
+    }
+    native.hidden = false;
+    native.addEventListener('click', async () => {
+      const current = ++action;
+      reset();
+      try {
+        await navigator.share(data);
+      } catch (error) {
+        if (action !== current || (error && typeof error === 'object' && 'name' in error && error.name === 'AbortError')) return;
+        showLink('공유 창을 열지 못했습니다. 아래 주소를 복사해 주세요.');
+      }
+    });
+  });
+</script>
+
+<style>
+  .share-bar [hidden] { display: none !important; }
+  .share-bar .share-link {
+    min-height: 44px;
+    min-width: 0;
+    padding: .45rem .8rem;
+    line-height: 1.4;
+    font-size: .875rem;
+    font-weight: 600;
+    color: #273745;
+    text-align: center;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    border-color: #a6a29a;
+  }
+  .share-bar .share-telegram-share { background: #edf7fb; color: #075777; border-color: #6994a6; }
+  .share-bar .share-telegram { background: #085779; color: #fff; border-color: #085779; }
+  .share-bar .share-link.share-telegram:hover { background: #064361; color: white; }
+  .share-bar .share-link.share-telegram-share:hover { color: #064361; }
+  .share-bar .share-link:hover { text-decoration: underline; text-underline-offset: .18em; }
+  .share-bar :focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; }
+  .share-bar .share-live { font-size: .85rem; color: var(--ink); }
+  .share-manual {
+    width: 100%;
+    min-height: 44px;
+    padding: .45rem .65rem;
+    margin-top: .4rem;
+    border: 1px solid var(--muted);
+    border-radius: .45rem;
+    font-size: 1rem;
+    color: var(--ink);
+    background: white;
+  }
+  @media (max-width: 42rem) {
+    .share-bar .share-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .share-bar .share-link { padding-inline: .3rem; border-radius: .75rem; }
+    .share-bar .share-native { grid-column: 1 / -1; }
+  }
+</style>

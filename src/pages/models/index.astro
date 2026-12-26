@@ -5,69 +5,32 @@ import ModelBoardChart from '../../components/ModelBoardChart.astro';
 import { SITE } from '../../lib/site';
 import board from '../../data/model-board.json';
 
-const title = '목적별 모델 고르기';
-const description =
-  '할 일(코딩·글쓰기·대량·오픈웨이트)별로 가성비·가장 좋음·가장 쌈 모델을 한국어로 고릅니다. Artificial Analysis 스냅샷 근거 포함.';
+const title = '목적별 AI 모델 비교와 작업당 비용';
+const description = `코딩, 글쓰기, 대량 처리, 로컬 실행에 쓸 AI 모델을 비교합니다. ${board.updated} 확인한 ${board.rows.length}개 설정의 ${board.metric} 점수와 작업당 비용, 선택 기준을 확인하세요.`;
 const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebPage',
-  name: `${title} · ${SITE.name}`,
-  description,
-  url: `${SITE.domain}/models/`,
-  dateModified: board.updated,
-  isPartOf: { '@type': 'WebSite', name: SITE.name, url: SITE.domain },
-  about: {
-    '@type': 'Dataset',
-    name: `${board.metric} 스냅샷`,
-    creator: board.source,
-    url: board.sourceUrl,
-    dateModified: board.updated,
-  },
+  '@context': 'https://schema.org', '@type': 'WebPage', name: title, description,
+  url: SITE.domain + '/models/', dateModified: board.updated,
+  citation: { '@type':'WebPage', name: board.source + ' Models Leaderboard', url: board.sourceUrl },
 };
 ---
-<BaseLayout title={title} description={description} type="website" jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <article class="post mb-page">
     <ModelGoalPicker variant="full" />
-
-    <h2>점수 근거 (Intelligence Index)</h2>
-    <p class="prose-note">
-      아래는 영문 리더보드 숫자를 그대로 옮긴 보조 자료입니다. 고를 때는 위 목적표를 우선하세요.
-      스냅샷 {board.updatedLabel}.
-    </p>
+    <h2>점수와 비용을 읽는 법</h2>
+    <p>표는 {board.updatedLabel}에 <a href={board.sourceUrl}>Artificial Analysis 모델 비교표</a>에서 확인한 {board.rows.length}개 설정입니다. 점수는 {board.metric} 기준입니다. 평가 문항이 바뀌었으므로 이전 버전의 점수와 직접 비교하면 안 됩니다.</p>
+    <ul>
+      <li>작업당 비용은 평가 과제 한 건에 든 평균 달러 금액입니다. 실제 구독료와 API 요금은 제공 업체에서 확인하세요. 빈칸은 수치를 확인하지 못한 항목입니다.</li>
+      <li>추론 강도와 대체 모델 설정에 따라 결과가 달라집니다. 순위는 이 표의 반올림한 종합 점수가 같으면 공동으로 표시합니다.</li>
+      <li>추천은 대표 후보를 추린 편집 의견입니다. 반복 작업은 표본을 직접 돌려 비용과 오류율을 비교하고, 로컬 실행은 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">모델 카드</a>에서 가중치와 실행 조건을 확인하세요.</li>
+    </ul>
+    <h2>{board.metric} 비교표</h2>
     <ModelBoardChart />
-
-    <h2>읽는 법</h2>
-    <ul>
-      <li><strong>구독 탭</strong> — <em>전체</em>는 벤더 무관, <em>Claude만</em>·<em>GPT만</em>은 해당 구독 안에서만 고릅니다. 선택값은 주소(<code>?lane=</code>)·세션에 잠깐 남습니다.</li>
-      <li><strong>가성비</strong> — 품질 대비 작업당 비용이 유리한 쪽 (코딩은 Sol의 Coding Agent 지수를 반영).</li>
-      <li><strong>가장 좋음</strong> — 이 스냅샷에서 품질·지능이 가장 높은 쪽 (전체 탭 기준 종합 Intelligence 1위 Opus 5.5).</li>
-      <li><strong>가장 쌈</strong> — 단가·작업당 비용이 가장 낮은 쪽 (전체·GPT는 Luna, Claude만은 Opus low 등). 품질 하한선을 함께 보세요.</li>
-      <li><strong>주의</strong> — 티어(max/high/low)와 모드가 다르면 점수·비용이 달라집니다. 셀을 열어 근거를 확인하세요.</li>
-    </ul>
-
-    {board.codingNote && (
-      <p class="prose-note">
-        {board.codingNote}{' '}
-        <a href={board.articleUrl} target="_blank" rel="noopener noreferrer">AA 기사</a>
-      </p>
-    )}
-
-    <h2>출처 · 면책</h2>
-    <ul>
-      <li>
-        수치 출처: <a href={board.sourceUrl} target="_blank" rel="noopener noreferrer">{board.source} Models Leaderboard</a>
-        · 스냅샷 {board.updatedLabel}
-      </li>
-      <li>
-        해설: <a href={board.articleUrl} target="_blank" rel="noopener noreferrer">GPT-6 Sol and Luna cost-efficiency</a>
-      </li>
-      <li>AA 수치는 벤치·확인. 커뮤니티 해석·개인 벤치·루머는 데일리 본문에서 별도 라벨.</li>
-      <li>이 페이지는 {SITE.name}의 한국어 선택 도우미이며, Artificial Analysis·LM Arena 공식 UI를 대체하지 않습니다.</li>
-    </ul>
-
+    <h2>코딩 에이전트는 어떻게 다른가요?</h2>
+    <p>{board.codingNote}</p>
+    <p><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">평가 결과 해설</a> · <a href="https://artificialanalysis.ai/agents/coding-agents">코딩 에이전트 평가</a> · <a href={board.articleUrl}>지수 산정 방식</a></p>
     <p class="mb-cta-row">
-      <a class="btn-read btn-read-outline" href="/">오늘 브리핑</a>
-      <a class="btn-read btn-read-solid" href="/topics/model-launch/">모델 출시·가격 주제</a>
+      <a class="btn-read btn-read-outline" href="/">최근 브리핑</a>
+      <a class="btn-read btn-read-solid" href="/topics/model-launch/">모델 출시와 가격</a>
     </p>
   </article>
 </BaseLayout>

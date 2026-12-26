@@ -32,8 +32,7 @@ const lanePayload = {
       <p class="mg-eyebrow">한국어로 한눈에</p>
       {isFull ? <h1 class="mg-title">목적별 모델 고르기</h1> : <h2 class="mg-title">목적별 모델 고르기</h2>}
       <p class="mg-lead">
-        영문 리더보드를 그대로 붙이지 않습니다. <strong>무엇을 할지</strong> 고르면
-        <strong>가성비 · 가장 좋음 · 가장 쌈</strong> 후보가 바로 보입니다.
+        작업에 맞춰 <strong>성능과 비용</strong>을 비교하세요. 표의 추천은 편집 기준으로 추린 후보입니다.
       </p>
     </div>
     <p class="mg-snap">스냅샷 {board.updatedLabel} · 근거 {board.source}</p>
@@ -42,16 +41,15 @@ const lanePayload = {
   <div class="mg-lane-bar">
     <div
       class="mg-lane-tabs"
-      role="tablist"
-      aria-label="구독 레인"
+      role="group"
+      aria-label="모델 필터"
     >
       {laneMeta.map((lane) => (
         <button
           type="button"
           class:list={['mg-lane-tab', lane.id === defaultLane && 'is-active']}
-          role="tab"
           id={`mg-tab-${lane.id}-${variant}`}
-          aria-selected={lane.id === defaultLane ? 'true' : 'false'}
+          aria-pressed={lane.id === defaultLane ? 'true' : 'false'}
           aria-controls={`mg-grid-${variant}`}
           data-lane={lane.id}
         >
@@ -60,7 +58,7 @@ const lanePayload = {
       ))}
     </div>
     <p class="mg-lane-help" data-mg-lane-help>
-      구독 중인 쪽만 보기 · 지금: {laneMeta.find((l) => l.id === defaultLane)?.hint}
+      {laneMeta.find((l) => l.id === defaultLane)?.hint}
     </p>
   </div>
 
@@ -139,12 +137,12 @@ const lanePayload = {
         {' '}
         <a href={board.sourceUrl} target="_blank" rel="noopener noreferrer">Artificial Analysis 리더보드</a>
         {' · '}
-        <a href={board.articleUrl} target="_blank" rel="noopener noreferrer">Sol/Luna 비용 기사</a>
+        <a href={board.articleUrl} target="_blank" rel="noopener noreferrer">평가 기준 v5.1</a>
       </>
     )}
   </p>
 
-  <script type="application/json" data-mg-payload set:html={JSON.stringify(lanePayload)} />
+  <script type="application/json" data-mg-payload set:html={JSON.stringify(lanePayload).replace(/</g, '\\u003c')} />
 </section>
 
 <script>
@@ -164,9 +162,9 @@ const lanePayload = {
 
   const STORAGE_KEY = 'optiwork-mg-lane';
   const LANE_HINTS: Record<LaneId, string> = {
-    all: '벤더 무관 · 현재 기본',
-    claude: 'Anthropic / Claude 구독',
-    openai: 'OpenAI / ChatGPT 구독',
+    all: '전체 제조사',
+    claude: 'Anthropic',
+    openai: 'OpenAI',
   };
 
   function normalizeLane(raw: string | null | undefined): LaneId | null {
@@ -215,11 +213,11 @@ const lanePayload = {
     root.querySelectorAll<HTMLButtonElement>('.mg-lane-tab').forEach((btn) => {
       const active = btn.dataset.lane === lane;
       btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     const help = root.querySelector('[data-mg-lane-help]');
     if (help) {
-      help.textContent = `구독 중인 쪽만 보기 · 지금: ${LANE_HINTS[lane]}`;
+      help.textContent = LANE_HINTS[lane];
     }
     for (const goal of payload.goals) {
       const row = root.querySelector<HTMLElement>(`.mg-row[data-goal="${goal.id}"]`);

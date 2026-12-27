@@ -1,2 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ai.optiwork.co.kr/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ai.optiwork.co.kr/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/ai-daily-two-reading-levels/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/ai-model-service-harness-agent-mcp/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/ai-tokens-context-and-document-search/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/android-closed-testing-14days-guide/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/coding-ai-context-and-usage/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/completion-evidence-and-handoff/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/dual-3090-px13-corrected-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/first-github-workflow-safely/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/g16-basalt-long-context-results/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/g16-dflash2-mtp-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/g16-early-quantization-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/g16-q4-q8-interrupted-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/g16-zbook-quantized-llm-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/lab/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/local-llm-gpu-selection/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/local-llm-measurement-guide/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/local-llm-perceived-latency/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/local-llm-reproduction-guide/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/prompt-acceptance-and-output-language/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/px13-usb4-egpu-and-tuning/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/px13-windows-local-llm-records/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/insights/tokspeed-3090-local-record/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/testdock/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/testdock/dashboard/</loc></url>
+  <url><loc>https://ai.optiwork.co.kr/testdock/policy/</loc></url>
+</urlset>

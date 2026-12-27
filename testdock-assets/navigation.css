@@ -1,0 +1,60 @@
+.rb-site-header {
+  display: block;
+  padding: 0;
+  background: #f8f8ef;
+  color: #17221c;
+  border-bottom: 1px solid #cdd3c6;
+}
+.rb-site-header-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  min-height: 72px;
+  gap: 0 36px;
+  width: min(calc(100% - 88px), 1216px);
+  margin-inline: auto;
+}
+.rb-site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  width: fit-content;
+  font-size: 1.45rem;
+  font-weight: 780;
+  letter-spacing: -.055em;
+}
+.rb-site-brand svg { color: #456739; flex: none; }
+.rb-site-nav, .rb-section-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 23px;
+  font-size: .87rem;
+  font-weight: 650;
+}
+.rb-site-nav a, .rb-section-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
+.rb-site-nav a[aria-current="page"], .rb-site-nav a:hover, .rb-section-nav a:hover {
+  color: #355735;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .32em;
+}
+.rb-site-language { margin-inline-start: auto; }
+.rb-section-nav { padding-block: 4px; border-bottom: 1px solid #cdd3c6; }
+
+@media (max-width: 720px) {
+  .rb-site-header-inner { width: calc(100% - 32px); gap: 0 20px; }
+  .rb-site-nav, .rb-section-nav { gap: 0 14px; }
+}
+@media (max-width: 560px) {
+  .rb-site-header-inner { grid-template-columns: 1fr; padding-top: 4px; }
+  .rb-site-nav { border-top: 1px solid #cdd3c6; justify-content: space-between; }
+  .rb-site-nav, .rb-section-nav { font-size: .78rem; gap: 0 8px; }
+  .rb-site-language { margin-inline-start: 0; }
+}

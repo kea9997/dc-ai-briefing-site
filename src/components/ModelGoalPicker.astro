@@ -1,5 +1,7 @@
 ---
 import board from '../data/model-board.json';
+import MediaChoices from './MediaChoices.astro';
+import media from '../data/creative-models.json';
 
 interface Props {
   variant?: 'home' | 'full';
@@ -47,13 +49,20 @@ const lanePayload = {
     <div class="mg-head-text">
       <p class="mg-eyebrow">AI 선택 가이드</p>
       {isFull ? <h1 class="mg-title">목적에 맞는 AI 고르기</h1> : <h2 class="mg-title">목적에 맞는 AI 고르기</h2>}
-      <p class="mg-lead">
-        <strong>코딩</strong>은 도구와 모델을 함께 평가한 점수입니다. 다른 작업은 종합 점수로 비교하세요. 금액은 평가 과제 한 건의 평균 비용입니다.
-      </p>
     </div>
-    <p class="mg-snap">{board.source} · {board.updated===board.coding.updated ? board.updated+' 확인' : `종합 ${board.updated} 확인 · 코딩 ${board.coding.updated} 확인`}</p>
   </div>
-
+  <nav class="mg-sections" aria-label="AI 선택 가이드 분야">
+    {[...media.groups,{id:'work',label:'문서·코딩 등'}].map(group=>(
+      <a href={'?task='+group.id+'#ai-picker'} data-group={group.id} aria-controls={'choose-'+group.id}>{group.label}</a>
+    ))}
+  </nav>
+  <p class="mg-media-lead" data-media-lead>선호도(Elo)는 같은 분야에서 두 결과를 비교한 사람들의 선택을 반영합니다. 분야가 다르면 점수를 직접 비교할 수 없습니다.</p>
+  <MediaChoices />
+  <div data-panel="work" id="choose-work">
+  <p class="mg-lead">
+    <strong>코딩</strong>은 도구와 모델을 함께 평가한 점수입니다. 문서·대량 처리·로컬 실행은 종합 점수로 비교하세요. 금액은 평가 과제 한 건의 평균 비용입니다.
+  </p>
+  <p class="mg-snap">{board.source} · {board.updated===board.coding.updated ? board.updated+' 확인' : `종합 ${board.updated} 확인 · 코딩 ${board.coding.updated} 확인`}</p>
   <div class="mg-lane-bar">
     <div
       class="mg-lane-tabs"
@@ -138,7 +147,7 @@ const lanePayload = {
     {!isFull && (
       <>
         {' '}
-        <a href="/models/">평가 근거와 전체 모델 보기 →</a>
+        <a href="/models/?task=work#ai-picker">평가 근거와 전체 모델 보기 →</a>
       </>
     )}
     {isFull && (
@@ -151,6 +160,7 @@ const lanePayload = {
     )}
   </p>
 
+  </div>
   <script type="application/json" data-mg-payload set:html={JSON.stringify(lanePayload).replace(/</g, '\\u003c')} />
 </section>
 
@@ -260,6 +270,40 @@ const lanePayload = {
     root.querySelector<HTMLElement>('.mg-grid')!.hidden=!visible;
   }
 
+  function setupSections(root:HTMLElement) {
+    const links = [...root.querySelectorAll<HTMLAnchorElement>('[data-group]')];
+    const sections = root.querySelectorAll<HTMLElement>('[data-panel]');
+    function show(id: string) {
+      for(const panel of sections) panel.hidden = panel.dataset.panel!==id;
+      for(const link of links) {
+        if(link.dataset.group===id) link.setAttribute('aria-current','true');
+        else link.removeAttribute('aria-current');
+      }
+      root.querySelector<HTMLElement>('[data-media-lead]')!.hidden = id==='work';
+      root.dataset.section=id;
+    }
+    function fromLocation(){
+      const query = new URLSearchParams(location.search);
+      const wanted=query.get('task');
+      const hasLane=query.has('lane') || /^#(?:lane=)?(?:all|claude|openai|gpt|gemini)$/.test(location.hash);
+      show(wanted && links.some(a=>a.dataset.group===wanted)?wanted:hasLane?'work':'image');
+    }
+    fromLocation();
+    for(const link of links)link.addEventListener('click',e=>{
+      if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.button!==0) return;
+      e.preventDefault();
+      const id=link.dataset.group!;
+      show(id);
+      const url=new URL(location.href);
+      url.searchParams.set('task',id);
+      if(id!=='work')url.searchParams.delete('lane');
+      else if(root.dataset.mgLane!=='all')url.searchParams.set('lane',root.dataset.mgLane||'all');
+      if(!url.hash || /^#(?:lane=)?(?:all|claude|openai|gpt|gemini)$/.test(url.hash))url.hash='ai-picker';
+      history.replaceState(null,'',url);
+    });
+    window.addEventListener('popstate',fromLocation);
+  }
+
   function boot(root: HTMLElement) {
     const raw = root.querySelector('[data-mg-payload]')?.textContent;
     if (!raw) return;
@@ -271,7 +315,8 @@ const lanePayload = {
     }
     const initial = readDesiredLane();
     applyLane(root, payload, initial);
-    if (initial !== 'all') persistLane(initial);
+    setupSections(root);
+    if (initial !== 'all' && root.dataset.section==='work') persistLane(initial);
 
     root.querySelector<HTMLSelectElement>('[data-task]')!.addEventListener('change',()=>{
       applyLane(root,payload,normalizeLane(root.dataset.mgLane)||'all');
@@ -295,6 +340,15 @@ const lanePayload = {
 
 <style>
   .mg-picker [hidden] { display:none !important }
+  .mg-picker { scroll-margin-top:12px }
+  .mg-sections { display:grid; grid-template-columns:repeat(4,1fr); gap:.26rem; padding:.3rem; border-radius:.85rem; background:#f2ebdf; margin-bottom:.85rem }
+  .mg-sections a { border-radius:.64rem; font-size:.91rem; font-weight:700; color:#39434d; text-decoration:none; padding:.6rem .18rem; text-align:center; line-height:1.45 }
+  .mg-sections a:hover { background:#fcf8f0 }
+  .mg-sections a[aria-current] { color:#fff; background:#194f49; box-shadow:0 2px 4px #3b45391a }
+  .mg-picker .mg-media-lead { font-size:.85rem; color:var(--muted); line-height:1.6; word-break:keep-all; margin:.7rem 0 }
+  .mg-picker .mg-snap { margin:.4rem 0 .9rem }
+  @media(max-width:560px){.mg-sections{grid-template-columns:1fr 1fr}.mg-sections a{font-size:.85rem}}
+
   .mg-purpose { display:flex; gap:.55rem; align-items:center; margin-left:auto; font-size:.86rem; font-weight:650 }
   .mg-purpose select { font:inherit; color:inherit; padding:.44rem .6rem; border:1px solid var(--line); border-radius:.6rem; background:#fffdf8; }
   .mg-empty { padding:.7rem; background:#f3ebe0; border-radius:.6rem }

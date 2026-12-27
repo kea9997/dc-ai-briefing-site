@@ -1,0 +1,133 @@
+---
+import media from '../data/creative-models.json';
+type Rating = { elo:number; margin:number };
+type Model = { name:string; maker:string; tag?:string; why?:string; plan?:string; rate?:number; elo?:number; margin?:number; vocal?:Rating|null; instrumental?:Rating|null };
+const score = (value?:Rating|null) => value ? value.elo+' ±'+value.margin : '미등재';
+const money = (n:number) => '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:5});
+---
+{media.groups.map(g=>{
+  const songs=g.id==='music';
+  const models:Model[]=g.models;
+  const initial=g.amounts[0]||1;
+  const sorted=[...models].sort((a,b)=>(b.elo||b.vocal?.elo||0)-(a.elo||a.vocal?.elo||0));
+  return (
+  <section data-panel={g.id} id={'choose-'+g.id} class="media-panel" data-scale={g.scale} data-unit={g.unit} aria-label={g.label}>
+    <div class="panel-top">
+      <strong>{g.subtitle}</strong>
+      {!songs && <label>{g.id==='image'?'생성 수량':'영상 총길이'}
+        <select data-amount>
+          {g.amounts.map(n=><option value={n}>{n}{g.unit}</option>)}
+        </select>
+      </label>}
+    </div>
+    <div class="picks">
+      {models.slice(0,3).map((m,i)=>(
+        <section class="pick">
+          <div class="maker"><span class={'mg-chip tone-'+i}>{m.tag}</span>{m.maker}</div>
+          <h3>{m.name}</h3>
+          <div class="stats">
+            {songs ? <>
+              <span>{m.vocal ? '보컬 '+m.vocal.elo+' · 연주 '+m.instrumental?.elo : '평가표 미등재'}</span>
+              <b>{m.plan}</b>
+            </> : <>
+              <span>선호도 {m.elo} Elo</span>
+              <b data-rate={m.rate}>{initial}{g.unit} 약 {money((m.rate||0)*initial/g.scale)}</b>
+            </>}
+          </div>
+          <p>{m.why}</p>
+        </section>
+      ))}
+    </div>
+    <div class="cost-line" aria-live="polite" aria-atomic="true" data-cost-status></div>
+    <details>
+      <summary>{g.label} 모델 {models.length}개 비교</summary>
+      <div class="table-wrap">
+        <table>
+          <caption>{g.benchmark} · 선호도와 95% 신뢰구간</caption>
+          <thead><tr><th scope="col">모델</th>
+            <th scope="col">{songs?'보컬 Elo':'Elo'}</th>
+            <th scope="col" data-cost-heading>{songs?'연주곡 Elo':initial+g.unit+' 예상 비용'}</th>
+          </tr></thead>
+          <tbody>
+            {sorted.map(m=><tr>
+              <th scope="row">{m.name}</th>
+              <td>{songs?score(m.vocal):m.elo+' ±'+m.margin}</td>
+              {songs ? <td>{score(m.instrumental)}</td> :
+              <td data-rate={m.rate}>{money((m.rate||0)*initial/g.scale)}</td>}
+            </tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="fine">{songs?'보컬 선호도순입니다. 미등재는 해당 평가에 점수가 없다는 뜻입니다.': '선호도순입니다. 예상 금액에는 재생성이나 구독료를 포함하지 않았습니다.'} 순위가 가까우면 신뢰구간이 겹칠 수 있습니다.</p>
+    </details>
+    <p class="fine">{g.note}</p>
+    <div class="refs">
+      <span>자료 · {media.updated} 확인</span>
+      {g.sources.map(([label,href])=><a href={href} target="_blank" rel="noopener noreferrer">{label}</a>)}
+    </div>
+  </section>)
+})}
+<script>
+  document.querySelectorAll<HTMLElement>('.media-panel').forEach(panel=>{
+    const select=panel.querySelector<HTMLSelectElement>('[data-amount]');
+    if(!select) return;
+    function update(){
+      const amount=Number(select!.value);
+      const units=amount+(panel.dataset.unit||'');
+      const summaries:string[]=[];
+      panel.querySelectorAll<HTMLElement>('[data-rate]').forEach(el=>{
+        const total=Number(el.dataset.rate)*amount/Number(panel.dataset.scale);
+        const price='$'+total.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:5});
+        const card=el.closest('.pick');
+        el.textContent=(card?units+' 약 ':'')+price;
+        if(card) summaries.push(card.querySelector('h3')!.textContent+' '+price);
+      });
+      panel.querySelector<HTMLElement>('[data-cost-heading]')!.textContent=units+' 예상 비용';
+      panel.querySelector<HTMLElement>('[data-cost-status]')!.textContent=units+' 예상 비용 '+summaries.join(', ');
+    }
+    select.addEventListener('change',update);
+    update();
+  });
+</script>
+<style>
+  .media-panel { min-width:0; word-break:keep-all; overflow-wrap:anywhere }
+  .panel-top,.maker,.refs { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem }
+  .panel-top { justify-content:space-between; font-size:.98rem; margin:.85rem 0 .65rem; min-height:2.2rem }
+  .panel-top label { display:flex; align-items:center; gap:.45rem; font-size:.82rem; color:var(--muted) }
+  select { color:var(--ink); border:1px solid #cfc4b5; padding:.4rem .52rem; border-radius:.55rem; background:var(--bg-elev); font:inherit; font-weight:650 }
+  .picks { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.68rem }
+  .pick { padding:.93rem; border-radius:.88rem; border:1px solid var(--line); background:#fffefa; display:grid; grid-template-rows:auto minmax(2.9rem,auto) auto 1fr; align-content:start; gap:.52rem; margin:0 }
+  .maker { font-size:.75rem; color:var(--muted) }
+  .mg-chip { margin:0; font-size:.75rem; padding:.17rem .56rem }
+  .tone-0 { background:#e2f2ea; color:#165c42 }
+  .tone-1 { background:#e5eef9; color:#234f81 }
+  .tone-2 { background:#f8efd6; color:#734a07 }
+  .media-panel .pick h3 { font-size:1.04rem; letter-spacing:-.025em; line-height:1.35; margin:0; text-wrap:balance }
+  .stats { color:#344d53; font-variant-numeric:tabular-nums; display:grid; font-size:.82rem; gap:.14rem; border-block:1px solid #eee6da; padding:.52rem 0; line-height:1.42 }
+  .stats b { color:#174f46; font-size:.93rem }
+  .media-panel .pick p { font-size:.85rem; line-height:1.65; margin:0; color:#35414c }
+  .media-panel details { margin-top:.65rem }
+  .media-panel summary { color:var(--accent-2); cursor:pointer; font-weight:700; font-size:.91rem; padding:.48rem 0 }
+  .table-wrap { border:1px solid var(--line); border-radius:.65rem; overflow:auto }
+  .media-panel .table-wrap table { display:table; margin:0; width:100%; border-collapse:collapse; table-layout:fixed; font-size:.84rem; font-variant-numeric:tabular-nums }
+  .media-panel tbody th { background:transparent }
+  .media-panel tbody tr:nth-child(even) { background:#faf6ef }
+  .media-panel caption { text-align:left; padding:.55rem; font-size:.78rem; color:var(--muted) }
+  .media-panel :is(td,th) { text-align:right; padding:.5rem .65rem; border:0; border-top:1px solid var(--line); overflow-wrap:anywhere }
+  .media-panel th:first-child { text-align:left; width:46%; font-weight:600 }
+  .media-panel thead { background:#f5eee4 }
+  .media-panel .fine,.refs { margin:.55rem 0 0; font-size:.79rem; color:#54606d; line-height:1.55 }
+  .refs { gap:.25rem .8rem }
+  .refs a { text-underline-offset:.17rem; color:var(--accent-2) }
+  .cost-line { position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%) }
+  @media(max-width:680px){
+    .picks { grid-template-columns:1fr; gap:.5rem }
+    .pick { display:block; padding:.78rem }
+    .media-panel .pick h3 { margin:.38rem 0 }
+    .stats { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.18rem .55rem; padding:.38rem 0; margin-bottom:.4rem }
+    .media-panel .table-wrap table { font-size:.74rem; line-height:1.45 }
+    .media-panel :is(td,th) { padding:.4rem .25rem }
+    .media-panel th:first-child { width:41% }
+    .panel-top { font-size:.9rem }
+  }
+</style>

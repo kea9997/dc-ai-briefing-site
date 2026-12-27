@@ -4,18 +4,23 @@ import ModelGoalPicker from '../../components/ModelGoalPicker.astro';
 import ModelBoardChart from '../../components/ModelBoardChart.astro';
 import { SITE } from '../../lib/site';
 import board from '../../data/model-board.json';
+import media from '../../data/creative-models.json';
 
 const title = '목적에 맞는 AI 고르기 · 모델별 점수와 비용';
-const description = `코딩, 글쓰기, 대량 처리, 로컬 실행에 쓸 AI 모델을 비교합니다. ${board.updated} 확인한 ${board.rows.length}개 설정의 ${board.metric} 점수와 작업당 비용, 선택 기준을 확인하세요.`;
+const description = `이미지·영상·음악 생성 모델 ${media.groups.reduce((n,g)=>n+g.models.length,0)}개의 선호도와 비용을 비교합니다. 코딩, 문서 작업, 대량 처리와 로컬 실행에 쓸 모델도 골라 보세요.`;
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebPage', name: title, description,
-  url: SITE.domain + '/models/', dateModified: board.updated,
-  citation: { '@type':'WebPage', name: board.source + ' Models Leaderboard', url: board.sourceUrl },
+  url: SITE.domain + '/models/', dateModified: [media.updated,board.updated,board.coding.updated].sort().at(-1),
+  citation: [{ '@type':'WebPage', name: board.source + ' Models Leaderboard', url: board.sourceUrl },
+    ...media.groups.flatMap(group=>group.sources.map(([name,url])=>({'@type':'WebPage',name,url})))],
 };
 ---
 <BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <article class="post mb-page">
     <ModelGoalPicker variant="full" />
+    <h2>생성 모델을 고를 때</h2>
+    <p>이미지는 한 장의 단가에 시안 수를 곱하고, 영상은 다시 만드는 구간까지 합산해 보세요. 음악은 보컬이 필요한 노래와 배경용 연주곡을 구분하면 후보를 좁히기 쉽습니다.</p>
+    <p>추천은 공개 선호도, 비용, 기능을 함께 고려해 골랐습니다. 생성 모델의 평가와 API 요금은 위의 각 분야에서 확인할 수 있습니다.</p>
     <h2>코딩은 도구와 설정까지 비교하세요</h2>
     <p>{board.codingNote}</p>
     <p>{board.coding.updated} 확인한 {board.coding.metric} 기준입니다. <a href="https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-codex/">Claude Code와 Codex</a> · <a href="https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-antigravity-cli">Antigravity CLI와 Claude Code</a></p>

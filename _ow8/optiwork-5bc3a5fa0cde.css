@@ -1,0 +1,112 @@
+#content :is(a,button,input):focus-visible,#header :is(a,button):focus-visible{outline:3px solid #709aff;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.face-wrap *,.venture *{animation:none!important;transition:none!important}}
+
+/* Native elements stay interactive through every layer. */
+.ow-emblem{display:block;width:100%;height:auto;pointer-events:none;user-select:none}
+.venture .v-sub,.venture .life-shelf>a{transition:box-shadow .34s ease,background-color .34s ease,border-color .34s ease,transform .35s cubic-bezier(.2,.7,.3,1)}
+.venture .v-actions>a svg,.venture .v-actions>button svg{transition:translate .32s ease}
+.venture .v-actions>a:hover svg{translate:3px 0}
+.venture .v-button,.venture .st-watch,.life-picks button{transition:background-color .3s,box-shadow .35s,transform .36s}
+.venture .v-button:is(:hover,:focus-visible){box-shadow:0 12px 30px -13px var(--hot)}
+.venture .v-headcta,.venture .v-button{font-weight:640}
+/* AX | the work order can be explored in place */
+.venture-ax .axfront{position:relative;isolation:isolate}
+.venture-ax{overflow:clip}
+.axfront:before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:linear-gradient(90deg,#fff 2%,#fff0 75%),linear-gradient(144deg,#f5fbff,#dcecf5);mask-image:linear-gradient(168deg,#000 25%,#000d 74%,transparent)}
+.axfront:after{content:"";inset:0 calc(50% - 50vw);position:absolute;pointer-events:none;z-index:-1;background:linear-gradient(90deg,#468aaf18 1px,transparent 1px),linear-gradient(#468aaf18 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse at 85% 18%,black,transparent 64%)}
+.venture-ax .axcopy h1{font-weight:740;letter-spacing:-.06em;line-height:1.13}
+.axcopy h1 em{background:linear-gradient(105deg,#075781,#067dab);color:transparent;background-clip:text;-webkit-background-clip:text}
+.venture-ax .axpic{border-radius:16px;box-shadow:0 32px 68px -36px #00335862}
+.ow-measure,.ow-frame{position:absolute;pointer-events:none;inset:18px;color:#bfeaffba;z-index:1}
+:is(.ow-measure,.ow-frame)>i{width:18px;height:18px;position:absolute;border:solid currentColor;border-width:1px 0 0 1px}
+:is(.ow-measure,.ow-frame)>i:nth-child(1){left:0;top:0}
+:is(.ow-measure,.ow-frame)>i:nth-child(2){right:0;top:0;rotate:90deg}
+:is(.ow-measure,.ow-frame)>i:nth-child(3){right:0;bottom:0;rotate:180deg}
+:is(.ow-measure,.ow-frame)>i:nth-child(4){left:0;bottom:0;rotate:270deg}
+.ow-measure:before,.ow-measure:after{position:absolute;content:"";pointer-events:none}
+.ow-measure:before{inset:0;background:linear-gradient(90deg,transparent 0 49%,#c6e6ff55 50%,transparent 51%) 50% 0/11px 5px repeat-x;mask-image:linear-gradient(90deg,transparent 4%,black 18%,black 82%,transparent 96%)}
+.ow-measure:after{left:var(--px,71%);top:var(--py,37%);width:68px;aspect-ratio:1;translate:-50% -50%;border:1px solid #daefffa6;border-radius:50%;box-shadow:0 0 0 8px #72cdff24,0 0 37px #8cdaff37;background:linear-gradient(#c5ecff88,#c5ecff88) center/1px 18px no-repeat,linear-gradient(#c5ecff88,#c5ecff88) center/18px 1px no-repeat}
+.venture-ax .ax-order{width:min(79%,396px);border-radius:13px;box-shadow:0 10px 48px #0017365e;padding:16px 18px 18px;background:linear-gradient(135deg,#fffffffa,#e9f5ffe8);color:#122238;z-index:2}
+.ax-order .row{padding-left:34px;line-height:28px}
+.ow-cog{position:absolute;left:12px;top:13px;width:39px;filter:drop-shadow(1px 2px 2px #18324e44)}
+.ax-order .ax-numbers{gap:6px;margin:12px 0}
+.ax-numbers button{padding:5px 10px 3px;text-align:left;border-radius:6px;color:#354760;border:1px solid #70869b2b;background:#ffffff8a;transition:border-color .22s,background .22s}
+.ax-numbers button:hover{border-color:#1782ac}
+.ax-numbers button[aria-pressed=true]{border-color:#75b8dc;background:#d8efff;color:#055a86}
+.ax-numbers button[aria-pressed=true] strong{color:#02577d}
+.ow-step-info{font:500 13px/1.45 var(--sans);color:#28415a;word-break:keep-all;letter-spacing:-.02em;margin:8px 0 12px}
+.axpic .axbar{border-radius:6px;overflow:hidden;background:#bcd1df}
+.axpic .axbar i{background:linear-gradient(90deg,#064c72,#0c8bc5);transition:width .5s ease}
+.axpic[data-step="0"] .ow-cog{rotate:-35deg}.axpic[data-step="1"] .ow-cog{rotate:-17deg}
+.ow-cog{transition:rotate .6s ease}
+.venture .axlines{border-top-color:#174064}
+/* AI | the object behind the waveform responds to token rate */
+.venture-ai .aifront{background:radial-gradient(ellipse 43% 63% at 75% 42%,#4228928c,transparent),linear-gradient(120deg,#0f0b1d,#0d0a1b 50%,#100e26)}
+.aicopy{position:relative;z-index:1}
+.aicopy h1 em,.aicopy h1 span{color:#c6afff}
+.venture-ai .aigraph{min-height:clamp(405px,32vw,530px)}
+.aigraph .ow-core{position:absolute;top:-10%;left:50%;translate:-50% 0;height:82%;aspect-ratio:10/9;filter:drop-shadow(0 0 46px #7638ec66)}
+.ow-core:before,.ow-core:after{content:"";position:absolute;inset:8% -20%;border:1px solid #bd9aff54;rotate:-21deg;border-radius:50%;mask-image:linear-gradient(105deg,#000,transparent 34%,#000)}
+.ow-core:after{rotate:23deg;inset:12% -11%;opacity:.6}
+.aigraph canvas{opacity:.55;pointer-events:none}
+.venture-ai .ai-console{border-radius:18px;background:linear-gradient(130deg,#201c41dd,#0c0a1cee);border:1px solid #b6a4ff6b;box-shadow:inset 1px 1px #d6b7ff20,0 15px 45px -15px #03020be3}
+.ai-console #aiRate{accent-color:#c09bff;cursor:ew-resize}
+.venture-ai .v-sub{background:linear-gradient(135deg,#282041a8,#100d1d);border-color:#9983e447;border-radius:16px}
+.venture-ai .v-sub:hover{border-color:#b298fd;box-shadow:0 0 34px #8666ff1d}
+.venture-ai .dailybar{border-radius:16px}
+/* Studio | a focus pull on the film and music stills */
+.ow-frame{inset:30px clamp(19px,2.4vw,46px);color:#ffd2a97a;z-index:0}
+.studiofront:has([data-feature="1"][aria-pressed=true]) .ow-frame{display:none}
+.studiofront:not(:has([data-feature="1"][aria-pressed=true])) .stagepic:after{background:linear-gradient(92deg,#0a0807ef,#0e07058a 43%,transparent 85%),linear-gradient(0deg,#110903e0,transparent 35%)}
+.studiofront .ow-focus{position:absolute;left:var(--px,71%);top:var(--py,46%);translate:-50% -50%;width:clamp(124px,14vw,275px);aspect-ratio:1;border-radius:50%;border:1px solid #ffe6b447;box-shadow:0 0 80px #ff7d1c20,inset 0 0 65px #ff712818;background:radial-gradient(ellipse,#ff98461a,transparent 68%);mix-blend-mode:screen}
+.ow-focus:before,.ow-focus:after{position:absolute;content:"";inset:-8%;border:1px dashed #ffdbb569;border-radius:50%;mask-image:conic-gradient(#000 12%,transparent 12% 25%,#000 25% 37%,transparent 37% 50%,#000 50% 62%,transparent 62% 75%,#000 75% 87%,transparent 87%)}
+.ow-focus:after{inset:18%;border:1px solid #ffddba8a;rotate:32deg}
+.studiofront{overflow:clip}
+.studiofront:not(:has([data-feature="1"][aria-pressed=true])) .st-text{position:relative;z-index:1}
+.studiofront:not(:has([data-feature="1"][aria-pressed=true])) .st-watch{gap:14px}
+.studiofront:not(:has([data-feature="1"][aria-pressed=true])) .st-watch:hover{box-shadow:0 0 34px #ff8d3840}
+.studiofront:not(:has([data-feature="1"][aria-pressed=true])) .studio-switch{z-index:1}
+.venture-studio .studio-ed small:before{content:"";display:inline-block;background:url("/_ow8/optic-ai-87af114536c0.webp") center/contain no-repeat;width:38px;height:35px;vertical-align:middle;margin-right:13px}
+/* Life | light and dimensional, in the selected application's palette */
+.ow-bloom{position:absolute;right:3.5%;top:6%;width:14%;z-index:2;rotate:14deg;pointer-events:none;filter:drop-shadow(0 15px 14px #1859472e);transition:filter .42s ease,rotate .54s ease}
+.lifefront:has(.lopt1) .ow-bloom{filter:hue-rotate(80deg) drop-shadow(0 14px 16px #40456a38);rotate:53deg}
+.lifefront:has(.lopt2) .ow-bloom{filter:hue-rotate(195deg) drop-shadow(0 14px 16px #80503f30);rotate:114deg}
+.lifefront:has(.lopt3) .ow-bloom{filter:hue-rotate(142deg) drop-shadow(0 14px 16px #51367830);rotate:168deg}
+.life-choice:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 28% 85%,#ffffff6b,transparent 55%),radial-gradient(circle at 89% 90%,var(--blob),transparent 56%);pointer-events:none}
+.venture-life .life-choice{border:1px solid #1858490b}
+.life-choice .life-scene>i{box-shadow:inset 3px 7px 15px #fff7,inset -8px -8px 30px #0351340b,0 24px 42px -22px #0e4f371a}
+.life-choice .life-scene:before{content:"";position:absolute;inset:-9%;pointer-events:none;border-radius:50%;background:radial-gradient(circle at var(--px,50%) var(--py,65%),#fff8,transparent 53%);z-index:-1}
+.life-choice .life-float{right:auto;left:0;top:auto;bottom:2%;rotate:-5deg;width:clamp(57px,5.2vw,86px);height:auto;aspect-ratio:1;border-radius:28%;font-size:clamp(28px,3vw,44px)}
+.life-picks button[aria-pressed=true]{box-shadow:0 8px 16px -7px #16493966}
+.life-shelf a:hover{box-shadow:0 16px 44px -17px #0a533225}
+/* Subtle motion runs only near the viewport. */
+@media(prefers-reduced-motion:no-preference){
+ html[data-ow-motion=on] .aigraph[data-ow-near] .ow-core img{animation:ow-revolve var(--cycle,12.8s) linear infinite}
+ html[data-ow-motion=on] .studiofront[data-ow-near] .ow-focus:before{animation:ow-revolve 32s linear infinite}
+ html[data-ow-motion=on] .lifefront:has(.life-scene[data-ow-near]) .ow-bloom img{animation:ow-spring 6s ease-in-out infinite alternate}
+ html[data-ow-motion=on] .axpic[data-ow-near] .ow-cog img{animation:ow-cog 7s cubic-bezier(.35,.1,.35,1) infinite alternate}
+}
+@keyframes ow-revolve{to{rotate:360deg}}
+@keyframes ow-spring{to{translate:3% -8%;rotate:8deg}}
+@keyframes ow-cog{to{rotate:25deg}}
+@media(max-width:1020px){
+ .venture-ax .ax-order{width:88%;padding:12px 14px}.ow-cog{top:9px;left:7px}
+ .ow-step-info{font-size:12px}.ax-numbers button{padding:5px 7px}
+ .venture-ai .aigraph{min-height:373px}
+ .aigraph .ow-core{height:70%;top:-7%}
+}
+@media(max-width:760px){
+ .venture-ax .axpic{height:clamp(322px,65vw,412px)}
+ .venture-ax .ax-order{left:5%;bottom:5%;padding:12px;width:min(90%,350px);border-radius:11px}
+ .ax-order .ax-numbers{margin:7px 0;gap:5px}
+ .ow-measure{inset:10px}.ow-measure:after{width:43px;top:var(--py,27%)}
+ .ow-step-info{min-height:1.4em;margin:6px 0 8px;font-size:11.5px}
+ .venture-ai .aigraph{min-height:345px}.aigraph .ow-core{height:70%;top:-1%}
+ .venture-ai .ai-console{border-radius:14px}
+ .ow-frame{inset:18px 10px 14px}.ow-frame>i{width:12px;height:12px}
+ .studiofront .ow-focus{width:90px;left:76%;top:19%}
+ .studiofront:not(:has([data-feature="1"][aria-pressed=true])) .stagepic:after{background:linear-gradient(0deg,#0e0a09fa 4%,#0e0a098c 61%,transparent 99%),linear-gradient(90deg,#0b07065a,transparent)}
+ .ow-bloom{width:23%;top:auto;bottom:33%;right:3%}
+ .life-choice .life-float{width:49px;left:-4%;bottom:-7%;font-size:29px}
+}
+@media(forced-colors:active){.axcopy h1 em{color:CanvasText}}

@@ -5,7 +5,7 @@ import ModelBoardChart from '../../components/ModelBoardChart.astro';
 import { SITE } from '../../lib/site';
 import board from '../../data/model-board.json';
 
-const title = '목적별 AI 모델 비교와 작업당 비용';
+const title = '목적에 맞는 AI 고르기 · 모델별 점수와 비용';
 const description = `코딩, 글쓰기, 대량 처리, 로컬 실행에 쓸 AI 모델을 비교합니다. ${board.updated} 확인한 ${board.rows.length}개 설정의 ${board.metric} 점수와 작업당 비용, 선택 기준을 확인하세요.`;
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'WebPage', name: title, description,
@@ -16,19 +16,20 @@ const jsonLd = {
 <BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <article class="post mb-page">
     <ModelGoalPicker variant="full" />
-    <h2>점수와 비용을 읽는 법</h2>
+    <h2>코딩은 도구와 설정까지 비교하세요</h2>
+    <p>{board.codingNote}</p>
+    <p>{board.coding.updated} 확인한 {board.coding.metric} 기준입니다. <a href="https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-codex/">Claude Code와 Codex</a> · <a href="https://artificialanalysis.ai/agents/coding-agents/comparisons/claude-code-vs-antigravity-cli">Antigravity CLI와 Claude Code</a></p>
+    <h2>종합 점수와 비용을 읽는 법</h2>
     <p>표는 {board.updatedLabel}에 <a href={board.sourceUrl}>Artificial Analysis 모델 비교표</a>에서 확인한 {board.rows.length}개 설정입니다. 점수는 {board.metric} 기준입니다. 평가 문항이 바뀌었으므로 이전 버전의 점수와 직접 비교하면 안 됩니다.</p>
     <ul>
       <li>작업당 비용은 평가 과제 한 건에 든 평균 달러 금액입니다. 실제 구독료와 API 요금은 제공 업체에서 확인하세요. ‘—’는 확인하지 못한 수치입니다.</li>
       <li>추론 강도와 대체 모델 설정에 따라 결과가 달라집니다. 순위는 이 표의 반올림한 종합 점수가 같으면 공동으로 표시합니다.</li>
-      <li>추천은 대표 후보를 추린 편집 의견입니다. 반복 작업은 표본을 직접 돌려 비용과 오류율을 비교하고, 로컬 실행은 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">모델 카드</a>에서 가중치와 실행 조건을 확인하세요.</li>
+      <li>보고서와 대량 처리 추천은 편집자가 고른 후보입니다. 한국어 글쓰기 전용 평가를 거치지 않았습니다. <a href="https://artificialanalysis.ai/articles/kimi-k3-2-flash">Kimi 업무 평가</a>와 <a href="https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5">Muse Glimmer 1.5 공개 가중치 분석</a>도 참고했습니다.</li>
+      <li> 반복 작업은 표본을 직접 돌려 비용과 오류율을 비교하고, 로컬 실행은 <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">모델 카드</a>에서 가중치와 실행 조건을 확인하세요.</li>
     </ul>
     <h2>{board.metric} 비교표</h2>
     <p>직접 실행할 모델을 찾는다면 <a href="/benchmarks/">작업별 로컬 LLM 실측</a>도 비교해 보세요.</p>
     <ModelBoardChart />
-    <h2>코딩 에이전트는 어떻게 다른가요?</h2>
-    <p>{board.codingNote}</p>
-    <p><a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">평가 결과 해설</a> · <a href="https://artificialanalysis.ai/agents/coding-agents">코딩 에이전트 평가</a> · <a href={board.articleUrl}>지수 산정 방식</a></p>
     <p class="mb-cta-row">
       <a class="btn-read btn-read-outline" href="/">최근 브리핑</a>
       <a class="btn-read btn-read-solid" href="/topics/model-launch/">모델 출시와 가격</a>

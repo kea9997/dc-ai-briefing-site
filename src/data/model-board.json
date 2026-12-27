@@ -6,8 +6,8 @@
   "articleUrl": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
   "metric": "Intelligence Index v5.1",
   "costMetric": "작업당 비용 (USD)",
-  "takeaway": "종합 점수는 Opus 5.6 Max가 65점으로 가장 높습니다. 반복 작업이라면 54점인 GPT-6.2 Sol Max를 먼저 시험해 보세요. 평가 작업당 평균 비용은 각각 11.54달러와 1.14달러입니다.",
-  "codingNote": "코딩 전용 평가도 따로 보세요. Artificial Analysis의 Opus 5.6 발표 자료에서 Claude Code와 Opus 5.6 Max 조합은 60점, Antigravity CLI와 Gemini 4 Neon Xhigh 조합은 59점이었습니다. 도구와 모델을 함께 평가한 점수입니다.",
+  "takeaway": "코딩은 도구와 추론 설정까지 맞춰 비교하세요. 나머지 추천은 종합 평가와 작업 특성을 함께 고려했습니다.",
+  "codingNote": "Claude Code에서 Opus 5.6은 Xhigh와 Max 모두 코딩 지수 60점이었습니다. 평가 한 건당 비용은 Xhigh가 3.11달러, Max가 10.92달러였습니다. 두 설정의 평균 점수가 같아도 과제별 결과는 달라질 수 있습니다.",
   "lanes": [
     {
       "id": "all",
@@ -16,13 +16,18 @@
     },
     {
       "id": "claude",
-      "label": "Claude만",
+      "label": "Claude",
       "hint": "Anthropic"
     },
     {
       "id": "openai",
-      "label": "GPT만",
+      "label": "GPT",
       "hint": "OpenAI"
+    },
+    {
+      "id": "gemini",
+      "label": "Gemini",
+      "hint": "Google"
     }
   ],
   "columns": [
@@ -41,127 +46,51 @@
   ],
   "goals": [
     {
-      "id": "coding",
-      "label": "코딩·에이전트",
-      "blurb": "코드 수정과 테스트",
-      "lanes": {
-        "all": {
-          "value": {
-            "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
-            "why": "작은 수정과 테스트를 먼저 맡기고, 실패한 작업만 상위 모델로 넘겨 보세요.",
-            "evidence": "종합 54점 · 평가 작업당 $1.14",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "best": {
-            "name": "Claude Opus 5.6 Max",
-            "short": "Opus 5.6",
-            "why": "저장소 여러 곳을 바꾸는 작업에서는 테스트 통과율과 리뷰 시간을 함께 비교하세요.",
-            "evidence": "종합 65점 · 평가 작업당 $11.54",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "cheap": {
-            "name": "Muse Ember 1.1 Max",
-            "short": "Ember 1.1",
-            "why": "보일러플레이트 생성과 단일 파일 수정에서 재시도 횟수를 확인하세요.",
-            "evidence": "종합 37점 · 평가 작업당 $0.0932",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          }
-        },
-        "claude": {
-          "value": {
-            "name": "Claude Sonnet 5.6 Max",
-            "short": "Sonnet 5.6",
-            "why": "작은 수정과 테스트를 먼저 맡기고, 실패한 작업만 상위 모델로 넘겨 보세요.",
-            "evidence": "종합 59점 · 평가 작업당 $7.96",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "best": {
-            "name": "Claude Opus 5.6 Max",
-            "short": "Opus 5.6",
-            "why": "저장소 여러 곳을 바꾸는 작업에서는 테스트 통과율과 리뷰 시간을 함께 비교하세요.",
-            "evidence": "종합 65점 · 평가 작업당 $11.54",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "cheap": {
-            "name": "Claude Haiku 5.5 Max",
-            "short": "Haiku 5.5",
-            "why": "보일러플레이트 생성과 단일 파일 수정에서 재시도 횟수를 확인하세요.",
-            "evidence": "종합 34점 · 평가 작업당 $2.28",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          }
-        },
-        "openai": {
-          "value": {
-            "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
-            "why": "작은 수정과 테스트를 먼저 맡기고, 실패한 작업만 상위 모델로 넘겨 보세요.",
-            "evidence": "종합 54점 · 평가 작업당 $1.14",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "best": {
-            "name": "GPT-6.3 Astra Max",
-            "short": "6.3 Astra",
-            "why": "저장소 여러 곳을 바꾸는 작업에서는 테스트 통과율과 리뷰 시간을 함께 비교하세요.",
-            "evidence": "종합 61점 · 평가 작업당 $8.71",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          },
-          "cheap": {
-            "name": "GPT-6.1 Terra Max",
-            "short": "6.1 Terra",
-            "why": "보일러플레이트 생성과 단일 파일 수정에서 재시도 횟수를 확인하세요.",
-            "evidence": "종합 47점 · 평가 작업당 $1.08",
-            "caveat": "코딩 전용 지수와 종합 점수는 별개입니다. 도구 권한과 실행 환경도 결과에 영향을 줍니다."
-          }
-        }
-      }
-    },
-    {
       "id": "writing",
-      "label": "글쓰기·긴 추론",
-      "blurb": "보고서와 자료 검토",
+      "label": "보고서·자료 검토",
+      "blurb": "근거 찾기와 초안 작성",
       "lanes": {
         "all": {
           "value": {
-            "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
-            "why": "보고서 초안을 만들고 수치와 출처를 원문에 대조하는 작업에 적합한 후보입니다.",
-            "evidence": "종합 54점 · 평가 작업당 $1.14",
-            "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
+            "name": "Kimi K3.2 Flash Max",
+            "short": "Kimi K3.2 Flash",
+            "why": "여러 문서에서 근거를 모을 때 써 보세요. AA-Briefcase 업무 평가에서 GPT-6.3 Astra와 동점을 기록했습니다.",
+            "evidence": "종합 44점 · 평가 작업당 $1.64",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
           },
           "best": {
-            "name": "Claude Opus 5.6 Max",
-            "short": "Opus 5.6",
-            "why": "긴 문서의 상충하는 주장을 비교할 때 인용한 문단을 함께 확인하세요.",
-            "evidence": "종합 65점 · 평가 작업당 $11.54",
-            "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
+            "name": "GPT-6.3 Astra Max",
+            "short": "GPT-6.3 Astra",
+            "why": "긴 보고서의 주장과 근거가 일치하는지 대조하고 상충하는 수치를 표로 정리할 때 권합니다.",
+            "evidence": "종합 61점 · 평가 작업당 $8.71",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
           },
           "cheap": {
-            "name": "Muse Ember 1.1 Max",
-            "short": "Ember 1.1",
-            "why": "이미 검토한 문장의 길이나 문체를 다듬는 작업부터 시험하세요.",
-            "evidence": "종합 37점 · 평가 작업당 $0.0932",
-            "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
+            "name": "GPT-6.2 Sol Max",
+            "short": "GPT-6.2 Sol",
+            "why": "회의록이나 보고서의 개요를 먼저 만들고 판단이 필요한 항목만 따로 검토하세요.",
+            "evidence": "종합 54점 · 평가 작업당 $1.14",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
           }
         },
         "claude": {
           "value": {
             "name": "Claude Sonnet 5.6 Max",
-            "short": "Sonnet 5.6",
+            "short": "Claude Sonnet 5.6",
             "why": "보고서 초안을 만들고 수치와 출처를 원문에 대조하는 작업에 적합한 후보입니다.",
             "evidence": "종합 59점 · 평가 작업당 $7.96",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
           },
           "best": {
             "name": "Claude Opus 5.6 Max",
-            "short": "Opus 5.6",
+            "short": "Claude Opus 5.6",
             "why": "긴 문서의 상충하는 주장을 비교할 때 인용한 문단을 함께 확인하세요.",
             "evidence": "종합 65점 · 평가 작업당 $11.54",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
           },
           "cheap": {
             "name": "Claude Haiku 5.5 Max",
-            "short": "Haiku 5.5",
+            "short": "Claude Haiku 5.5",
             "why": "이미 검토한 문장의 길이나 문체를 다듬는 작업부터 시험하세요.",
             "evidence": "종합 34점 · 평가 작업당 $2.28",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
@@ -170,24 +99,47 @@
         "openai": {
           "value": {
             "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
+            "short": "GPT-6.2 Sol",
             "why": "보고서 초안을 만들고 수치와 출처를 원문에 대조하는 작업에 적합한 후보입니다.",
             "evidence": "종합 54점 · 평가 작업당 $1.14",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
           },
           "best": {
             "name": "GPT-6.3 Astra Max",
-            "short": "6.3 Astra",
+            "short": "GPT-6.3 Astra",
             "why": "긴 문서의 상충하는 주장을 비교할 때 인용한 문단을 함께 확인하세요.",
             "evidence": "종합 61점 · 평가 작업당 $8.71",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
           },
           "cheap": {
             "name": "GPT-6.1 Terra Max",
-            "short": "6.1 Terra",
+            "short": "GPT-6.1 Terra",
             "why": "이미 검토한 문장의 길이나 문체를 다듬는 작업부터 시험하세요.",
             "evidence": "종합 47점 · 평가 작업당 $1.08",
             "caveat": "한국어 작문 전용 평가가 아닙니다. 어조와 사실 관계를 따로 검토하세요."
+          }
+        },
+        "gemini": {
+          "value": {
+            "name": "Gemini Helium Xhigh",
+            "short": "Gemini Helium",
+            "why": "텍스트와 이미지가 섞인 자료를 정리할 때 첫 후보로 권합니다.",
+            "evidence": "종합 55점 · 평가 작업당 $3.8",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
+          },
+          "best": {
+            "name": "Gemini 4 Neon Xhigh",
+            "short": "Gemini 4 Neon",
+            "why": "여러 자료에서 상충하는 조건을 찾아 비교표를 만들 때 시험해 보세요.",
+            "evidence": "종합 59점 · 평가 작업당 $7.54",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
+          },
+          "cheap": {
+            "name": "Gemini 4 Hydrogen Xhigh",
+            "short": "Gemini 4 Hydrogen",
+            "why": "자료별 요약을 만든 뒤 근거 문장을 추적할 때 권합니다.",
+            "evidence": "종합 51점 · 평가 작업당 $3.74",
+            "caveat": "자료 검토 후보입니다. 중요한 인용과 숫자는 원문에서 다시 확인하세요."
           }
         }
       }
@@ -195,151 +147,128 @@
     {
       "id": "bulk",
       "label": "대량 처리",
-      "blurb": "분류와 형식 변환",
+      "blurb": "분류·추출·형식 변환",
       "lanes": {
         "all": {
           "value": {
-            "name": "Muse Ember 1.1 Max",
-            "short": "Ember 1.1",
-            "why": "반복 분류를 작은 표본으로 돌려 정확도와 비용을 함께 재보세요.",
-            "evidence": "종합 37점 · 평가 작업당 $0.0932",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "name": "GPT-6.1 Terra Max",
+            "short": "GPT-6.1 Terra",
+            "why": "고객 문의를 태그로 나누는 작업부터 시험해 보세요. 같은 예제에서 Sol과 분류 오류를 비교하세요.",
+            "evidence": "종합 47점 · 평가 작업당 $1.08",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           },
           "best": {
             "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
-            "why": "분류 기준이 복잡한 사례를 먼저 골라 오답률을 비교하세요.",
+            "short": "GPT-6.2 Sol",
+            "why": "예외 조건이 많은 분류 작업에 권합니다. Terra와 비용 차이가 작으므로 실패율도 함께 비교하세요.",
             "evidence": "종합 54점 · 평가 작업당 $1.14",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           },
           "cheap": {
             "name": "Muse Ember 1.1 Max",
-            "short": "Ember 1.1",
-            "why": "짧은 태그 추출과 형식 변환에서 품질을 만족하는지 확인하세요.",
+            "short": "Muse Ember 1.1",
+            "why": "짧은 문장의 태그 추출이나 표 형식 변환에 먼저 써 보세요.",
             "evidence": "종합 37점 · 평가 작업당 $0.0932",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           }
         },
         "claude": {
           "value": {
-            "name": "Claude Haiku 5.5 Max",
-            "short": "Haiku 5.5",
-            "why": "반복 분류를 작은 표본으로 돌려 정확도와 비용을 함께 재보세요.",
-            "evidence": "종합 34점 · 평가 작업당 $2.28",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "name": "Claude Sonnet 5.6 Max",
+            "short": "Claude Sonnet 5.6",
+            "why": "입력 형식이 제각각인 문서를 같은 표로 옮기는 작업에 추천합니다.",
+            "evidence": "종합 59점 · 평가 작업당 $7.96",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           },
           "best": {
-            "name": "Claude Sonnet 5.6 Max",
-            "short": "Sonnet 5.6",
-            "why": "분류 기준이 복잡한 사례를 먼저 골라 오답률을 비교하세요.",
-            "evidence": "종합 59점 · 평가 작업당 $7.96",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "name": "Claude Opus 5.6 Max",
+            "short": "Claude Opus 5.6",
+            "why": "오판 비용이 큰 예외 사례를 골라 재분류할 때 사용하세요.",
+            "evidence": "종합 65점 · 평가 작업당 $11.54",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           },
           "cheap": {
             "name": "Claude Haiku 5.5 Max",
-            "short": "Haiku 5.5",
-            "why": "짧은 태그 추출과 형식 변환에서 품질을 만족하는지 확인하세요.",
+            "short": "Claude Haiku 5.5",
+            "why": "단순한 라벨 부여나 제목 정리부터 소량 시험하세요.",
             "evidence": "종합 34점 · 평가 작업당 $2.28",
-            "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           }
         },
         "openai": {
           "value": {
             "name": "GPT-6.1 Terra Max",
-            "short": "6.1 Terra",
+            "short": "GPT-6.1 Terra",
             "why": "반복 분류를 작은 표본으로 돌려 정확도와 비용을 함께 재보세요.",
             "evidence": "종합 47점 · 평가 작업당 $1.08",
             "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
           },
           "best": {
             "name": "GPT-6.2 Sol Max",
-            "short": "6.2 Sol",
+            "short": "GPT-6.2 Sol",
             "why": "분류 기준이 복잡한 사례를 먼저 골라 오답률을 비교하세요.",
             "evidence": "종합 54점 · 평가 작업당 $1.14",
             "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
           },
           "cheap": {
             "name": "GPT-6 Luna Max",
-            "short": "6 Luna",
+            "short": "GPT-6 Luna",
             "why": "짧은 태그 추출과 형식 변환에서 품질을 만족하는지 확인하세요.",
             "evidence": "종합 24점 · 평가 작업당 $0.27",
             "caveat": "실제 예산은 실패한 요청과 재시도까지 합산해 계산하세요."
+          }
+        },
+        "gemini": {
+          "value": {
+            "name": "Gemini Helium Xhigh",
+            "short": "Gemini Helium",
+            "why": "서로 다른 문서 양식에서 필요한 항목만 추출할 때 써 보세요.",
+            "evidence": "종합 55점 · 평가 작업당 $3.8",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
+          },
+          "best": {
+            "name": "Gemini 4 Neon Xhigh",
+            "short": "Gemini 4 Neon",
+            "why": "일반 규칙으로 분류하기 어려운 예외 항목을 검토할 때 권합니다.",
+            "evidence": "종합 59점 · 평가 작업당 $7.54",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
+          },
+          "cheap": {
+            "name": "Gemini 4 Hydrogen Xhigh",
+            "short": "Gemini 4 Hydrogen",
+            "why": "단순 변환부터 시험하세요. Helium과 과제당 비용이 비슷해 오류율 비교가 중요합니다.",
+            "evidence": "종합 51점 · 평가 작업당 $3.74",
+            "caveat": "실제 처리 비용은 출력 길이와 재시도 횟수에 따라 달라집니다."
           }
         }
       }
     },
     {
       "id": "open",
-      "label": "공개 가중치",
-      "blurb": "직접 구동할 모델",
+      "label": "로컬 실행",
+      "blurb": "공개 가중치 모델",
       "lanes": {
         "all": {
           "value": {
-            "name": "DeepSeek V4.1 Flash 1214 Max",
-            "short": "DeepSeek 1214",
-            "why": "공개 가중치 중 점수와 작업당 비용을 함께 고려한 후보입니다.",
-            "evidence": "종합 40점 · 평가 작업당 $1.17",
-            "caveat": "표의 금액은 벤치마크 작업 비용입니다. 로컬 장비의 메모리, 전력, 이용 허가는 따로 확인하세요."
+            "name": "Muse Glimmer 1.5 Xhigh",
+            "short": "Muse Glimmer 1.5",
+            "why": "30B 규모의 Muse Glimmer 1.5입니다. 아래 실측표에서 양자화 방식과 작업별 속도 차이를 확인하세요.",
+            "evidence": "종합 31점 · 평가 작업당 $2.77",
+            "caveat": "표의 비용은 API 평가 기준입니다. 직접 구동할 때는 가중치 크기와 사용 가능한 메모리를 확인하세요."
           },
           "best": {
             "name": "Kimi K3.1 Pro Max",
             "short": "Kimi K3.1 Pro",
-            "why": "비교한 공개 가중치 후보 가운데 종합 점수가 높은 모델입니다.",
+            "why": "대형 모델을 구동할 서버가 있다면 같은 프롬프트로 비교해 보세요. 개인용 PC에서는 메모리 요구량이 클 수 있습니다.",
             "evidence": "종합 43점 · 평가 작업당 $4.55",
-            "caveat": "표의 금액은 벤치마크 작업 비용입니다. 로컬 장비의 메모리, 전력, 이용 허가는 따로 확인하세요."
+            "caveat": "표의 비용은 API 평가 기준입니다. 직접 구동할 때는 가중치 크기와 사용 가능한 메모리를 확인하세요."
           },
           "cheap": {
             "name": "Qwen4 35B A3B Xhigh",
-            "short": "Qwen4 35B",
-            "why": "로컬 구동 환경과 메모리를 점검할 수 있는 공개 가중치 후보입니다.",
+            "short": "Qwen4 35B A3B",
+            "why": "공개 가중치 세 후보 중 평가 작업당 비용이 가장 낮습니다. 로컬에서는 양자화 전후의 속도와 품질을 따로 재보세요.",
             "evidence": "종합 24점 · 평가 작업당 $0.69",
-            "caveat": "표의 금액은 벤치마크 작업 비용입니다. 로컬 장비의 메모리, 전력, 이용 허가는 따로 확인하세요."
-          }
-        },
-        "claude": {
-          "value": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
-          },
-          "best": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
-          },
-          "cheap": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
-          }
-        },
-        "openai": {
-          "value": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
-          },
-          "best": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
-          },
-          "cheap": {
-            "short": "해당 없음",
-            "name": "이 표에 공개 가중치 후보 없음",
-            "why": "전체 탭에서 다른 제조사의 공개 모델을 비교하세요.",
-            "evidence": "비교표에 수록한 모델 기준",
-            "caveat": ""
+            "caveat": "표의 비용은 API 평가 기준입니다. 직접 구동할 때는 가중치 크기와 사용 가능한 메모리를 확인하세요."
           }
         }
       }
@@ -642,5 +571,106 @@
       "note": "49.2분",
       "rank": 35
     }
-  ]
+  ],
+  "coding": {
+    "id": "coding",
+    "label": "코딩·에이전트",
+    "blurb": "코드 수정과 테스트",
+    "updated": "2026-12-27",
+    "metric": "Coding Agent Index v2.1",
+    "lanes": {
+      "all": {
+        "value": {
+          "name": "Claude Code · High · 기본 대체 설정",
+          "short": "Claude Opus 5.6",
+          "evidence": "코딩 59점 · 평가 작업당 $2.06",
+          "why": "여러 파일을 바꾸는 작업에 먼저 써 보세요. Xhigh보다 한 점 낮고 과제당 비용은 약 1달러 적습니다.",
+          "caveat": "평균 18.2분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "best": {
+          "name": "Claude Code · Xhigh · 기본 대체 설정",
+          "short": "Claude Opus 5.6",
+          "evidence": "코딩 60점 · 평가 작업당 $3.11",
+          "why": "복잡한 변경을 끝까지 검증할 때 권합니다. Max와 같은 60점을 기록하면서 평균 비용은 더 낮았습니다.",
+          "caveat": "평균 24.3분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "cheap": {
+          "name": "Codex · Xhigh",
+          "short": "GPT-6.2 Sol",
+          "evidence": "코딩 50점 · 평가 작업당 $0.90",
+          "why": "작은 버그 수정과 테스트 추가부터 맡기고, 실패한 과제만 더 높은 설정으로 다시 돌려보세요.",
+          "caveat": "평균 12.6분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        }
+      },
+      "claude": {
+        "value": {
+          "name": "Claude Code · High · 기본 대체 설정",
+          "short": "Claude Opus 5.6",
+          "evidence": "코딩 59점 · 평가 작업당 $2.06",
+          "why": "여러 파일을 바꾸는 작업에 먼저 써 보세요. Xhigh보다 한 점 낮고 과제당 비용은 약 1달러 적습니다.",
+          "caveat": "평균 18.2분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "best": {
+          "name": "Claude Code · Xhigh · 기본 대체 설정",
+          "short": "Claude Opus 5.6",
+          "evidence": "코딩 60점 · 평가 작업당 $3.11",
+          "why": "복잡한 변경을 끝까지 검증할 때 권합니다. Max와 같은 60점을 기록하면서 평균 비용은 더 낮았습니다.",
+          "caveat": "평균 24.3분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "cheap": {
+          "name": "Claude Code · High · 기본 대체 설정",
+          "short": "Claude Sonnet 5.6",
+          "evidence": "코딩 54점 · 평가 작업당 $1.00",
+          "why": "반복되는 코드 정리와 좁은 범위의 수정에 먼저 써 보세요.",
+          "caveat": "평균 17.6분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        }
+      },
+      "openai": {
+        "value": {
+          "name": "Codex · High",
+          "short": "GPT-6.3 Astra",
+          "evidence": "코딩 54점 · 평가 작업당 $2.15",
+          "why": "Max와 점수 차이가 작아 일상적인 코드 수정과 검증에 권합니다.",
+          "caveat": "평균 10.5분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "best": {
+          "name": "Codex · Max",
+          "short": "GPT-6.3 Astra",
+          "evidence": "코딩 55점 · 평가 작업당 $6.20",
+          "why": "여러 모듈이 얽힌 문제를 분석할 때 검토하세요.",
+          "caveat": "평균 22.7분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "cheap": {
+          "name": "Codex · Xhigh",
+          "short": "GPT-6.2 Sol",
+          "evidence": "코딩 50점 · 평가 작업당 $0.90",
+          "why": "작은 버그 수정과 테스트 추가부터 맡기고, 실패한 과제만 더 높은 설정으로 다시 돌려보세요.",
+          "caveat": "평균 12.6분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        }
+      },
+      "gemini": {
+        "value": {
+          "name": "Antigravity CLI · Xhigh",
+          "short": "Gemini Helium",
+          "evidence": "코딩 50점 · 평가 작업당 $1.72",
+          "why": "반복적인 수정과 테스트에 먼저 사용하고 막히는 과제만 Neon으로 넘겨 보세요.",
+          "caveat": "평균 15.7분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "best": {
+          "name": "Antigravity CLI · Xhigh",
+          "short": "Gemini 4 Neon",
+          "evidence": "코딩 59점 · 평가 작업당 $9.96",
+          "why": "여러 단계로 나뉜 구현과 저장소 분석에 권합니다.",
+          "caveat": "평균 30.5분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        },
+        "cheap": {
+          "name": "Antigravity CLI · High",
+          "short": "Gemini Helium",
+          "evidence": "코딩 47점 · 평가 작업당 $1.27",
+          "why": "작은 함수 작성이나 제한된 범위의 테스트 추가에 먼저 사용하세요.",
+          "caveat": "평균 13.8분 소요. 실제 저장소 크기와 도구 권한에 따라 시간과 비용이 달라집니다."
+        }
+      }
+    }
+  }
 }

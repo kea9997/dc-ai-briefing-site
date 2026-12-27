@@ -6,16 +6,31 @@ interface Props {
 }
 
 type PickCol = 'value' | 'best' | 'cheap';
-type LaneId = 'all' | 'claude' | 'openai';
+type LaneId = 'all' | 'claude' | 'openai' | 'gemini';
 
 const { variant = 'home' } = Astro.props;
 const columns = board.columns;
-const goals = board.goals;
+const goals = structuredClone([board.coding, ...board.goals]);
+for (const goal of goals) {
+  for (const choices of Object.values(goal.lanes)) {
+    if (!choices) continue;
+    for (const pick of Object.values(choices)) {
+      pick.evidence = pick.evidence.replace('평가 작업당 ', '');
+      if (goal.id === 'coding' && pick.name.endsWith(' · 기본 대체 설정')) {
+        pick.name = pick.name.replace(' · 기본 대체 설정','');
+        pick.caveat += ' Claude는 기본 대체 설정을 사용했습니다.';
+      } else if (goal.id !== 'coding' && pick.name.startsWith(pick.short)) {
+        pick.name = pick.name.slice(pick.short.length).trim();
+      }
+    }
+  }
+}
 const laneMeta = board.lanes;
 const isFull = variant === 'full';
 const defaultLane: LaneId = 'all';
 
 const lanePayload = {
+  lanes: laneMeta,
   columns,
   goals: goals.map((g) => ({ id: g.id, lanes: g.lanes })),
   isFull,
@@ -23,19 +38,20 @@ const lanePayload = {
 ---
 <section
   class:list={['mg-picker', isFull && 'mg-picker-full']}
-  aria-label="목적별 모델 고르기"
+  id="ai-picker"
+  aria-label="목적에 맞는 AI 고르기"
   data-mg-picker
   data-mg-lane={defaultLane}
 >
   <div class="mg-head">
     <div class="mg-head-text">
-      <p class="mg-eyebrow">한국어로 한눈에</p>
-      {isFull ? <h1 class="mg-title">목적별 모델 고르기</h1> : <h2 class="mg-title">목적별 모델 고르기</h2>}
+      <p class="mg-eyebrow">AI 선택 가이드</p>
+      {isFull ? <h1 class="mg-title">목적에 맞는 AI 고르기</h1> : <h2 class="mg-title">목적에 맞는 AI 고르기</h2>}
       <p class="mg-lead">
-        작업에 맞춰 <strong>성능과 비용</strong>을 비교하세요. 표의 추천은 편집 기준으로 추린 후보입니다.
+        <strong>코딩</strong>은 도구와 모델을 함께 평가한 점수입니다. 다른 작업은 종합 점수로 비교하세요. 금액은 평가 과제 한 건의 평균 비용입니다.
       </p>
     </div>
-    <p class="mg-snap">스냅샷 {board.updatedLabel} · 근거 {board.source}</p>
+    <p class="mg-snap">{board.source} · {board.updated===board.coding.updated ? board.updated+' 확인' : `종합 ${board.updated} 확인 · 코딩 ${board.coding.updated} 확인`}</p>
   </div>
 
   <div class="mg-lane-bar">
@@ -57,11 +73,17 @@ const lanePayload = {
         </button>
       ))}
     </div>
-    <p class="mg-lane-help" data-mg-lane-help>
+    <p class="mg-lane-help" data-mg-lane-help aria-live="polite">
       {laneMeta.find((l) => l.id === defaultLane)?.hint}
     </p>
+    <label class="mg-purpose">작업
+      <select data-task aria-controls={`mg-grid-${variant}`}>
+        <option value="">모든 작업</option>
+        {goals.map(g=><option value={g.id}>{g.label}</option>)}
+      </select>
+    </label>
   </div>
-
+  <p class="mg-empty" hidden data-no-match>이 비교표에는 선택한 제조사의 공개 가중치 모델이 없습니다. <button type="button" data-show-all>전체 제조사 보기</button></p>
   <div
     class="mg-grid"
     role="table"
@@ -93,29 +115,15 @@ const lanePayload = {
               >
                 <span class="mg-chip">{col.label}</span>
                 <span class="mg-model" data-field="short">{pick.short}</span>
-                {isFull && (
-                  <span class="mg-model-full" data-field="name">{pick.name}</span>
-                )}
-                {isFull ? (
-                  <details class="mg-details">
-                    <summary>왜 · 근거</summary>
-                    <p class="mg-why" data-field="why">{pick.why}</p>
-                    <p class="mg-evidence">
-                      <strong>근거</strong>{' '}
-                      <span data-field="evidence">{pick.evidence}</span>
-                    </p>
-                    <p
-                      class="mg-caveat"
-                      data-field-wrap="caveat"
-                      hidden={!pick.caveat}
-                    >
-                      <strong>주의</strong>{' '}
-                      <span data-field="caveat">{pick.caveat || ''}</span>
-                    </p>
-                  </details>
-                ) : (
-                  <span class="mg-evidence-short" data-field="evidence">{pick.evidence}</span>
-                )}
+                <span class="mg-model-full" data-field="name">{pick.name}</span>
+                <span class="mg-evidence-short" data-field="evidence">{pick.evidence}</span>
+                <details class="mg-details">
+                  <summary>추천 이유</summary>
+                  <p class="mg-why" data-field="why">{pick.why}</p>
+                  <p class="mg-caveat" data-field-wrap="caveat" hidden={!pick.caveat}>
+                    <span data-field="caveat">{pick.caveat}</span>
+                  </p>
+                </details>
               </div>
             );
           })}
@@ -126,11 +134,11 @@ const lanePayload = {
 
   <p class="mg-footnote">
     <span data-general-advice>{board.takeaway}</span>
-    <span data-filter-advice hidden>선택한 제조사의 후보만 표시합니다. 아래 점수표는 모든 제조사를 기준으로 합니다.</span>
+    <span data-filter-advice hidden>아래 종합 점수표는 제조사 필터와 관계없이 전체 모델을 비교합니다.</span>
     {!isFull && (
       <>
         {' '}
-        <a href="/models/">자세히 · 근거·점수표 →</a>
+        <a href="/models/">평가 근거와 전체 모델 보기 →</a>
       </>
     )}
     {isFull && (
@@ -147,7 +155,7 @@ const lanePayload = {
 </section>
 
 <script>
-  type LaneId = 'all' | 'claude' | 'openai';
+  type LaneId = 'all' | 'claude' | 'openai' | 'gemini';
   type Pick = {
     short: string;
     name: string;
@@ -156,20 +164,16 @@ const lanePayload = {
     caveat?: string;
   };
   type Payload = {
+    lanes: { id: string; hint: string }[];
     columns: { id: string; label: string }[];
-    goals: { id: string; lanes: Record<LaneId, Record<string, Pick>> }[];
+    goals: { id: string; lanes: Partial<Record<LaneId, Record<string, Pick>>> }[];
     isFull: boolean;
   };
 
   const STORAGE_KEY = 'optiwork-mg-lane';
-  const LANE_HINTS: Record<LaneId, string> = {
-    all: '전체 제조사',
-    claude: 'Anthropic',
-    openai: 'OpenAI',
-  };
 
   function normalizeLane(raw: string | null | undefined): LaneId | null {
-    if (raw === 'all' || raw === 'claude' || raw === 'openai') return raw;
+    if (raw === 'all' || raw === 'claude' || raw === 'openai' || raw === 'gemini') return raw;
     if (raw === 'gpt') return 'openai';
     return null;
   }
@@ -203,7 +207,7 @@ const lanePayload = {
       } else {
         url.searchParams.set('lane', lane);
       }
-      if (/^#(?:lane=)?(?:all|claude|openai|gpt)$/.test(url.hash)) url.hash='';
+      if (/^#(?:lane=)?(?:all|claude|openai|gpt|gemini)$/.test(url.hash)) url.hash='';
       history.replaceState(null, '', url.pathname + url.search + url.hash);
     } catch {
       /* ignore */
@@ -221,13 +225,17 @@ const lanePayload = {
     });
     const help = root.querySelector('[data-mg-lane-help]');
     if (help) {
-      help.textContent = LANE_HINTS[lane];
+      help.textContent = payload.lanes.find(l=>l.id===lane)?.hint || "";
     }
+    const task = root.querySelector<HTMLSelectElement>('[data-task]')!.value;
+    let visible = 0;
     for (const goal of payload.goals) {
       const row = root.querySelector<HTMLElement>(`.mg-row[data-goal="${goal.id}"]`);
       if (!row) continue;
       const picks = goal.lanes[lane];
-      if (!picks) continue;
+      row.hidden = !picks || Boolean(task && goal.id !== task);
+      if (!picks || row.hidden) continue;
+      visible++;
       for (const col of payload.columns) {
         const cell = row.querySelector<HTMLElement>(`.mg-pick[data-col="${col.id}"]`);
         if (!cell) continue;
@@ -248,6 +256,8 @@ const lanePayload = {
         }
       }
     }
+    root.querySelector<HTMLElement>('[data-no-match]')!.hidden=visible>0;
+    root.querySelector<HTMLElement>('.mg-grid')!.hidden=!visible;
   }
 
   function boot(root: HTMLElement) {
@@ -263,6 +273,14 @@ const lanePayload = {
     applyLane(root, payload, initial);
     if (initial !== 'all') persistLane(initial);
 
+    root.querySelector<HTMLSelectElement>('[data-task]')!.addEventListener('change',()=>{
+      applyLane(root,payload,normalizeLane(root.dataset.mgLane)||'all');
+    });
+    root.querySelector<HTMLButtonElement>('[data-show-all]')!.addEventListener('click',()=>{
+      applyLane(root,payload,'all');
+      persistLane('all');
+      root.querySelector<HTMLSelectElement>('[data-task]')!.focus();
+    });
     root.querySelectorAll<HTMLButtonElement>('.mg-lane-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
         const lane = normalizeLane(btn.dataset.lane) || 'all';
@@ -274,3 +292,32 @@ const lanePayload = {
 
   document.querySelectorAll<HTMLElement>('[data-mg-picker]').forEach(boot);
 </script>
+
+<style>
+  .mg-picker [hidden] { display:none !important }
+  .mg-purpose { display:flex; gap:.55rem; align-items:center; margin-left:auto; font-size:.86rem; font-weight:650 }
+  .mg-purpose select { font:inherit; color:inherit; padding:.44rem .6rem; border:1px solid var(--line); border-radius:.6rem; background:#fffdf8; }
+  .mg-empty { padding:.7rem; background:#f3ebe0; border-radius:.6rem }
+  .mg-empty button { background:transparent; border:0; color:var(--accent-2); cursor:pointer; font:inherit; text-decoration:underline }
+  .mg-picker .mg-evidence-short { color:#344d53; font-size:.8rem; font-variant-numeric:tabular-nums }
+  .mg-picker .mg-model-full { font-weight:550; color:#475763; word-break:keep-all; }
+  .mg-head p { word-break:keep-all; }
+  @media(max-width:360px) { :global(.footer .btn-telegram) { white-space:normal; max-width:100%; flex-wrap:wrap; text-align:center; padding-inline:.5rem; } }
+  .mg-picker .mg-details summary { font-size:.8rem; padding:.24rem 0; }
+  .mg-picker .mg-details p { font-size:.86rem; line-height:1.55; margin:.45rem 0 0 }
+  .mg-picker .mg-details .mg-caveat { color:var(--muted) }
+  @media(max-width:640px) {
+    .mg-picker { padding:1rem .8rem }
+    .mg-lane-tabs { display:grid; width:100%; grid-template-columns:repeat(4,1fr) }
+    .mg-lane-tab { padding:.4rem .12rem; font-size:.77rem; }
+    .mg-lane-help { display:none }
+    .mg-purpose { margin-left:0; width:100% }
+    .mg-purpose select { flex:1; }
+    .mg-picker .mg-row { grid-template-columns:1fr }
+    .mg-picker .mg-pick { display:grid; align-items:center; gap:0 .55rem; grid-template-columns:4.6rem 1fr; }
+    .mg-chip { grid-column:1; grid-row:1; text-align:center; margin:0 }
+    .mg-model,.mg-model-full,.mg-evidence-short { grid-column:2 }
+    .mg-picker .mg-details { grid-column:1/-1; margin:.1rem 0 0 }
+    .mg-picker .mg-details summary { padding:.25rem 0; margin-left:5.15rem }
+  }
+</style>

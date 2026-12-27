@@ -19,7 +19,7 @@ else
 fi
 
 SCHEME=${SITE_URL_SCHEME:-https}
-SITE_HOME="${SCHEME}://ai.optiwork.co.kr"
+SITE_HOME="${SCHEME}://daily.optiwork.co.kr"
 SITE_BEGINNER="${SITE_HOME}/posts/${DATE}/beginner/"
 SITE_ADVANCED="${SITE_HOME}/posts/${DATE}/advanced/"
 

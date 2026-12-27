@@ -5,11 +5,7 @@ npm run build
 WORKDIR=$(mktemp -d)
 trap 'rm -rf "$WORKDIR"' EXIT
 git clone --depth 20 --branch gh-pages "https://github.com/kea9997/dc-ai-briefing-site.git" "$WORKDIR"
-# replace tree
-find "$WORKDIR" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-cp -a dist/. "$WORKDIR/"
-touch "$WORKDIR/.nojekyll"
-echo 'ai.optiwork.co.kr' > "$WORKDIR/CNAME"
+node scripts/assemble-pages.mjs "$WORKDIR"
 cd "$WORKDIR"
 git add -A
 if git diff --cached --quiet; then

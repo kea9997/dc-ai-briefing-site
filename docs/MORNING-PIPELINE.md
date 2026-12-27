@@ -19,8 +19,8 @@ python3 scripts/collect-dc.py -o /tmp/dc-YYYY-MM-DD.json --bodies 8
 4. 텔레그램 1통: format + send 스크립트로 초보 핵심 3 + 고급 핵심 3 + 두 URL
 
 ## URL
-- https://ai.optiwork.co.kr/posts/YYYY-MM-DD/beginner/
-- https://ai.optiwork.co.kr/posts/YYYY-MM-DD/advanced/
+- https://daily.optiwork.co.kr/posts/YYYY-MM-DD/beginner/
+- https://daily.optiwork.co.kr/posts/YYYY-MM-DD/advanced/
 
 
 ## 제목·요약 카피 (중요)

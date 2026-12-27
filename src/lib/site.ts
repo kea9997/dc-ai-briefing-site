@@ -1,7 +1,7 @@
 export const SITE = {
   name: '옵티웍 AI 데일리',
   nameEn: 'Optiwork AI Daily',
-  domain: 'https://ai.optiwork.co.kr',
+  domain: 'https://daily.optiwork.co.kr',
   description:
     '매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.',
   parent: {

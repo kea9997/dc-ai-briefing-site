@@ -55,5 +55,9 @@ for(const file of fs.readdirSync(origin,{recursive:true,withFileTypes:true})){
 }
 fs.writeFileSync(path.join(pages,'.nojekyll'),'');
 fs.writeFileSync(path.join(pages,'robots.txt'),'User-agent: *\nAllow: /\nDisallow: /daily-origin/\nSitemap: https://ai.optiwork.co.kr/ai-sitemap.xml\nSitemap: https://daily.optiwork.co.kr/sitemap-index.xml\n');
-fs.writeFileSync(path.join(pages,'ai-sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ai.optiwork.co.kr/</loc></url></urlset>\n');
+// The AI landing and its article sitemap are owned by the brand release.
+const brandMap = path.join(pages,'ai-sitemap.xml');
+if (!fs.existsSync(brandMap)) {
+  fs.writeFileSync(brandMap,'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ai.optiwork.co.kr/</loc></url></urlset>\n');
+}
 console.log('Daily pages and assets:',current.size);

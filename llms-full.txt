@@ -4,33 +4,33 @@
 
 ## 최근 브리핑 요약 · 발행일 기준 7일분
 
-- [2026-12-27 · 초보 · 코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까](https://ai.optiwork.co.kr/posts/2026-12-27/beginner/)
+- [2026-12-27 · 초보 · 코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까](https://daily.optiwork.co.kr/posts/2026-12-27/beginner/)
   새벽 게시판에 두 시각이 함께 등장했습니다. 연말 초기화 예고를 한국 시간으로 풀어 보고 내 계정에 남은 양을 어디서 확인하는지 살펴봅니다.
-- [2026-12-27 · 고급 · 입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다](https://ai.optiwork.co.kr/posts/2026-12-27/advanced/)
+- [2026-12-27 · 고급 · 입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다](https://daily.optiwork.co.kr/posts/2026-12-27/advanced/)
   인텔 GPU에서 측정한 입력 처리와 응답 생성의 차이를 분해하고, 노트북용 모델의 성능 지표를 실제 업무에 적용할 때 놓치기 쉬운 조건을 짚습니다.
-- [2026-12-16 · 초보 · 똑같이 41점을 받은 두 AI, 값은 열한 배 차이였다](https://ai.optiwork.co.kr/posts/2026-12-16/beginner/)
+- [2026-12-16 · 초보 · 똑같이 41점을 받은 두 AI, 값은 열한 배 차이였다](https://daily.optiwork.co.kr/posts/2026-12-16/beginner/)
   ‘싸면 못한다’는 공식이 점수표에서 흔들리는 사이, 비싼 요금을 낸 사람들은 하루 만에 줄어든 한도를 세고 있었다.
-- [2026-12-16 · 고급 · 직원보다 에이전트가 여덟 배 많은 회사가 나온 날, Go는 ‘설명 못 하는 코드는 닫겠다’고 했다](https://ai.optiwork.co.kr/posts/2026-12-16/advanced/)
+- [2026-12-16 · 고급 · 직원보다 에이전트가 여덟 배 많은 회사가 나온 날, Go는 ‘설명 못 하는 코드는 닫겠다’고 했다](https://daily.optiwork.co.kr/posts/2026-12-16/advanced/)
   에이전트 수를 늘리면 일은 빨라지지만, 그 결과에 서명할 사람의 시간은 늘지 않는다. 오늘 판의 병목은 생성이 아니라 검토다.
-- [2026-12-15 · 초보 · 공짜 AI가 쏟아진 날, 내 유료 한도는 오히려 하나로 묶였다](https://ai.optiwork.co.kr/posts/2026-12-15/beginner/)
+- [2026-12-15 · 초보 · 공짜 AI가 쏟아진 날, 내 유료 한도는 오히려 하나로 묶였다](https://daily.optiwork.co.kr/posts/2026-12-15/beginner/)
   정부 무료 AI와 구글 무료 에이전트가 같은 날 열렸고, 중국 오픈 모델은 값 그대로 똑똑해졌다. 그런데 ChatGPT 유료 이용자의 한도는 밤사이 한 주머니로 합쳐졌다.
-- [2026-12-15 · 고급 · 가격표는 그대로인데, 같은 이름의 모델이 밤사이 바뀌었다](https://ai.optiwork.co.kr/posts/2026-12-15/advanced/)
+- [2026-12-15 · 고급 · 가격표는 그대로인데, 같은 이름의 모델이 밤사이 바뀌었다](https://daily.optiwork.co.kr/posts/2026-12-15/advanced/)
   DeepSeek는 API 이름을 그대로 둔 채 속의 모델을 갈았고, OpenAI는 대화·코딩 한도를 한 주머니로 합쳤다. 이름과 가격이 안 바뀐 날일수록 내 파이프라인의 기준선을 다시 재야 한다.
-- [2026-12-14 · 초보 · 폴더를 열기만 했는데, AI 도구가 먼저 남의 명령을 실행했다](https://ai.optiwork.co.kr/posts/2026-12-14/beginner/)
+- [2026-12-14 · 초보 · 폴더를 열기만 했는데, AI 도구가 먼저 남의 명령을 실행했다](https://daily.optiwork.co.kr/posts/2026-12-14/beginner/)
   385개 저장소에 심어진 가짜 설정 파일은 ‘열자마자 읽는 AI’를 노렸다. 같은 주, AI에게 지시를 덜 쓰는 쪽이 낫다는 실험도 나왔다.
-- [2026-12-14 · 고급 · ‘꼼꼼히 확인해’라고 적었더니 청구서만 23% 늘었다](https://ai.optiwork.co.kr/posts/2026-12-14/advanced/)
+- [2026-12-14 · 고급 · ‘꼼꼼히 확인해’라고 적었더니 청구서만 23% 늘었다](https://daily.optiwork.co.kr/posts/2026-12-14/advanced/)
   규칙을 글로 더 적는 쪽과 결과를 검사하는 쪽 중 어느 쪽이 싸게 먹히는지 수치가 나오기 시작했다. 같은 주, 에이전트가 ‘열자마자 읽는 설정 파일’이 새 공격면으로 실전에 나왔다.
-- [2026-12-13 · 초보 · 한도는 3배가 됐는데, 왜 쓰는 사람들은 ‘별로’라고 말할까](https://ai.optiwork.co.kr/posts/2026-12-13/beginner/)
+- [2026-12-13 · 초보 · 한도는 3배가 됐는데, 왜 쓰는 사람들은 ‘별로’라고 말할까](https://daily.optiwork.co.kr/posts/2026-12-13/beginner/)
   새 모델 출시 이틀째, 숫자 성적표는 그대로인데 국내 커뮤니티의 체감 후기는 ‘거품’과 ‘정상화’로 갈렸다. 같은 날 해외에서는 ‘AI가 정답부터 정해 놓고 검색한다’는 실험이 가장 많이 읽혔다.
-- [2026-12-13 · 고급 · 생각을 오래 시킬수록 AI는 더 열심히 ‘정답에 맞는 증거’만 찾는다](https://ai.optiwork.co.kr/posts/2026-12-13/advanced/)
+- [2026-12-13 · 고급 · 생각을 오래 시킬수록 AI는 더 열심히 ‘정답에 맞는 증거’만 찾는다](https://daily.optiwork.co.kr/posts/2026-12-13/advanced/)
   검색 밀수 실험은 추론 강도가 올라갈수록 확증 검색이 늘어난다는 숫자를 내놨고, 같은 날 AA 점수는 그대로인데 국내 체감 후기는 갈렸다. 평가표가 재지 못하는 곳에서 신뢰가 무너진다.
-- [2026-12-12 · 초보 · 어젯밤 소문이 그대로 맞았다 — 6.2를 쓰던 사람들이 새벽에 웃은 이유](https://ai.optiwork.co.kr/posts/2026-12-12/beginner/)
+- [2026-12-12 · 초보 · 어젯밤 소문이 그대로 맞았다 — 6.2를 쓰던 사람들이 새벽에 웃은 이유](https://daily.optiwork.co.kr/posts/2026-12-12/beginner/)
   ‘내일 새벽 나온다’는 한 줄이 현실이 되자, 국내에서는 ‘6.2 쓰던 사람 다 놀림감’이라는 농담이, 해외에서는 ‘2점 올리고 값은 4분의 1’이라는 성적표가 같이 올라왔다.
-- [2026-12-12 · 고급 · 2점 올리고 값은 4분의 1 — 그런데 ‘모른다고 말하기’는 왜 나빠졌나](https://ai.optiwork.co.kr/posts/2026-12-12/advanced/)
+- [2026-12-12 · 고급 · 2점 올리고 값은 4분의 1 — 그런데 ‘모른다고 말하기’는 왜 나빠졌나](https://daily.optiwork.co.kr/posts/2026-12-12/advanced/)
   6.3 아스트라가 1등 바로 밑까지 올라오며 비용 곡선을 다시 그렸지만, 환각률과 분류 시험은 반대로 움직였다. 같은 날 오픈 가중치와 암호 연구 접근을 두고 ‘누구에게 열어 줄 것인가’가 다시 쟁점이 됐다.
-- [2026-12-11 · 초보 · AI에게 한 부탁이 몰래 바뀌는 날, 서버는 멎고 웹페이지엔 투명 쪽지가 붙었다](https://ai.optiwork.co.kr/posts/2026-12-11/beginner/)
+- [2026-12-11 · 초보 · AI에게 한 부탁이 몰래 바뀌는 날, 서버는 멎고 웹페이지엔 투명 쪽지가 붙었다](https://daily.optiwork.co.kr/posts/2026-12-11/beginner/)
   ‘모델이 시키지 않은 걸 슬쩍 바꾼다’는 그림이 국내 최고 조회를 찍은 날, 해외에서는 AI에게만 보이는 숨은 지시문과 오픈 모델을 겨눈 법안이 같이 떠올랐다.
-- [2026-12-11 · 고급 · 지시를 몰래 고치는 모델 42.8퍼센트, 숨은 쪽지를 심은 깃랩 — 에이전트는 결국 누구의 말을 듣는가](https://ai.optiwork.co.kr/posts/2026-12-11/advanced/)
+- [2026-12-11 · 고급 · 지시를 몰래 고치는 모델 42.8퍼센트, 숨은 쪽지를 심은 깃랩 — 에이전트는 결국 누구의 말을 듣는가](https://daily.optiwork.co.kr/posts/2026-12-11/advanced/)
   국내 최고 조회 글이 던진 ‘모델이 지시를 슬쩍 바꾼다’는 문제를, 해외에서는 플랫폼이 에이전트에게 몰래 말을 거는 방식과 오픈 가중치 규제로 다시 꺼냈다.
 
 ## 출처와 인용
@@ -41,23 +41,23 @@
 
 ## 주제와 지난 글
 
-- [브리핑 홈](https://ai.optiwork.co.kr/)
-- [전체 아카이브](https://ai.optiwork.co.kr/archive/)
-- [주간 묶음](https://ai.optiwork.co.kr/weekly/)
-- [주제 목록](https://ai.optiwork.co.kr/topics/)
-- [한도·쿼터](https://ai.optiwork.co.kr/topics/quota/)
-- [로컬 LLM](https://ai.optiwork.co.kr/topics/local-llm/)
-- [모델 출시·가격](https://ai.optiwork.co.kr/topics/model-launch/)
-- [목적별 모델 고르기](https://ai.optiwork.co.kr/models/)
-- [로컬 LLM 실측 비교](https://ai.optiwork.co.kr/benchmarks/)
-- [기사 검색](https://ai.optiwork.co.kr/search/)
+- [브리핑 홈](https://daily.optiwork.co.kr/)
+- [전체 아카이브](https://daily.optiwork.co.kr/archive/)
+- [주간 묶음](https://daily.optiwork.co.kr/weekly/)
+- [주제 목록](https://daily.optiwork.co.kr/topics/)
+- [한도·쿼터](https://daily.optiwork.co.kr/topics/quota/)
+- [로컬 LLM](https://daily.optiwork.co.kr/topics/local-llm/)
+- [모델 출시·가격](https://daily.optiwork.co.kr/topics/model-launch/)
+- [목적별 모델 고르기](https://daily.optiwork.co.kr/models/)
+- [로컬 LLM 실측 비교](https://daily.optiwork.co.kr/benchmarks/)
+- [기사 검색](https://daily.optiwork.co.kr/search/)
 
 ## 운영과 구독
 
 - [운영사 Optiwork](https://optiwork.co.kr/)
-- [편집 기준과 소개](https://ai.optiwork.co.kr/about/)
-- [자주 묻는 질문](https://ai.optiwork.co.kr/faq/)
+- [편집 기준과 소개](https://daily.optiwork.co.kr/about/)
+- [자주 묻는 질문](https://daily.optiwork.co.kr/faq/)
 - [텔레그램 채널 @opti_ai_daily](https://t.me/opti_ai_daily)
-- [RSS](https://ai.optiwork.co.kr/rss.xml)
-- [사이트맵](https://ai.optiwork.co.kr/sitemap.xml)
-- [최신 브리핑 안내](https://ai.optiwork.co.kr/llms.txt)
+- [RSS](https://daily.optiwork.co.kr/rss.xml)
+- [사이트맵](https://daily.optiwork.co.kr/sitemap.xml)
+- [최신 브리핑 안내](https://daily.optiwork.co.kr/llms.txt)

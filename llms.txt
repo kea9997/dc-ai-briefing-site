@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2026-12-27 · 초보 · 코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까](https://ai.optiwork.co.kr/posts/2026-12-27/beginner/)
-- [2026-12-27 · 고급 · 입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다](https://ai.optiwork.co.kr/posts/2026-12-27/advanced/)
+- [2026-12-27 · 초보 · 코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까](https://daily.optiwork.co.kr/posts/2026-12-27/beginner/)
+- [2026-12-27 · 고급 · 입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다](https://daily.optiwork.co.kr/posts/2026-12-27/advanced/)
 
 ## 출처와 인용
 
@@ -15,23 +15,23 @@
 
 ## 주제와 지난 글
 
-- [브리핑 홈](https://ai.optiwork.co.kr/)
-- [전체 아카이브](https://ai.optiwork.co.kr/archive/)
-- [주간 묶음](https://ai.optiwork.co.kr/weekly/)
-- [주제 목록](https://ai.optiwork.co.kr/topics/)
-- [한도·쿼터](https://ai.optiwork.co.kr/topics/quota/)
-- [로컬 LLM](https://ai.optiwork.co.kr/topics/local-llm/)
-- [모델 출시·가격](https://ai.optiwork.co.kr/topics/model-launch/)
-- [목적별 모델 고르기](https://ai.optiwork.co.kr/models/)
-- [로컬 LLM 실측 비교](https://ai.optiwork.co.kr/benchmarks/)
-- [기사 검색](https://ai.optiwork.co.kr/search/)
+- [브리핑 홈](https://daily.optiwork.co.kr/)
+- [전체 아카이브](https://daily.optiwork.co.kr/archive/)
+- [주간 묶음](https://daily.optiwork.co.kr/weekly/)
+- [주제 목록](https://daily.optiwork.co.kr/topics/)
+- [한도·쿼터](https://daily.optiwork.co.kr/topics/quota/)
+- [로컬 LLM](https://daily.optiwork.co.kr/topics/local-llm/)
+- [모델 출시·가격](https://daily.optiwork.co.kr/topics/model-launch/)
+- [목적별 모델 고르기](https://daily.optiwork.co.kr/models/)
+- [로컬 LLM 실측 비교](https://daily.optiwork.co.kr/benchmarks/)
+- [기사 검색](https://daily.optiwork.co.kr/search/)
 
 ## 운영과 구독
 
 - [운영사 Optiwork](https://optiwork.co.kr/)
-- [편집 기준과 소개](https://ai.optiwork.co.kr/about/)
-- [자주 묻는 질문](https://ai.optiwork.co.kr/faq/)
+- [편집 기준과 소개](https://daily.optiwork.co.kr/about/)
+- [자주 묻는 질문](https://daily.optiwork.co.kr/faq/)
 - [텔레그램 채널 @opti_ai_daily](https://t.me/opti_ai_daily)
-- [RSS](https://ai.optiwork.co.kr/rss.xml)
-- [사이트맵](https://ai.optiwork.co.kr/sitemap.xml)
-- [최근 브리핑 요약](https://ai.optiwork.co.kr/llms-full.txt)
+- [RSS](https://daily.optiwork.co.kr/rss.xml)
+- [사이트맵](https://daily.optiwork.co.kr/sitemap.xml)
+- [최근 브리핑 요약](https://daily.optiwork.co.kr/llms-full.txt)

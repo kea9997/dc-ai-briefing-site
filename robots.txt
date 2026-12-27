@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://ai.optiwork.co.kr/sitemap-index.xml
+Disallow: /daily-origin/
+Sitemap: https://ai.optiwork.co.kr/ai-sitemap.xml
+Sitemap: https://daily.optiwork.co.kr/sitemap-index.xml

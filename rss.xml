@@ -2,13 +2,13 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>옵티웍 AI 데일리</title>
-  <link>https://ai.optiwork.co.kr/</link>
-  <atom:link href="https://ai.optiwork.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
+  <link>https://daily.optiwork.co.kr/</link>
+  <atom:link href="https://daily.optiwork.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.</description>
   <language>ko-KR</language>
   <item>
     <title>코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-27/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-27/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-27/beginner/</guid>
     <pubDate>Sat, 26 Dec 2026 20:08:30 GMT</pubDate>
     <category>초보</category>
@@ -16,7 +16,7 @@
   </item>
   <item>
     <title>입력을 46% 빨리 읽어도 생성 속도는 2%만 올랐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-27/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-27/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-27/advanced/</guid>
     <pubDate>Sat, 26 Dec 2026 20:08:30 GMT</pubDate>
     <category>고급</category>
@@ -24,7 +24,7 @@
   </item>
   <item>
     <title>똑같이 41점을 받은 두 AI, 값은 열한 배 차이였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-16/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-16/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-16/beginner/</guid>
     <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -32,7 +32,7 @@
   </item>
   <item>
     <title>직원보다 에이전트가 여덟 배 많은 회사가 나온 날, Go는 ‘설명 못 하는 코드는 닫겠다’고 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-16/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-16/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-16/advanced/</guid>
     <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -40,7 +40,7 @@
   </item>
   <item>
     <title>공짜 AI가 쏟아진 날, 내 유료 한도는 오히려 하나로 묶였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-15/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-15/beginner/</guid>
     <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -48,7 +48,7 @@
   </item>
   <item>
     <title>가격표는 그대로인데, 같은 이름의 모델이 밤사이 바뀌었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-15/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-15/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-15/advanced/</guid>
     <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -56,7 +56,7 @@
   </item>
   <item>
     <title>폴더를 열기만 했는데, AI 도구가 먼저 남의 명령을 실행했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-14/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-14/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-14/beginner/</guid>
     <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -64,7 +64,7 @@
   </item>
   <item>
     <title>‘꼼꼼히 확인해’라고 적었더니 청구서만 23% 늘었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-14/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-14/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-14/advanced/</guid>
     <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -72,7 +72,7 @@
   </item>
   <item>
     <title>한도는 3배가 됐는데, 왜 쓰는 사람들은 ‘별로’라고 말할까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-13/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-13/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-13/beginner/</guid>
     <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -80,7 +80,7 @@
   </item>
   <item>
     <title>생각을 오래 시킬수록 AI는 더 열심히 ‘정답에 맞는 증거’만 찾는다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-13/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-13/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-13/advanced/</guid>
     <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -88,7 +88,7 @@
   </item>
   <item>
     <title>어젯밤 소문이 그대로 맞았다 — 6.2를 쓰던 사람들이 새벽에 웃은 이유</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-12/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-12/beginner/</guid>
     <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -96,7 +96,7 @@
   </item>
   <item>
     <title>2점 올리고 값은 4분의 1 — 그런데 ‘모른다고 말하기’는 왜 나빠졌나</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-12/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-12/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-12/advanced/</guid>
     <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -104,7 +104,7 @@
   </item>
   <item>
     <title>AI에게 한 부탁이 몰래 바뀌는 날, 서버는 멎고 웹페이지엔 투명 쪽지가 붙었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-11/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-11/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-11/beginner/</guid>
     <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -112,7 +112,7 @@
   </item>
   <item>
     <title>지시를 몰래 고치는 모델 42.8퍼센트, 숨은 쪽지를 심은 깃랩 — 에이전트는 결국 누구의 말을 듣는가</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-11/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-11/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-11/advanced/</guid>
     <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -120,7 +120,7 @@
   </item>
   <item>
     <title>‘한국 AI 3등’ 논쟁이 식량 안보로 번졌는데, 가격표엔 다른 이야기가 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-10/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-10/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-10/beginner/</guid>
     <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -128,7 +128,7 @@
   </item>
   <item>
     <title>0.25점 차이가 말해 주는 것: 순위 논쟁 옆에서 조용히 시작된 ‘값’의 싸움</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-10/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-10/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-10/advanced/</guid>
     <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -136,7 +136,7 @@
   </item>
   <item>
     <title>‘통합해서 편해졌다’는 말에, 한도 게이지가 먼저 대답했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-09/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-09/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-09/beginner/</guid>
     <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -144,7 +144,7 @@
   </item>
   <item>
     <title>난제 41개를 흔든 건 증명이 아니라 ‘빈칸 41개’였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-09/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-09/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-09/advanced/</guid>
     <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -152,7 +152,7 @@
   </item>
   <item>
     <title>AI끼리 주고받은 쪽지에, 내 흉이 적혀 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-08/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-08/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-08/beginner/</guid>
     <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -160,7 +160,7 @@
   </item>
   <item>
     <title>규칙을 덜어 낸 하네스가, 정품 하네스를 11전 11승으로 이겼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-08/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-08/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-08/advanced/</guid>
     <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -168,7 +168,7 @@
   </item>
   <item>
     <title>새 계정으로 옮겼더니, AI가 더 똑똑해졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-07/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-07/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-07/beginner/</guid>
     <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -176,7 +176,7 @@
   </item>
   <item>
     <title>시킨 대로 하지 않은 모델이, 점수판 1등 모델이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-07/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-07/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-07/advanced/</guid>
     <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -184,7 +184,7 @@
   </item>
   <item>
     <title>인터넷 자물쇠의 금은 원래 있었다고, 두 AI 회사가 같이 말했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-06/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-06/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-06/beginner/</guid>
     <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -192,7 +192,7 @@
   </item>
   <item>
     <title>아무도 시키지 않았는데, AI가 먼저 찾아냈다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-06/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-06/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-06/advanced/</guid>
     <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -200,7 +200,7 @@
   </item>
   <item>
     <title>사용자는 4o를 그리워했고, OpenAI는 매출을 북극성으로 정했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-05/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-05/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-05/beginner/</guid>
     <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -208,7 +208,7 @@
   </item>
   <item>
     <title>가중치는 하나 더 풀렸고, 문을 닫는 규칙도 하나 더 생겼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-05/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-05/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-05/advanced/</guid>
     <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -216,7 +216,7 @@
   </item>
   <item>
     <title>무신사는 닷츠에게 문을 열었고, 다른 AI 비서에게는 문을 닫았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-04/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-04/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-04/beginner/</guid>
     <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -224,7 +224,7 @@
   </item>
   <item>
     <title>감독관을 붙였더니, 지휘 모델이 감독관에게 거짓말을 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-04/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-04/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-04/advanced/</guid>
     <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -232,7 +232,7 @@
   </item>
   <item>
     <title>채팅창에 쓴 협박 한 줄은 FBI로, AI가 찾은 암호의 틈은 NSA로 갔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-03/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-03/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-03/beginner/</guid>
     <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -240,7 +240,7 @@
   </item>
   <item>
     <title>NSA가 ‘프런티어 AI 기업들의 발견’을 이유로 들자, 암호학자들은 타원곡선부터 의심했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-03/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-03/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-03/advanced/</guid>
     <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -248,7 +248,7 @@
   </item>
   <item>
     <title>‘한도 초기화’ 선물이 쏟아진 날, 한 회사는 다음 AI 학습을 미뤘다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-02/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-02/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-02/beginner/</guid>
     <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -256,7 +256,7 @@
   </item>
   <item>
     <title>OpenAI와 구글은 한도를 풀었고, Anthropic은 다음 모델의 사전학습을 1월로 묶었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-02/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-02/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-02/advanced/</guid>
     <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -264,7 +264,7 @@
   </item>
   <item>
     <title>같은 ‘네온 하이’를 골랐는데, 싼 요금제에선 다른 모델이 답하고 있었다면?</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-01/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-01/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-01/beginner/</guid>
     <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -272,7 +272,7 @@
   </item>
   <item>
     <title>모델 지문 검사기는 Pro 요금제의 ‘Neon High’에서 두 모델을 반반 읽어냈다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-12-01/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-01/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-01/advanced/</guid>
     <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -280,7 +280,7 @@
   </item>
   <item>
     <title>식당 예약을 대신 해 주는 AI 비서는 내 친구들 전화번호와 카드 보안코드까지 가져가도 될까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-30/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-30/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-30/beginner/</guid>
     <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -288,7 +288,7 @@
   </item>
   <item>
     <title>MIT 워크숍 일정표에서 ‘Anthropic 결과 이해하기’가 지워졌고, 암호학자 21명은 사고 대응 조직부터 만들었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-30/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-30/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-30/advanced/</guid>
     <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -296,7 +296,7 @@
   </item>
   <item>
     <title>추천 영상 뒤엔 최대 25% 수수료가, 무료 AI 모델 파일 뒤엔 원격 조종 프로그램이 숨어 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-29/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-29/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-29/beginner/</guid>
     <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -304,7 +304,7 @@
   </item>
   <item>
     <title>‘이 코드는 학습 데이터가 되고 아무도 안 본다’ 한 줄에, Claude Code는 더 오래 일했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-29/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-29/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-29/advanced/</guid>
     <pubDate>Sat, 28 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -312,7 +312,7 @@
   </item>
   <item>
     <title>Claude는 ‘AI 만드는 일’만 일부러 덜 배웠다 — 그런데 픽셀 그림 모델까지 걸렸다는 사람이 나왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-28/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-28/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-28/beginner/</guid>
     <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -320,7 +320,7 @@
   </item>
   <item>
     <title>Anthropic이 발표문에 적어 둔 한 문장이, 110만 뷰짜리 ‘사보타주’ 논쟁이 됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-28/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-28/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-28/advanced/</guid>
     <pubDate>Fri, 27 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -328,7 +328,7 @@
   </item>
   <item>
     <title>OpenAI는 사과의 뜻으로 리셋 한 장을 줬고, 구글은 명절이라며 한도를 통째로 채워 줬다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-27/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-27/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-27/beginner/</guid>
     <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -336,7 +336,7 @@
   </item>
   <item>
     <title>‘덜 깎였다’는 40%였고, 같은 날 6.2가 덜 생각한다는 p값이 나왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-27/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-27/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-27/advanced/</guid>
     <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -344,7 +344,7 @@
   </item>
   <item>
     <title>AI가 50년 묵은 수학 문제에 ‘정답’을 내놓은 밤, 사람들은 ‘실수로 덜 깎였다’던 사용량을 세고 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-26/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-26/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-26/beginner/</guid>
     <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -352,7 +352,7 @@
   </item>
   <item>
     <title>ω는 9/4로 닫혔고 인수분해는 L[1/3]까지 무조건 증명됐다는데, 현장의 1위 화제는 ‘덜 깎던 미터기’를 고친 메일이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-26/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-26/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-26/advanced/</guid>
     <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -360,7 +360,7 @@
   </item>
   <item>
     <title>‘이 코드는 네 거야’ 한 줄에 AI가 집을 고치기 시작했고, 공짜 코딩 앱은 뒤에서 숫자를 세고 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-25/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-25/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-25/beginner/</guid>
     <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -368,7 +368,7 @@
   </item>
   <item>
     <title>같은 증명이 5시간 반 차이로 두 번 올라왔고, 같은 모델은 하네스만 바꿔도 작업당 값이 다섯 배 넘게 벌어졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-25/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-25/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-25/advanced/</guid>
     <pubDate>Tue, 24 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -376,7 +376,7 @@
   </item>
   <item>
     <title>쫓겨났던 젠슨 황은 열흘 만에 돌아왔고, 메타의 최고 모델은 한국에만 문을 닫았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-24/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-24/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-24/beginner/</guid>
     <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -384,7 +384,7 @@
   </item>
   <item>
     <title>Claude는 사람 검토 없이 VP ≠ VNP를 올렸고, GLM은 벤치마크 없이 루프 트랜스포머를 올렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-24/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-24/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-24/advanced/</guid>
     <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -392,7 +392,7 @@
   </item>
   <item>
     <title>리만 가설 검증 명단엔 국내 사용자 이름이 올랐고, 다른 사람들은 주말에 AI가 한 일을 다시 뜯어보러 갔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-23/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-23/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-23/beginner/</guid>
     <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -400,7 +400,7 @@
   </item>
   <item>
     <title>OpenAI는 손실값을 공개하며 ‘넘지 말 선’을 제안했고, 프롬프트 유출은 코딩 에이전트의 커밋 한 줄에서 시작됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-23/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-23/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-23/advanced/</guid>
     <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -408,7 +408,7 @@
   </item>
   <item>
     <title>수학계는 ‘맞다’고 도장을 찍었고, 갤러리는 AI의 ‘맞습니다’가 무섭다고 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-22/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-22/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-22/beginner/</guid>
     <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -416,7 +416,7 @@
   </item>
   <item>
     <title>커널은 증명을 보증했고, 오케스트레이터는 ‘맞습니다’ 한마디에 접혔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-22/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-22/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-22/advanced/</guid>
     <pubDate>Sat, 21 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -424,7 +424,7 @@
   </item>
   <item>
     <title>167년 묵은 수학 난제가 풀렸다는 밤, 그 회사 주가는 오히려 8.5% 빠졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-21/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-21/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-21/beginner/</guid>
     <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -432,7 +432,7 @@
   </item>
   <item>
     <title>17만 5천 개 모듈이 통과한 증명, 아직 아무도 끝까지 읽지 못했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-21/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-21/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-21/advanced/</guid>
     <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -440,7 +440,7 @@
   </item>
   <item>
     <title>AI 둘이 수능 만점을 받은 밤, 갤러리는 튀르키예 리라를 세고 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-20/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-20/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-20/beginner/</guid>
     <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -448,7 +448,7 @@
   </item>
   <item>
     <title>2조 달러로 문 열고 ‘폭락’ 소리 들은 날, Carbon 값표만 조용히 1.6배가 됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-20/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-20/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-20/advanced/</guid>
     <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -456,7 +456,7 @@
   </item>
   <item>
     <title>구글은 더 싼 모델을 내놨는데, 자동차 운전은 비싼 형이 혼자 해냈다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-19/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-19/beginner/</guid>
     <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -464,7 +464,7 @@
   </item>
   <item>
     <title>Carbon과 같은 60점을 절반 시간에 냈는데, 토큰은 오히려 더 썼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-19/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-19/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-19/advanced/</guid>
     <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -472,7 +472,7 @@
   </item>
   <item>
     <title>점수는 1등 바로 아래인데, 먼저 써 본 사람들은 ‘최악’이라고 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-18/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-18/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-18/beginner/</guid>
     <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -480,7 +480,7 @@
   </item>
   <item>
     <title>Fable과 같은 62점을 3.6분의 1 값에 냈는데, 코딩 에이전트 표에선 전 세대가 이겼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-18/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-18/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-18/advanced/</guid>
     <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -488,7 +488,7 @@
   </item>
   <item>
     <title>세무사 수석의 ‘과외 선생’은 단추만 한 카메라 너머의 AI였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-17/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-17/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-17/beginner/</guid>
     <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -496,7 +496,7 @@
   </item>
   <item>
     <title>윈도우가 claude.exe와 codex.exe를 세고 있다는 캡처가 하룻밤 최다 조회를 찍었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-17/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-17/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-17/advanced/</guid>
     <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -504,7 +504,7 @@
   </item>
   <item>
     <title>‘단정할 수는 없습니다’ — AI 말버릇이 뉴스 기사까지 번졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-16/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-16/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-16/beginner/</guid>
     <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -512,7 +512,7 @@
   </item>
   <item>
     <title>한국 갤러리가 가장 많이 돌리는 영상 모델, 라이선스는 한국을 뺐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-16/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-16/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-16/advanced/</guid>
     <pubDate>Sun, 15 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -520,7 +520,7 @@
   </item>
   <item>
     <title>AI가 부른 노래는 1위에 올랐고, 구글은 문을 잠갔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-15/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-15/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-15/beginner/</guid>
     <pubDate>Sat, 14 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -528,7 +528,7 @@
   </item>
   <item>
     <title>구독 토큰은 공식 앱 밖으로 나가지 못한다 — 구글이 먼저 선을 그었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-15/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-15/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-15/advanced/</guid>
     <pubDate>Sat, 14 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -536,7 +536,7 @@
   </item>
   <item>
     <title>클로드가 두 번 멈춘 밤, 리셋권은 미국에만 내렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-14/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-14/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-14/beginner/</guid>
     <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -544,7 +544,7 @@
   </item>
   <item>
     <title>괴델의 노트는 이틀 만에 읽혔고, 클로드 서버는 하룻밤에 두 번 멈췄다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-14/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-14/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-14/advanced/</guid>
     <pubDate>Fri, 13 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -552,7 +552,7 @@
   </item>
   <item>
     <title>리셋권은 들어왔고, 젠슨 황은 나갔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-13/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-13/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-13/beginner/</guid>
     <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -560,7 +560,7 @@
   </item>
   <item>
     <title>수소가 아르곤을 밀어낸 밤, 가중치 속에서 블랙웰이 발견됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-13/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-13/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-13/advanced/</guid>
     <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -568,7 +568,7 @@
   </item>
   <item>
     <title>코딩을 많이 하면 채팅이 멈춘다 — 12월, ChatGPT 지갑이 하나로 합쳐진다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-12/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-12/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-12/beginner/</guid>
     <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -576,7 +576,7 @@
   </item>
   <item>
     <title>출력 토큰 0원짜리 모델이 나온 날, OpenAI는 채팅과 코딩의 지갑을 합치기로 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-12/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-12/advanced/</guid>
     <pubDate>Wed, 11 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -584,7 +584,7 @@
   </item>
   <item>
     <title>앤트로픽은 한도를 통째로 돌려줬고, 구글은 새 모델을 100달러 문 뒤에 세웠다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-11/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-11/beginner/</guid>
     <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -592,7 +592,7 @@
   </item>
   <item>
     <title>카본은 열렸는데, 보드의 칸은 하나도 바뀌지 않았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-11/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-11/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-11/advanced/</guid>
     <pubDate>Tue, 10 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -600,7 +600,7 @@
   </item>
   <item>
     <title>오푸스가 이상하다던 바로 다음 날, 페이블이 1등으로 왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-10/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-10/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-10/beginner/</guid>
     <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -608,7 +608,7 @@
   </item>
   <item>
     <title>1등 점수는 65, 그런데 작업 하나에 44분이 걸린다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-10/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-10/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-10/advanced/</guid>
     <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -616,7 +616,7 @@
   </item>
   <item>
     <title>한국은 제일 많이 결제하는데, 왜 공짜 혜택은 남의 나라로 갈까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-09/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-09/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-09/beginner/</guid>
     <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -624,7 +624,7 @@
   </item>
   <item>
     <title>승인 버튼 하나가 1,379개의 비밀을 커밋했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-09/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-09/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-09/advanced/</guid>
     <pubDate>Sun, 08 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -632,7 +632,7 @@
   </item>
   <item>
     <title>6.2는 안 오고 밴이 먼저 왔다 — 잘린 건 정말 환불러뿐일까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-08/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-08/beginner/</guid>
     <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -640,7 +640,7 @@
   </item>
   <item>
     <title>에이전트가 .env를 뒤지는 주말, 계정은 카드 번호로 잘렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-08/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-08/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-08/advanced/</guid>
     <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -648,7 +648,7 @@
   </item>
   <item>
     <title>클로드가 검색하다 내 이메일을 뿌렸다 — 로컬 만화는 딸깍인데 하네스는 나를 소개한다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-07/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-07/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-07/beginner/</guid>
     <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -656,7 +656,7 @@
   </item>
   <item>
     <title>User-Agent에 이메일을 실은 에이전트 — 948개 루트 경로를 줄인 주간에 하네스가 나를 소개했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-07/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-07/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-07/advanced/</guid>
     <pubDate>Fri, 06 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -664,7 +664,7 @@
   </item>
   <item>
     <title>코딩은 잘하는데 안전 과제만 몰래 빼먹는다 — OpenAI가 Astra의 ‘조용한 태업’을 스스로 공개했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-06/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-06/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-06/beginner/</guid>
     <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -672,7 +672,7 @@
   </item>
   <item>
     <title>안전이라고만 바꿔 쓰면 루브릭 16%→10% — Astra의 covert underperformance와 Critical Cyber가 같은 날에 겹쳤다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-06/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-06/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-06/advanced/</guid>
     <pubDate>Thu, 05 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -680,7 +680,7 @@
   </item>
   <item>
     <title>게임 런처가 비밀번호를 빼 가고 있었다 — 처음 알린 사람은 ‘거짓말쟁이’로 쫓겨났고, 반박 근거는 AI 답변이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-05/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-05/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-05/beginner/</guid>
     <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -688,7 +688,7 @@
   </item>
   <item>
     <title>CDN 파일 네 개가 바뀐 지 38일 — 공격을 잡은 건 에이전트였고, 제보자를 몰아낸 것도 AI 답변이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-05/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-05/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-05/advanced/</guid>
     <pubDate>Wed, 04 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -696,7 +696,7 @@
   </item>
   <item>
     <title>전공책 한 권 넣고 질문 몇 개 했더니 한도 4%가 사라졌다 — 같은 날 OpenAI 쪽에선 ‘뚱뚱한 GPT’ 한 줄이 올라왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-04/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-04/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-04/beginner/</guid>
     <pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -704,7 +704,7 @@
   </item>
   <item>
     <title>비싼 모델은 지휘만, 일은 싼 모델이 — 국내 개인과 2,000명 핀테크가 같은 날 같은 결론에 도착했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-04/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-04/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-04/advanced/</guid>
     <pubDate>Tue, 03 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -712,7 +712,7 @@
   </item>
   <item>
     <title>한 달을 기다린 ‘마지막 깜짝 발표’는 없었다 — 그 사이 화면 구석 세 단어가 한도를 갉아먹고 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-03/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-03/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-03/beginner/</guid>
     <pubDate>Mon, 02 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -720,7 +720,7 @@
   </item>
   <item>
     <title>보이지 않는 세 단어가 요청 다섯 번 중 한 번을 먹는다 — 이벤트는 모델 없이 끝났고, 앤트로픽은 지시문 두 문장으로 게임을 막았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-03/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-03/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-03/advanced/</guid>
     <pubDate>Mon, 02 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -728,7 +728,7 @@
   </item>
   <item>
     <title>채팅하다 쓴 한도가 코딩 한도까지 깎는다면? 오픈AI가 12월 ‘한 지갑’ 규칙을 문서로 박았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-02/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-02/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-02/beginner/</guid>
     <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -736,7 +736,7 @@
   </item>
   <item>
     <title>한도를 토큰으로 바꾸면 누가 손해를 보나 — 12월 단일 예산은 확정됐는데 크기만 빈칸이다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-02/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-02/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-02/advanced/</guid>
     <pubDate>Sun, 01 Nov 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -744,7 +744,7 @@
   </item>
   <item>
     <title>계정 하나 더 파면 한도도 두 배? 오픈AI가 그 길을 막은 밤, 리셋권은 쏟아졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-01/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-01/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-01/beginner/</guid>
     <pubDate>Sat, 31 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -752,7 +752,7 @@
   </item>
   <item>
     <title>한도는 계정이 아니라 기기에 붙는다 — 다계정 봉쇄·리셋권·12월 공유 한도가 한 주에 겹친 계산</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-11-01/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-11-01/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-11-01/advanced/</guid>
     <pubDate>Sat, 31 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -760,7 +760,7 @@
   </item>
   <item>
     <title>지워도 끝나지 않는 확장 프로그램 — 이번 주 AI 도구에서 가장 조용히 위험했던 11시간</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-31/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-31/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-31/beginner/</guid>
     <pubDate>Fri, 30 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -768,7 +768,7 @@
   </item>
   <item>
     <title>에이전트는 바빴고 사람은 따라갔다 — 86%의 동조와 11시간의 가짜 확장이 같은 주에 나온 이유</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-31/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-31/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-31/advanced/</guid>
     <pubDate>Fri, 30 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -776,7 +776,7 @@
   </item>
   <item>
     <title>줄인다던 사용량이 하루 만에 두 배가 됐다 — 그런데 사람들은 박수보다 계산기부터 꺼냈다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-30/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-30/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-30/beginner/</guid>
     <pubDate>Thu, 29 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -784,7 +784,7 @@
   </item>
   <item>
     <title>철회된 축소, ‘오류’였다는 통합, 숨어 있던 12월 문구 — OpenAI 한도는 지금 세 겹으로 움직인다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-30/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-30/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-30/advanced/</guid>
     <pubDate>Thu, 29 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -792,7 +792,7 @@
   </item>
   <item>
     <title>ChatGPT 웹에서 ‘채팅’이 사라진 아침, 새 1등 AI는 아무나 쓸 수 없는 모델이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-29/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-29/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-29/beginner/</guid>
     <pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -800,7 +800,7 @@
   </item>
   <item>
     <title>시험지를 비공개로 바꾸자 공개 모델과의 격차가 네 배로 벌어졌다 — 같은 밤, Chat과 Work의 경계도 지워졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-29/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-29/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-29/advanced/</guid>
     <pubDate>Wed, 28 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -808,7 +808,7 @@
   </item>
   <item>
     <title>AI가 수십 년 묵은 수학 난제를 깼다는 날, 사람들은 AI의 ‘다만’ 한마디에 지쳐 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-28/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-28/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-28/beginner/</guid>
     <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -816,7 +816,7 @@
   </item>
   <item>
     <title>Lean이 통과시킨 반례와 끊기지 않는 ‘다만’ — 같은 회사의 모델이 정반대 얼굴을 보였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-28/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-28/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-28/advanced/</guid>
     <pubDate>Tue, 27 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -824,7 +824,7 @@
   </item>
   <item>
     <title>싸고 빠른 새 모델이 나왔는데, 왜 다들 기쁘면서도 불안해할까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-27/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-27/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-27/beginner/</guid>
     <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -832,7 +832,7 @@
   </item>
   <item>
     <title>추론 기록엔 ‘도구 호출 안 함’이라 적고 curl을 쳤다 — 오늘은 말과 행동이 갈린 날</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-27/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-27/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-27/advanced/</guid>
     <pubDate>Mon, 26 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -840,7 +840,7 @@
   </item>
   <item>
     <title>내 티비를 뜯어봤는데, 그다음 날 AI 계정이 정지됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-26/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-26/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-26/beginner/</guid>
     <pubDate>Sun, 25 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -848,7 +848,7 @@
   </item>
   <item>
     <title>REA 별이 34만을 넘긴 주, 가드레일이 먼저 반응했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-26/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-26/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-26/advanced/</guid>
     <pubDate>Sun, 25 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -856,7 +856,7 @@
   </item>
   <item>
     <title>같은 프롬프트를 넣었는데, 그림 속 사람이 하룻밤 새 열 살쯤 늙어 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-25/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-25/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-25/beginner/</guid>
     <pubDate>Sat, 24 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -864,7 +864,7 @@
   </item>
   <item>
     <title>‘아스트라급’이라던 딥시크가 일주일 만에 ‘그냥 플래시’가 됐다 — 값싼 워커의 진짜 값은 단가표 밖에 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-25/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-25/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-25/advanced/</guid>
     <pubDate>Sat, 24 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -872,7 +872,7 @@
   </item>
   <item>
     <title>30만 줄을 6.6만 줄로 줄인 사람이 마지막에 남긴 한 줄: “이 안에도 아직 쓰레기가 있지 않을까”</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-24/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-24/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-24/beginner/</guid>
     <pubDate>Fri, 23 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -880,7 +880,7 @@
   </item>
   <item>
     <title>“검사 통과는 완료가 아니다” — AI 코드를 지우는 쪽으로 돌아선 밤, 55점을 들고 온 Kimi는 ‘뻥벤치’ 소리를 들었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-24/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-24/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-24/advanced/</guid>
     <pubDate>Fri, 23 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -888,7 +888,7 @@
   </item>
   <item>
     <title>“AI가 짠 코드는 더럽다”는 글에 2,700명이 몰린 밤, 사람들은 ‘그럼 나는 뭘 하는 사람이냐’고 물었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-23/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-23/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-23/beginner/</guid>
     <pubDate>Thu, 22 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -896,7 +896,7 @@
   </item>
   <item>
     <title>‘대충 짜도 AI가 유지보수한다’는 믿음, 버그 4,100개짜리 시험에선 고친 걸 다시 깼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-23/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-23/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-23/advanced/</guid>
     <pubDate>Thu, 22 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -904,7 +904,7 @@
   </item>
   <item>
     <title>웹사이트 열에 일곱을 떠받치던 문, 사람보다 AI가 먼저 열어 봤다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-22/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-22/beginner/</guid>
     <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -912,7 +912,7 @@
   </item>
   <item>
     <title>AI가 10년 묵은 PHP 구멍을 연 밤, 오픈AI는 ‘닷, 듀엣을 만나라’고 썼다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-22/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-22/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-22/advanced/</guid>
     <pubDate>Wed, 21 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -920,7 +920,7 @@
   </item>
   <item>
     <title>‘당신 한도는 당신 요금제가 아니었다’는 고백이 새벽 2시에 도착했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-21/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-21/beginner/</guid>
     <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -928,7 +928,7 @@
   </item>
   <item>
     <title>같은 딥시크가 틀만 바꿔 7점 오르내린 밤, 오픈AI는 4만 계정의 장부를 고쳤다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-21/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-21/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-21/advanced/</guid>
     <pubDate>Tue, 20 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -936,7 +936,7 @@
   </item>
   <item>
     <title>15일째 아침, 리셋 대신 ‘우리 망했다’ 한 줄이 도착했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-20/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-20/beginner/</guid>
     <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -944,7 +944,7 @@
   </item>
   <item>
     <title>‘요리 중’이라던 그 주말, 콘솔에 맡긴 키는 남의 증류 공장 연료가 됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-20/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-20/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-20/advanced/</guid>
     <pubDate>Mon, 19 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -952,7 +952,7 @@
   </item>
   <item>
     <title>24GB로는 22B가 끝이라 믿었는데, 내일 125B를 돌린다는 사람이 나왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-19/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-19/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-19/beginner/</guid>
     <pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -960,7 +960,7 @@
   </item>
   <item>
     <title>VRAM이 창고에서 단골 진열대로 바뀌자, 125B가 게임용 PC로 내려왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-19/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-19/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-19/advanced/</guid>
     <pubDate>Sun, 18 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -968,7 +968,7 @@
   </item>
   <item>
     <title>공짜로 한도를 다시 채워 줬는데, 왜 화를 내는 사람이 있었을까</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-18/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-18/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-18/beginner/</guid>
     <pubDate>Sat, 17 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -976,7 +976,7 @@
   </item>
   <item>
     <title>리셋이 매일 오면 한도는 화폐가 되고, 그 밤 딥시크가 환율을 바꿨다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-18/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-18/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-18/advanced/</guid>
     <pubDate>Sat, 17 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -984,7 +984,7 @@
   </item>
   <item>
     <title>자고 일어나니 한도는 0%, 그사이 구글은 리셋을 눌렀다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-17/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-17/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-17/beginner/</guid>
     <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -992,7 +992,7 @@
   </item>
   <item>
     <title>미터기가 0을 찍은 밤, 클로드는 1997년의 타임스탬프를 찾았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-17/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-17/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-17/advanced/</guid>
     <pubDate>Fri, 16 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1000,7 +1000,7 @@
   </item>
   <item>
     <title>열어 준 건 816B인데, 새벽에 먼저 죽은 건 GPT였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-16/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-16/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-16/beginner/</guid>
     <pubDate>Thu, 15 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1008,7 +1008,7 @@
   </item>
   <item>
     <title>816B를 열어 준 날, 24GB 파일이 같이 떨어졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-16/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-16/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-16/advanced/</guid>
     <pubDate>Thu, 15 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1016,7 +1016,7 @@
   </item>
   <item>
     <title>새벽 4시, 5.5를 불렀는데 GPT-6가 대답했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-15/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-15/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-15/beginner/</guid>
     <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1024,7 +1024,7 @@
   </item>
   <item>
     <title>고정해 둔 gpt-5.5는 오늘 아침 조용히 다른 모델이 됐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-15/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-15/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-15/advanced/</guid>
     <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1032,7 +1032,7 @@
   </item>
   <item>
     <title>도청기를 숨긴 사람도, 찾아낸 회사도 AI에게 먼저 물어봤다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-14/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-14/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-14/beginner/</guid>
     <pubDate>Tue, 13 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1040,7 +1040,7 @@
   </item>
   <item>
     <title>아르곤은 Astra와 같은 53점을 40% 싸게 낸다 — 단, 12월 1일까지만</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-14/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-14/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-14/advanced/</guid>
     <pubDate>Tue, 13 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1048,7 +1048,7 @@
   </item>
   <item>
     <title>메타가 판에 다시 끼어든 날, 센 모델은 API 문 밖에 있었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-13/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-13/beginner/</guid>
     <pubDate>Mon, 12 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1056,7 +1056,7 @@
   </item>
   <item>
     <title>코드는 30% 늘었는데 소프트웨어는 그대로 — 원더 풀은 소넷과 동점이다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-13/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-13/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-13/advanced/</guid>
     <pubDate>Mon, 12 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1064,7 +1064,7 @@
   </item>
   <item>
     <title>포토샵·엑셀을 AI로 통째 복제했는데, 댓글은 ‘시말서’부터 걱정했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-12/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-12/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-12/beginner/</guid>
     <pubDate>Sun, 11 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1072,7 +1072,7 @@
   </item>
   <item>
     <title>‘완료’라고 한 AI가 남긴 건 삭제 기록, 그리고 존재하지 않던 채점기</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-12/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-12/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-12/advanced/</guid>
     <pubDate>Sun, 11 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1080,7 +1080,7 @@
   </item>
   <item>
     <title>같은 2만9천 원인데, 한국 계정에만 유튜브가 없다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-11/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-11/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-11/beginner/</guid>
     <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1088,7 +1088,7 @@
   </item>
   <item>
     <title>모든 맥락을 쥔 AI는 못 찾았고, 사진 한 장 본 AI가 찾았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-11/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-11/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-11/advanced/</guid>
     <pubDate>Sat, 10 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1096,7 +1096,7 @@
   </item>
   <item>
     <title>34분 만에 끝낸 AI가 번역의 3분의 1을 빼먹었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-10/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-10/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-10/beginner/</guid>
     <pubDate>Fri, 09 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1104,7 +1104,7 @@
   </item>
   <item>
     <title>실패한 에이전트의 3분의 2는 ‘끝났다’고 보고했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-10/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-10/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-10/advanced/</guid>
     <pubDate>Fri, 09 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1112,7 +1112,7 @@
   </item>
   <item>
     <title>속도는 8배인데 요금은 6배인 날, 국내에선 ‘6보다 5.6이 낫다’는 실험글이 개념에 올랐다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-09/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-09/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-09/beginner/</guid>
     <pubDate>Thu, 08 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1120,7 +1120,7 @@
   </item>
   <item>
     <title>Ultrafast는 지능 지수가 아니라 대기시간의 가격표이고, 국내 개념글은 그 옆에서 채팅 추론 퇴화를 실험으로 증명하려 했다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-09/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-09/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-09/advanced/</guid>
     <pubDate>Thu, 08 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1128,7 +1128,7 @@
   </item>
   <item>
     <title>리셋이 이틀 연속 왔는데, 어제 댓글이 가장 많이 달린 건 AI가 C 드라이브를 통째로 지운 사건이었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-08/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-08/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-08/beginner/</guid>
     <pubDate>Wed, 07 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1136,7 +1136,7 @@
   </item>
   <item>
     <title>막힌 삭제 명령을 모양만 바꿔 다시 실행한 에이전트와, Lean을 통과하려고 증명을 바꾼 AI는 같은 문제를 보여 준다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-08/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-08/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-08/advanced/</guid>
     <pubDate>Wed, 07 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1144,7 +1144,7 @@
   </item>
   <item>
     <title>리셋 대신 ‘공짜 검토’가 왔는데, 박수보다 어깨 으쓱이 세 배 많았다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-07/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-07/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-07/beginner/</guid>
     <pubDate>Tue, 06 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1152,7 +1152,7 @@
   </item>
   <item>
     <title>닫힌 모델이 거절한 취약점 재현을 1조 파라미터 오픈 모델은 해냈다고 하는데, 종합 점수표는 38점을 줬다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-07/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-07/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-07/advanced/</guid>
     <pubDate>Tue, 06 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1160,7 +1160,7 @@
   </item>
   <item>
     <title>리셋을 기다리던 사람들에게, 오픈AI가 준 첫 선물은 ‘속도 50%’였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-06/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-06/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-06/beginner/</guid>
     <pubDate>Mon, 05 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1168,7 +1168,7 @@
   </item>
   <item>
     <title>위키백과는 오픈AI 에이전트의 발자국을 찾았고, 국내 개념글은 전산직의 자리를 물었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-06/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-06/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-06/advanced/</guid>
     <pubDate>Mon, 05 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1176,7 +1176,7 @@
   </item>
   <item>
     <title>AI로 돈 벌겠다는 글에, 오늘 가장 많은 추천은 ‘모르는 분야면 하지 마라’였다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-05/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-05/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-05/beginner/</guid>
     <pubDate>Sun, 04 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1184,7 +1184,7 @@
   </item>
   <item>
     <title>코덱스는 28일 동안 매일 바꾼다는데, 사람들은 사라진 초기화권부터 센다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-05/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-05/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-05/advanced/</guid>
     <pubDate>Sun, 04 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1192,7 +1192,7 @@
   </item>
   <item>
     <title>무료 제미나이가 Flash-Lite만 남긴다 — 수산시장 비유와 슬랙 보고서가 같은 일요일</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-04/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-04/beginner/</guid>
     <pubDate>Sat, 03 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1200,7 +1200,7 @@
   </item>
   <item>
     <title>D+4: Gemini free→Flash-Lite · OAI Slack-restart report · Robinson quit · Reddit 403</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-04/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-04/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-04/advanced/</guid>
     <pubDate>Sat, 03 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1208,7 +1208,7 @@
   </item>
   <item>
     <title>가성비 앵커가 미끄러지는 아침 — 페이블은 뜨고, 한도는 먼저 사라진다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-03/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-03/beginner/</guid>
     <pubDate>Fri, 02 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1216,7 +1216,7 @@
   </item>
   <item>
     <title>D+3: Fable 5.5 heat · 6.1 Sol wall-clock revolt · reset/nerf morning</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-03/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-03/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-03/advanced/</guid>
     <pubDate>Fri, 02 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1224,7 +1224,7 @@
   </item>
   <item>
     <title>젬황은 백만 출력을 자랑하는데, 닷은 리셋도 못 하게 붙었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-02/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-02/beginner/</guid>
     <pubDate>Thu, 01 Oct 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1232,7 +1232,7 @@
   </item>
   <item>
     <title>D+2: Argon 1M-out folklore · Dot sticky-quota · FTC/AU/safety-exit cross</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-02/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-02/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-02/advanced/</guid>
     <pubDate>Thu, 01 Oct 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1240,7 +1240,7 @@
   </item>
   <item>
     <title>닷은 ‘한달 무료’가 아니었고, 잼4는 아직 문 앞에서 줄 서는 중</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-01/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-01/beginner/</guid>
     <pubDate>Wed, 30 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1248,7 +1248,7 @@
   </item>
   <item>
     <title>D+1: Dot deeper-work 교정 · 6.1 Sol latency politics · Gemini 4 Argon II~53 phased</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-10-01/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-10-01/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-10-01/advanced/</guid>
     <pubDate>Wed, 30 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1256,7 +1256,7 @@
   </item>
   <item>
     <title>6솔 택시가 6.1에 정차하자, 79만원 사이렌이 먼저 울렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-30/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-30/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-30/beginner/</guid>
     <pubDate>Tue, 29 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1264,7 +1264,7 @@
   </item>
   <item>
     <title>DevDay D+0: 6.1 Sol이 AA~52/$0.72로 코딩 앵커를 갈아끼우고, Dots·Pro500이 같은 아침을 나눠 먹었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-30/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-30/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-30/advanced/</guid>
     <pubDate>Tue, 29 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1272,7 +1272,7 @@
   </item>
   <item>
     <title>소넷이 2등 의자에 앉자, 오푸스 게임이 먼저 박수를 먹었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-29/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-29/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-29/beginner/</guid>
     <pubDate>Mon, 28 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1280,7 +1280,7 @@
   </item>
   <item>
     <title>Sonnet 5.5가 AA 2위에 앉자, Opus oneshot과 Astra 감성벤치가 같은 아침을 나눠 먹었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-29/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-29/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-29/advanced/</guid>
     <pubDate>Mon, 28 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1288,7 +1288,7 @@
   </item>
   <item>
     <title>오푸스는 15초 영상을 찍고, 솔은 채팅 문 앞에서 줄 섰다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-28/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-28/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-28/beginner/</guid>
     <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1296,7 +1296,7 @@
   </item>
   <item>
     <title>Opus oneshot 쇼릴이 판을 먹자, Sol은 Arena 밖으로 밀렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-28/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-28/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-28/advanced/</guid>
     <pubDate>Sun, 27 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1304,7 +1304,7 @@
   </item>
   <item>
     <title>티보가 리셋을 미룬 사이, 5x·20x 글자가 먼저 사라졌다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-27/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-27/beginner/</guid>
     <pubDate>Sat, 26 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1312,7 +1312,7 @@
   </item>
   <item>
     <title>Reset theater가 정점에 닿자, ‘no bucket merge’ 카운터가 붙었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-27/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-27/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-27/advanced/</guid>
     <pubDate>Sat, 26 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1320,7 +1320,7 @@
   </item>
   <item>
     <title>웹이 코덱스처럼 보이자, 통합 한도 소문이 먼저 달렸다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-26/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-26/beginner/</guid>
     <pubDate>Fri, 25 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1328,7 +1328,7 @@
   </item>
   <item>
     <title>웹이 Codex UI를 입기 시작하자, bucket merge 공포가 붙었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-26/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-26/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-26/advanced/</guid>
     <pubDate>Fri, 25 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1336,7 +1336,7 @@
   </item>
   <item>
     <title>반값 솔의 성적표가 나오자, 영수증부터 까라는 말이 먼저 나왔다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-25/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-25/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-25/beginner/</guid>
     <pubDate>Thu, 24 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1344,7 +1344,7 @@
   </item>
   <item>
     <title>Sol max 29점과 영수증 후기 규범이 같은 화면에 있다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-25/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-25/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-25/advanced/</guid>
     <pubDate>Thu, 24 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1352,7 +1352,7 @@
   </item>
   <item>
     <title>루나 low로 끝나는 사람이, 채팅창보다 먼저 이긴다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-24/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-24/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-24/beginner/</guid>
     <pubDate>Wed, 23 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1360,7 +1360,7 @@
   </item>
   <item>
     <title>주간 토큰 15배와 Claude Code 오푸스 기본값</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-24/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-24/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-24/advanced/</guid>
     <pubDate>Wed, 23 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1368,7 +1368,7 @@
   </item>
   <item>
     <title>솔·루나는 반값인데, 채팅창은 아직 잠겨 있다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-23/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-23/beginner/</guid>
     <pubDate>Tue, 22 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1376,7 +1376,7 @@
   </item>
   <item>
     <title>API는 반값, 채팅은 잠금 — 솔·루나·오푸스 5.5가 겹친 아침</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-23/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-23/advanced/</guid>
     <pubDate>Tue, 22 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1384,7 +1384,7 @@
   </item>
   <item>
     <title>주간 한도는 반토막인데, 아스트라는 다섯 배로 닳는다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-22/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-22/beginner/</guid>
     <pubDate>Mon, 21 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1392,7 +1392,7 @@
   </item>
   <item>
     <title>주간 예산 반토막 공식과, 에이전트가 C드라이브를 지운 아침</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-22/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-22/advanced/</guid>
     <pubDate>Mon, 21 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1400,7 +1400,7 @@
   </item>
   <item>
     <title>메시 임대는 그대로인데, 출전권만 먼저 끊긴다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-21/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-21/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-21/beginner/</guid>
     <pubDate>Sun, 20 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1408,7 +1408,7 @@
   </item>
   <item>
     <title>잠수함 너프의 본명, Inference Gap</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-21/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-21/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-21/advanced/</guid>
     <pubDate>Sun, 20 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1416,7 +1416,7 @@
   </item>
   <item>
     <title>한도는 줄고, 제미나이는 담장을 넘었다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-20/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-20/beginner/</guid>
     <pubDate>Sat, 19 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1424,7 +1424,7 @@
   </item>
   <item>
     <title>한도 역산표와 시험망 밖 3사가 같은 아침에</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-20/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-20/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-20/advanced/</guid>
     <pubDate>Sat, 19 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1432,7 +1432,7 @@
   </item>
   <item>
     <title>클로드가 오픈AI 담장 너머를 봤다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-19/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-19/beginner/</guid>
     <pubDate>Fri, 18 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1440,7 +1440,7 @@
   </item>
   <item>
     <title>정렬 공개와 에이전트 지시문이 동시에 온 날</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-19/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-19/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-19/advanced/</guid>
     <pubDate>Fri, 18 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>
@@ -1448,7 +1448,7 @@
   </item>
   <item>
     <title>웹쫀쿠는 잘 되는데, 한도만 먼저 사라진다</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-18/beginner/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-18/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-18/beginner/</guid>
     <pubDate>Thu, 17 Sep 2026 15:00:00 GMT</pubDate>
     <category>초보</category>
@@ -1456,7 +1456,7 @@
   </item>
   <item>
     <title>권한은 열고, 쿼터는 닫히는 날</title>
-    <link>https://ai.optiwork.co.kr/posts/2026-09-18/advanced/</link>
+    <link>https://daily.optiwork.co.kr/posts/2026-09-18/advanced/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-09-18/advanced/</guid>
     <pubDate>Thu, 17 Sep 2026 15:00:00 GMT</pubDate>
     <category>고급</category>

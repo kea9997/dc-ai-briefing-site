@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>TaleNaru</title><rect width="64" height="64" rx="14" fill="#171b24"/>
+<path d="M12 17 Q22 13 32 20 Q42 13 52 17 V47 Q42 43 32 50 Q22 43 12 47 Z" fill="#e8bc73"/>
+<path d="M32 21 V48 M17 23 Q23 22 27 25 M17 30 Q23 29 27 32 M37 25 Q43 22 47 23 M37 32 Q43 29 47 30" fill="none" stroke="#171b24" stroke-width="3" stroke-linecap="round"/>
+</svg>

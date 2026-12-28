@@ -7,6 +7,22 @@
   <description>매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.</description>
   <language>ko-KR</language>
   <item>
+    <title>챗GPT·클로드·제미나이, 주문표 네 줄로 내 업무에 맞는 AI 고르기</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-28/beginner/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-28/beginner/</guid>
+    <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+    <category>초보</category>
+    <description>취소와 중복이 섞인 가상 주문표로 세 도구를 비교합니다. 복사해 쓸 지시문과 정답, 한 칸씩 바꿔 오류를 찾는 방법을 담았습니다.</description>
+  </item>
+  <item>
+    <title>Muse Glimmer 30B의 28점과 34점, 양자화 비교에서 총점이 놓친 것</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-28/advanced/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-28/advanced/</guid>
+    <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+    <category>고급</category>
+    <description>36문항 중 28개와 34개를 맞힌 두 실행에서 오답이 어떻게 달라질 수 있는지 계산합니다. 교차표와 CSV 예시로 문맥 길이, 정밀도, 평가 환경을 분리합니다.</description>
+  </item>
+  <item>
     <title>코덱스 사용량, 아침 6시와 9시 중 언제 돌아올까</title>
     <link>https://daily.optiwork.co.kr/posts/2026-12-27/beginner/</link>
     <guid isPermaLink="true">https://ai.optiwork.co.kr/posts/2026-12-27/beginner/</guid>

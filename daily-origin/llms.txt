@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2026-12-28 · 초보 · 챗GPT·클로드·제미나이, 주문표 네 줄로 내 업무에 맞는 AI 고르기](https://daily.optiwork.co.kr/posts/2026-12-28/beginner/)
-- [2026-12-28 · 고급 · Muse Glimmer 30B의 28점과 34점, 양자화 비교에서 총점이 놓친 것](https://daily.optiwork.co.kr/posts/2026-12-28/advanced/)
+- [2026-12-29 · 초보 · AI로 사진의 흠집을 지울 때, 꼭 남겨야 할 것들](https://daily.optiwork.co.kr/posts/2026-12-29/beginner/)
+- [2026-12-29 · 고급 · QALT의 글리머 처리량을 내 업무에 맞춰 읽는 법](https://daily.optiwork.co.kr/posts/2026-12-29/advanced/)
 
 ## 출처와 인용
 

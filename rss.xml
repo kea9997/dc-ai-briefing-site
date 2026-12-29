@@ -7,6 +7,22 @@
   <description>매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.</description>
   <language>ko-KR</language>
   <item>
+    <title>AI로 사진의 흠집을 지울 때, 꼭 남겨야 할 것들</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-29/beginner/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-29/beginner/</guid>
+    <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+    <category>초보</category>
+    <description>오래된 회화의 균열을 줄인 Uncraq 사례에서 출발해, 사진에서 바꿀 곳과 남길 곳을 나누고 원본과 비교하는 방법을 소개합니다.</description>
+  </item>
+  <item>
+    <title>QALT의 글리머 처리량을 내 업무에 맞춰 읽는 법</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-29/advanced/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-29/advanced/</guid>
+    <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+    <category>고급</category>
+    <description>QALT 개발팀이 공개한 글리머 측정표에서 출력 길이에 따른 차이와 코드 편집 결과를 읽고, 내 요청으로 처리 시간과 품질을 확인하는 방법을 살펴본다.</description>
+  </item>
+  <item>
     <title>챗GPT·클로드·제미나이, 주문표 네 줄로 내 업무에 맞는 AI 고르기</title>
     <link>https://daily.optiwork.co.kr/posts/2026-12-28/beginner/</link>
     <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-28/beginner/</guid>

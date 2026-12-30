@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2026-12-30 · 초보 · 구글의 AI 코드 유출과 사흘 만에 만든 요트 게임에서 확인할 것](https://daily.optiwork.co.kr/posts/2026-12-30/beginner/)
-- [2026-12-30 · 고급 · 요트 게임 3일 제작 사례와 AI 코드 유출 사고, 두 소식의 실무 기준](https://daily.optiwork.co.kr/posts/2026-12-30/advanced/)
+- [2026-12-31 · 초보 · 로컬 모델, 구독료를 대신할까… 조건부 판단과 확인법](https://daily.optiwork.co.kr/posts/2026-12-31/beginner/)
+- [2026-12-31 · 고급 · 로컬 모델, 구독료를 아낄 수 있는 시점일까… 조건과 확인법](https://daily.optiwork.co.kr/posts/2026-12-31/advanced/)
 
 ## 출처와 인용
 

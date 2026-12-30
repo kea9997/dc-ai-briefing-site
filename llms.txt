@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2026-12-29 · 초보 · AI로 사진의 흠집을 지울 때, 꼭 남겨야 할 것들](https://daily.optiwork.co.kr/posts/2026-12-29/beginner/)
-- [2026-12-29 · 고급 · QALT의 글리머 처리량을 내 업무에 맞춰 읽는 법](https://daily.optiwork.co.kr/posts/2026-12-29/advanced/)
+- [2026-12-30 · 초보 · 구글의 AI 코드 유출과 사흘 만에 만든 요트 게임에서 확인할 것](https://daily.optiwork.co.kr/posts/2026-12-30/beginner/)
+- [2026-12-30 · 고급 · 요트 게임 3일 제작 사례와 AI 코드 유출 사고, 두 소식의 실무 기준](https://daily.optiwork.co.kr/posts/2026-12-30/advanced/)
 
 ## 출처와 인용
 

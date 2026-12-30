@@ -7,6 +7,22 @@
   <description>매일 아침, 국내외 AI 커뮤니티에서 주목한 모델 출시와 가격, 코딩 도구, 로컬 LLM 성능을 공식 자료와 대조합니다. 초보를 위한 설명과 실무자를 위한 분석을 골라 읽으세요.</description>
   <language>ko-KR</language>
   <item>
+    <title>구글의 AI 코드 유출과 사흘 만에 만든 요트 게임에서 확인할 것</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-30/beginner/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-30/beginner/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    <category>초보</category>
+    <description>구글의 클라우드 테스트 환경 침입 보고와 3일 만에 나온 three.js 요트게임 사례를 함께 읽고, 개인 프로젝트와 기업 사고 대응에서 확인할 점을 정리했다.</description>
+  </item>
+  <item>
+    <title>요트 게임 3일 제작 사례와 AI 코드 유출 사고, 두 소식의 실무 기준</title>
+    <link>https://daily.optiwork.co.kr/posts/2026-12-30/advanced/</link>
+    <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-30/advanced/</guid>
+    <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+    <category>고급</category>
+    <description>요트 게임의 제작자가 밝힌 조건과 구글의 테스트 환경 침입 공지를 구분해 읽고, 개발자가 공개 전 기록해 둘 실행 환경과 검증 항목을 살펴봅니다.</description>
+  </item>
+  <item>
     <title>AI로 사진의 흠집을 지울 때, 꼭 남겨야 할 것들</title>
     <link>https://daily.optiwork.co.kr/posts/2026-12-29/beginner/</link>
     <guid isPermaLink="true">https://daily.optiwork.co.kr/posts/2026-12-29/beginner/</guid>

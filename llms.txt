@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2026-12-31 · 초보 · 로컬 모델, 구독료를 대신할까… 조건부 판단과 확인법](https://daily.optiwork.co.kr/posts/2026-12-31/beginner/)
-- [2026-12-31 · 고급 · 로컬 모델, 구독료를 아낄 수 있는 시점일까… 조건과 확인법](https://daily.optiwork.co.kr/posts/2026-12-31/advanced/)
+- [2027-01-01 · 초보 · 코딩 에이전트 3,136번 대기: 검토 병목 줄이는 운영법](https://daily.optiwork.co.kr/posts/2027-01-01/beginner/)
+- [2027-01-01 · 고급 · 개발자를 위한 AI 에이전트 실습 가이드: 네 가지 상황별 테스트 설계](https://daily.optiwork.co.kr/posts/2027-01-01/advanced/)
 
 ## 출처와 인용
 

@@ -4,8 +4,8 @@
 
 ## 최신 브리핑
 
-- [2027-01-01 · 초보 · 코딩 에이전트 3,136번 대기: 검토 병목 줄이는 운영법](https://daily.optiwork.co.kr/posts/2027-01-01/beginner/)
-- [2027-01-01 · 고급 · 개발자를 위한 AI 에이전트 실습 가이드: 네 가지 상황별 테스트 설계](https://daily.optiwork.co.kr/posts/2027-01-01/advanced/)
+- [2027-01-02 · 초보 · AI 품질과 추론 속도, 오늘 자료로 점검할 세 가지 기준](https://daily.optiwork.co.kr/posts/2027-01-02/beginner/)
+- [2027-01-02 · 고급 · 규칙 준수와 추론 속도, 실측 자료로 가르는 세 가지 판단 기준](https://daily.optiwork.co.kr/posts/2027-01-02/advanced/)
 
 ## 출처와 인용
 
